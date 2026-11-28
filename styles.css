@@ -910,3 +910,11 @@ math .mo-f{color:#1f5fd1;font-size:.6em}
 .curt2{align-items:center}
 .curd .pillb{margin:-9px 0;padding:6px 12px;font-size:.78rem;line-height:1.1;position:relative;top:-4px}
 .curd p{margin:2px 0 0}
+
+/* v85: «Datos de asignatura» (sin línea) con «Más información» en su misma fila; título y concepto quedan pegados; Instalar con turquesa más brillante */
+.curdv{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0 8px}
+.curdv:after{content:none;display:none}
+.curdv .pillb{margin:0;position:static;top:auto;flex:none;white-space:nowrap;padding:6px 12px;font-size:.78rem;line-height:1.1}
+.curd{margin-top:0}
+.curd p{margin:3px 0 0}
+.search button{border-color:#19d3e6;box-shadow:0 0 8px rgba(25,211,230,.55)}
