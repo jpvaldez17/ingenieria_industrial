@@ -30,9 +30,22 @@ const toggle=(a,k)=>{const i=a.indexOf(k);i<0?a.push(k):a.splice(i,1)};
 /* Fórmulas (MathML), uniformes en toda la app:
    - «entrada», «max», «rms», «eq»… pasan a letras normales (el CSS las hace subíndice chico)
    - el signo × se dibuja como punto · y todos los signos (+ − · ÷ = ± ≤ ≥ ≈ ≠) llevan la clase mo-r (rojo) */
-const normMath=h=>h.replace(/<mtext mathvariant="normal">([^<]*)<\/mtext>/g,'<mi mathvariant="normal">$1</mi>').replace(/<mo>([A-Za-zÁ-ÿ]{2,})<\/mo>(?=<\/msub>)/g,'<mi mathvariant="normal">$1</mi>').replace(/(<mo[^>]*form="prefix"[^>]*>[^<]*<\/mo>)?<mspace width="0\.167em"><\/mspace>(?!<mi>%<\/mi>)/g,(m,p)=>p?m:'<mo class="mo-r">·</mo>').replace(/<mi>(sin|cos|tan|log|ln|asin|acos|atan)<\/mi>/g,'<mi class="mo-b">$1</mi>');
-const tintMath=h=>h.replace(/<mo(\s[^>]*)?>([^<]*)<\/mo>/g,(m,at,t)=>{if(at&&/class=/.test(at))return m;const s=t.trim(),c=/^[=+−\-×÷·⋅*±\/≤≥≈≠]$/.test(s)?'mo-r':/^([()\[\]]|sen|sin|cos|tan|tg|cot|sec|csc|log|ln|arcsen|arccos|arctan|asin|acos|atan)$/.test(s)?'mo-b':'';return c?`<mo${at||''} class="${c}">${/^[×⋅*]$/.test(s)?'·':t}</mo>`:m});
-const fixM=h=>h.replace(/<math[\s\S]*?<\/math>/g,m=>tintMath(normMath(m))).replace(/([xy])\u0304/g,'<span class="xb">$1\u0304</span>');
+const FNRE=/^(sen|sin|cos|tan|tg|cot|sec|csc|log|ln|arcsen|arccos|arctan|asin|acos|atan)$/;
+/* Punto rojo entre factores pegados (q v B → q·v·B). Solo dentro de <math>. */
+const dotMath=h=>{const T=/<(\/?)([a-z]+)([^>]*)>|([^<]+)/g,root={n:'#',a:'',k:[]},st=[root];let m;
+ while(m=T.exec(h)){const c=st[st.length-1];if(m[4]!==undefined)c.k.push({t:m[4]});else if(m[1])st.pop();else{const e={n:m[2],a:m[3],k:[]};c.k.push(e);st.push(e)}}
+ const NAMES=['CV','RIC','Me','Mo','fr','LP'],SC=new Set(['msub','msup','msubsup','munder','mover','munderover']),P=new Set(['math','mrow','mtd','msqrt']),AT=new Set(['mi','mn','msub','msup','msubsup','mover','mfrac']);
+ const bare=e=>e.n=='mi'&&!/class=|mathvariant/.test(e.a)&&e.k.length==1&&e.k[0].t&&e.k[0].t.length==1&&e.k[0].t!='Δ'&&e.k[0].t!='%'&&e.k[0].t!='…';
+ const dot={n:'mo',a:' class="mo-r"',k:[{t:'·'}]};
+ const walk=(e,sc)=>{if(!e.k)return;const s2=sc||SC.has(e.n);e.k.forEach(x=>walk(x,s2));if(sc||!P.has(e.n))return;
+  const g=[];for(let i=0;i<e.k.length;){const x=e.k[i];if(bare(x)){let j=i,w='';while(j<e.k.length&&bare(e.k[j])){w+=e.k[j].k[0].t;j++}
+    if(NAMES.includes(w)||(w.length>1&&NAMES.some(n=>w.includes(n)))){g.push({k:e.k.slice(i,j),ok:true})}else for(let q=i;q<j;q++)g.push({k:[e.k[q]],ok:true});i=j}
+   else{g.push({k:[x],ok:AT.has(x.n)&&!(x.n=='mi'&&x.k[0]&&x.k[0].t=='Δ')});i++}}
+  const o=[];g.forEach((x,i)=>{if(i&&x.ok&&g[i-1].ok&&!(x.k[0].n=='mn'))o.push(dot);o.push(...x.k)});e.k=o};
+ walk(root);const out=e=>e.t!==undefined?e.t:e.n=='#'?e.k.map(out).join(''):`<${e.n}${e.a}>${e.k.map(out).join('')}</${e.n}>`;return out(root)};
+const normMath=h=>h.replace(/<mtext mathvariant="normal">([^<]*)<\/mtext>/g,'<mi mathvariant="normal">$1</mi>').replace(/<mo>([A-Za-zÁ-ÿ]{2,})<\/mo>(?=<\/msub>)/g,'<mi mathvariant="normal">$1</mi>').replace(/(<mo[^>]*form="prefix"[^>]*>[^<]*<\/mo>)?<mspace width="0\.167em"><\/mspace>(?!<mi>%<\/mi>|<mo[^>]*>\]<\/mo>)/g,(m,p)=>p?m:'<mo class="mo-r">·</mo>').replace(/<(mi|mtext)( mathvariant="normal")?>(sen|sin|cos|tan|tg|cot|sec|csc|log|ln|arcsen|arccos|arctan|asin|acos|atan)<\/\1>/g,'<mi class="mo-f">$3</mi>');
+const tintMath=h=>h.replace(/<mo(\s[^>]*)?>([^<]*)<\/mo>/g,(m,at,t)=>{if(at&&/class=/.test(at))return m;const s=t.trim(),c=/^[=+−\-×÷·⋅*±\/≤≥≈≠]$/.test(s)?'mo-r':/^[()\[\]]$/.test(s)?'mo-b':FNRE.test(s)?'mo-f':'';return c?`<mo${at||''} class="${c}">${/^[×⋅*]$/.test(s)?'·':t}</mo>`:m});
+const fixM=h=>h.replace(/<math[\s\S]*?<\/math>/g,m=>tintMath(dotMath(normMath(m)))).replace(/([xy])\u0304/g,'<span class="xb">$1\u0304</span>');
 /* Materia actual (se elige en Mi carrera) */
 const curId=()=>S.cur&&SUBJ()[S.cur]?S.cur:D.career.current;
 const hexRGB=h=>{h=h.replace('#','');return[0,2,4].map(i=>parseInt(h.substr(i,2),16)).join(',')};
