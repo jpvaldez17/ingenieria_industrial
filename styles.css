@@ -918,3 +918,17 @@ math .mo-f{color:#1f5fd1;font-size:.6em}
 .curd{margin-top:0}
 .curd p{margin:3px 0 0}
 .search button{border-color:#19d3e6;box-shadow:0 0 8px rgba(25,211,230,.55)}
+
+/* v86: Instalar con borde café; flecha de «Más información» naranja-rojo; Volver alineado y más chato (la clase .bk de los apuntes le metía márgenes); Volver dentro de la tarjeta de materia; guardar a la izquierda en el tema; íconos minimalistas en los títulos de sección */
+.search button{border-color:#b0713f;box-shadow:none}
+.curdv .pillb .ic{color:#e4491b;stroke-width:3}
+.back .bk,.vb .bk{margin:0;line-height:1;color:#fff}
+.back.vb,.thead a.vb{padding-top:4px;padding-bottom:4px;margin:0;line-height:1;gap:4px;align-items:center}
+.thead .r .eyebrow{margin:0}
+.thead.sh .r{margin-bottom:4px}
+.thead.sh h1{margin:2px 0 8px}
+.thead.sh small.pgt{display:block;margin-top:4px;color:#e5e7eb;font-weight:800;font-size:.8rem}
+.thead .r .icb[data-act="fav"]{background:#000;color:#ff3b3b}
+.thead .r .icb[data-act="fav"] .ic{color:#ff3b3b}
+.sec h3{display:flex;align-items:center;gap:8px}
+.sec h3 .ic{flex:none;color:var(--tc,var(--tq))}
