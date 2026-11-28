@@ -1,4 +1,4 @@
-// Service Worker v100: red primero (siempre ve la versión nueva si hay internet) y caché de respaldo (offline).
+// Service Worker v101: red primero (siempre ve la versión nueva si hay internet) y caché de respaldo (offline).
 const V='ii-upds-v103',A=['./','index.html','styles.css','app.js','manifest.webmanifest','icon.svg','logo-gear.png','logo-upds.png','career.json','estadistica.json','formulas.json'];
 // Opcionales: si el archivo aún no está en el repo, no se rompe la instalación (ej. las fuentes).
 const O=['algebra.json','fundmat.json','fisica1.json','fisica2.json','WinkySans-VariableFont_wght.ttf','WinkySans-Italic-VariableFont_wght.ttf','FormulaSans-Regular.woff','FormulaSans-Bold.woff','glosario.json','conversiones.json','icon-192.png','icon-512.png','glosario.json'];

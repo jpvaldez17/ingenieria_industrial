@@ -1177,3 +1177,6 @@ button.cn-lk:active{background:color-mix(in srgb,var(--ac) 22%,transparent)}
 .cn-rt{grid-template-columns:minmax(0,1fr) 50px}
 .cn-cp{width:50px;height:54px;border-radius:12px}
 .cn-cp svg{width:30px;height:30px}
+/* v101: casillas de polinomio con su potencia encima */
+.pc{display:grid;gap:2px;justify-items:center;font:800 .75rem var(--formula);color:var(--lm)}
+.pc input{width:100%;min-width:0}
