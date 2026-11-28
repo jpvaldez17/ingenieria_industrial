@@ -87,7 +87,9 @@
    "short": "Física II",
    "color": "#7c3aed",
    "icon": "zap",
-   "status": "pendiente"
+   "status": "pendiente",
+   "desc": "Electricidad y magnetismo aplicados: de la carga eléctrica a los circuitos, la inducción y las máquinas eléctricas.",
+   "data": "fisica2"
   },
   "quimorg": {
    "name": "Química Orgánica",
