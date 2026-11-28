@@ -1206,3 +1206,10 @@ button.cn-lk:active{background:color-mix(in srgb,var(--ac) 22%,transparent)}
 .sci-p.dk .dpad{border:2px solid #b9803f}
 .sci-p .sci-k.c5 .k{height:clamp(36px,6.6dvh,56px)}
 .sci-p .sci-k.c5 .k.kn{font-size:1.55rem}
+
+/* ===== v104: borde de la calculadora (noche) más café-anaranjado; casita de Inicio con borde turquesa y relleno negro fijo; Formulario en rojo vino ===== */
+.sci-p.dk .k.ko,.sci-p.dk .k[data-k="mode"]{border-color:#b05a22}
+.sci-p.dk .dpad{border:2px solid #b05a22}
+nav a[data-r=inicio]{color:#336B75}
+nav a[data-r=inicio] svg.ic{fill:#000;stroke:#336B75}
+nav a[data-r=formulario]{--nc:#8f1d2c}
