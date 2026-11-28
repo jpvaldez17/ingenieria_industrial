@@ -1,1 +1,2535 @@
-[{"id": "nprop", "subject": "estadistica", "cat": "Tema 1 · Muestreo y curva normal", "name": "Tamaño de muestra (proporción)", "short": "", "icon": "sigma", "plain": "n₀ = Z²·p·q / e²", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>n</mi><mn>0</mn></msub><mo>=</mo><mfrac><mrow><msup><mi>Z</mi><mn>2</mn></msup><mspace width=\"0.167em\"></mspace><mi>p</mi><mspace width=\"0.167em\"></mspace><mi>q</mi></mrow><msup><mi>e</mi><mn>2</mn></msup></mfrac></mrow></math>", "donde": [["n₀", "tamaño de muestra"], ["Z", "valor de la normal según la confianza (1,96 para 95 %)"], ["p", "proporción esperada (0,5 si se desconoce)"], ["q", "1 − p"], ["e", "error máximo admitido"], ["Nota", "redondear hacia arriba"]], "fn": "nProp", "unit": "datos", "vars": [{"id": "Z", "label": "Valor Z (1,96 para 95 % de confianza)"}, {"id": "p", "label": "Proporción esperada p (0,5 si no se conoce)"}, {"id": "e", "label": "Error máximo e (ej. 0,05)"}], "map": {"Z": "Z", "p": "p", "e": "e"}}, {"id": "nfin", "subject": "estadistica", "cat": "Tema 1 · Muestreo y curva normal", "name": "Tamaño de muestra (población finita)", "short": "", "icon": "sigma", "plain": "n = N·Z²·p·q / [e²(N − 1) + Z²·p·q]", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>n</mi><mo>=</mo><mfrac><mrow><mi>N</mi><mspace width=\"0.167em\"></mspace><msup><mi>Z</mi><mn>2</mn></msup><mspace width=\"0.167em\"></mspace><mi>p</mi><mspace width=\"0.167em\"></mspace><mi>q</mi></mrow><mrow><msup><mi>e</mi><mn>2</mn></msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>N</mi><mo>−</mo><mn>1</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>+</mo><msup><mi>Z</mi><mn>2</mn></msup><mspace width=\"0.167em\"></mspace><mi>p</mi><mspace width=\"0.167em\"></mspace><mi>q</mi></mrow></mfrac></mrow></math>", "donde": [["N", "tamaño de la población"], ["Z", "valor de la normal según la confianza (1,96 para 95 %)"], ["p", "proporción esperada (0,5 si se desconoce)"], ["q", "1 − p"], ["e", "error máximo admitido"], ["Nota", "redondear hacia arriba"]], "fn": "nFin", "unit": "datos", "vars": [{"id": "N", "label": "Tamaño de la población N"}, {"id": "Z", "label": "Valor Z (1,96 para 95 %)"}, {"id": "p", "label": "Proporción esperada p (0,5 si no se conoce)"}, {"id": "e", "label": "Error máximo e (ej. 0,05)"}], "map": {"N": "N", "Z": "Z", "p": "p", "e": "e"}}, {"id": "zeta", "subject": "estadistica", "cat": "Tema 1 · Muestreo y curva normal", "name": "Puntuación Z", "short": "z · desviaciones respecto a la media", "icon": "chart", "plain": "z = (x − x̄) / s", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>z</mi><mo>=</mo><mfrac><mrow><mi>x</mi><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover></mrow><mi>s</mi></mfrac></mrow></math>", "donde": [["z", "cuántas desviaciones se aleja el dato de la media"], ["x", "dato"], ["x̄", "media"], ["s", "desviación estándar"], ["Población", "con población se usan μ y σ"]], "expr": "(x-xb)/s", "vars": [{"id": "x", "label": "Dato x"}, {"id": "xb", "label": "Media x̄"}, {"id": "s", "label": "Desviación estándar s"}], "map": {"x": "x", "x̄": "xb", "s": "s"}}, {"id": "pnorm", "subject": "estadistica", "cat": "Tema 1 · Muestreo y curva normal", "name": "Probabilidad normal en un intervalo", "short": "P · área bajo la curva normal", "icon": "sigma", "plain": "P(a ≤ X ≤ b) = Φ(z_b) − Φ(z_a)", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><mi>a</mi><mo>≤</mo><mi>X</mi><mo>≤</mo><mi>b</mi><mo>)</mo></mrow><mo>=</mo><mi>Φ</mi><mo>(</mo><msub><mi>z</mi><mi>b</mi></msub><mo>)</mo><mo>−</mo><mi>Φ</mi><mo>(</mo><msub><mi>z</mi><mi>a</mi></msub><mo>)</mo></mrow></math>", "donde": [["Φ", "función de distribución acumulada de la normal estándar (aquí la calcula el programa)"], ["zₐ y z_b", "valores estandarizados de a y de b (se calculan con la puntuación z)"]], "fn": "normInt", "vars": [{"id": "za", "label": "z del límite inferior a"}, {"id": "zb", "label": "z del límite superior b"}], "map": {"z_a": "za", "z_b": "zb"}}, {"id": "frel", "subject": "estadistica", "cat": "Tema 2 · Distribución de frecuencias", "name": "Frecuencia relativa", "short": "fr · proporción de datos", "icon": "list", "plain": "fr = f / n", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>f</mi><mi>r</mi><mo>=</mo><mfrac><mi>f</mi><mi>n</mi></mfrac></mrow></math>", "donde": [["fr", "frecuencia relativa"], ["f", "frecuencia absoluta"], ["n", "total de datos"]], "expr": "f/n", "vars": [{"id": "f", "label": "Frecuencia absoluta f"}, {"id": "n", "label": "Total de datos n"}], "map": {"f": "f", "n": "n"}}, {"id": "facum", "subject": "estadistica", "cat": "Tema 2 · Distribución de frecuencias", "name": "Frecuencia acumulada", "short": "Fᵢ · datos hasta la clase i", "icon": "list", "plain": "Fᵢ = F₍ᵢ₋₁₎ + fᵢ", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>F</mi><mi>i</mi></msub><mo>=</mo><msub><mi>F</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>f</mi><mi>i</mi></msub></mrow></math>", "donde": [["Fᵢ", "acumulada hasta la clase i"], ["F₍ᵢ₋₁₎", "acumulada de la clase anterior (F₀ = 0)"], ["fᵢ", "frecuencia de la clase i"]], "expr": "Fa+f", "vars": [{"id": "Fa", "label": "Acumulada de la clase anterior F₍ᵢ₋₁₎ (0 en la primera)"}, {"id": "f", "label": "Frecuencia de la clase fᵢ"}], "map": {"F_i−1": "Fa", "f_i": "f"}}, {"id": "marca", "subject": "estadistica", "cat": "Tema 2 · Distribución de frecuencias", "name": "Marca de clase", "short": "xᵢ · punto medio del intervalo", "icon": "list", "plain": "xᵢ = (Lᵢ + Lₛ) / 2", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>L</mi><mi>i</mi></msub><mo>+</mo><msub><mi>L</mi><mi>s</mi></msub></mrow><mn>2</mn></mfrac></mrow></math>", "donde": [["xᵢ", "punto medio del intervalo"], ["Lᵢ y Lₛ", "límites inferior y superior"]], "expr": "(Li+Ls)/2", "vars": [{"id": "Li", "label": "Límite inferior Lᵢ"}, {"id": "Ls", "label": "Límite superior Lₛ"}], "map": {"L_i": "Li", "L_s": "Ls"}}, {"id": "rango", "subject": "estadistica", "cat": "Tema 2 · Distribución de frecuencias", "name": "Rango", "short": "R · dato mayor − dato menor", "icon": "list", "plain": "R = x_máx − x_mín", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>R</mi><mo>=</mo><msub><mi>x</mi><mtext mathvariant=\"normal\">máx</mtext></msub><mo>−</mo><msub><mi>x</mi><mtext mathvariant=\"normal\">mín</mtext></msub></mrow></math>", "donde": [["R", "rango"], ["x_máx", "dato mayor"], ["x_mín", "dato menor"]], "expr": "xmax-xmin", "vars": [{"id": "xmax", "label": "Dato mayor x_máx"}, {"id": "xmin", "label": "Dato menor x_mín"}], "map": {"x_máx": "xmax", "x_mín": "xmin"}}, {"id": "sturges", "subject": "estadistica", "cat": "Tema 2 · Distribución de frecuencias", "name": "Número de intervalos (Sturges)", "short": "k · número de clases", "icon": "list", "plain": "k = 1 + 3,322·log₁₀(n)", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>k</mi><mo>=</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>,</mo><mn>322</mn><mspace width=\"0.167em\"></mspace><msub><mo>log</mo><mn>10</mn></msub><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>n</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow></math>", "donde": [["k", "número de intervalos"], ["n", "total de datos (se redondea k)"], ["Nota", "redondear k al entero"]], "fn": "sturges", "unit": "intervalos", "vars": [{"id": "n", "label": "Total de datos n"}], "map": {"n": "n"}}, {"id": "amplitud", "subject": "estadistica", "cat": "Tema 2 · Distribución de frecuencias", "name": "Amplitud del intervalo", "short": "", "icon": "list", "plain": "A = R / k", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>A</mi><mo>=</mo><mfrac><mi>R</mi><mi>k</mi></mfrac></mrow></math>", "donde": [["A", "amplitud"], ["R", "rango (dato mayor − dato menor)"], ["k", "número de intervalos"], ["Nota", "redondear hacia arriba"]], "expr": "R/k", "vars": [{"id": "R", "label": "Rango R (dato mayor − dato menor)"}, {"id": "k", "label": "Número de intervalos k"}], "map": {"R": "R", "k": "k"}}, {"id": "media", "subject": "estadistica", "cat": "Tema 3 · Medidas de posición", "name": "Media muestral", "short": "", "icon": "chart", "plain": "x̄ = Σxᵢ / n", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>x</mi><mi>i</mi></msub></mrow><mi>n</mi></mfrac></mrow></math>", "donde": [["x̄", "media"], ["xᵢ", "cada dato"], ["n", "número de datos"]], "fn": "media", "vars": [{"id": "x", "label": "Datos (separados por comas)", "list": true}]}, {"id": "mediaagr", "subject": "estadistica", "cat": "Tema 3 · Medidas de posición", "name": "Media (datos agrupados)", "short": "", "icon": "chart", "plain": "x̄ = Σ(fᵢ·xᵢ) / n", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>k</mi></munderover><msub><mi>f</mi><mi>i</mi></msub><mspace width=\"0.167em\"></mspace><msub><mi>x</mi><mi>i</mi></msub></mrow><mi>n</mi></mfrac></mrow></math>", "donde": [["fᵢ", "frecuencia de cada intervalo"], ["xᵢ", "marca de clase"], ["k", "número de intervalos"]], "fn": "mediaAgr", "vars": [{"id": "x", "label": "Marcas de clase xᵢ (separadas por comas)", "list": true, "ph": "Ej.: 12, 17, 22, 27"}, {"id": "f", "label": "Frecuencias fᵢ (en el mismo orden)", "list": true, "ph": "Ej.: 4, 9, 6, 3"}]}, {"id": "medianant", "subject": "estadistica", "cat": "Tema 3 · Medidas de posición", "name": "Mediana (datos no agrupados)", "short": "Me · dato central", "icon": "chart", "plain": "n impar: Me = x₍(n+1)/2₎ ; n par: Me = [x₍n/2₎ + x₍n/2+1₎] / 2", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mtext>n impar:</mtext><mspace width=\"0.5em\"></mspace><mi>M</mi><mi>e</mi><mo>=</mo><msub><mi>x</mi><mrow><mo>(</mo><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac><mo>)</mo></mrow></msub></mrow></mtd></mtr><mtr><mtd><mrow><mtext>n par:</mtext><mspace width=\"1em\"></mspace><mi>M</mi><mi>e</mi><mo>=</mo><mfrac><mrow><msub><mi>x</mi><mrow><mo>(</mo><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>)</mo></mrow></msub><mo>+</mo><msub><mi>x</mi><mrow><mo>(</mo><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></mrow><mo>)</mo></mrow></msub></mrow><mn>2</mn></mfrac></mrow></mtd></mtr></mtable></math>", "donde": [["Me", "mediana"], ["x₍k₎", "dato en la posición k, con los datos ordenados de menor a mayor"], ["n", "número de datos"]]}, {"id": "medianaagr", "subject": "estadistica", "cat": "Tema 3 · Medidas de posición", "name": "Mediana (datos agrupados)", "short": "", "icon": "chart", "plain": "Me = Lᵢ + [(n/2 − F₍ᵢ₋₁₎) / fᵢ]·A", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>M</mi><mi>e</mi><mo>=</mo><msub><mi>L</mi><mi>i</mi></msub><mo>+</mo><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mfrac><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>−</mo><msub><mi>F</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><msub><mi>f</mi><mi>i</mi></msub></mfrac><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mi>A</mi></mrow></math>", "donde": [["Lᵢ", "límite inferior de la clase mediana"], ["F₍ᵢ₋₁₎", "acumulada de la clase anterior"], ["fᵢ", "frecuencia de esa clase"], ["A", "amplitud"]], "expr": "Li+((n/2-Fa)/fi)*A", "vars": [{"id": "Li", "label": "Límite inferior Lᵢ de la clase mediana"}, {"id": "n", "label": "Total de datos n"}, {"id": "Fa", "label": "Frecuencia acumulada de la clase anterior F₍ᵢ₋₁₎"}, {"id": "fi", "label": "Frecuencia de la clase mediana fᵢ"}, {"id": "A", "label": "Amplitud A"}], "map": {"L_i": "Li", "n": "n", "F_i−1": "Fa", "f_i": "fi", "A": "A"}}, {"id": "modaagr", "subject": "estadistica", "cat": "Tema 3 · Medidas de posición", "name": "Moda (datos agrupados)", "short": "", "icon": "chart", "plain": "Mo = Lᵢ + [d₁ / (d₁ + d₂)]·A", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>M</mi><mi>o</mi><mo>=</mo><msub><mi>L</mi><mi>i</mi></msub><mo>+</mo><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mfrac><msub><mi>d</mi><mn>1</mn></msub><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>+</mo><msub><mi>d</mi><mn>2</mn></msub></mrow></mfrac><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mi>A</mi></mrow></math>", "donde": [["Lᵢ", "límite inferior de la clase modal"], ["d₁ y d₂", "diferencia de frecuencia con la clase anterior y la siguiente"], ["A", "amplitud"]], "expr": "Li+(d1/(d1+d2))*A", "vars": [{"id": "Li", "label": "Límite inferior Lᵢ de la clase modal"}, {"id": "d1", "label": "d₁ (diferencia con la clase anterior)"}, {"id": "d2", "label": "d₂ (diferencia con la clase siguiente)"}, {"id": "A", "label": "Amplitud A"}], "map": {"L_i": "Li", "d_1": "d1", "d_2": "d2", "A": "A"}}, {"id": "cuantilagr", "subject": "estadistica", "cat": "Tema 3 · Medidas de posición", "name": "Cuartil, decil o percentil (agrupados)", "short": "Cₖ · Q, D o P en datos agrupados", "icon": "chart", "plain": "Cₖ = Lᵢ + [(k·n/m − F₍ᵢ₋₁₎) / fᵢ]·A", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>C</mi><mi>k</mi></msub><mo>=</mo><msub><mi>L</mi><mi>i</mi></msub><mo>+</mo><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mfrac><mrow><mfrac><mrow><mi>k</mi><mo>·</mo><mi>n</mi></mrow><mi>m</mi></mfrac><mo>−</mo><msub><mi>F</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><msub><mi>f</mi><mi>i</mi></msub></mfrac><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mi>A</mi></mrow></math>", "donde": [["Cₖ", "cuantil de orden k"], ["m", "4 (cuartiles), 10 (deciles) o 100 (percentiles)"], ["Lᵢ", "límite real inferior de la clase que contiene al cuantil"], ["F₍ᵢ₋₁₎", "acumulada de la clase anterior"], ["fᵢ", "frecuencia de esa clase"], ["A", "amplitud"]], "expr": "Li+((k*n/m-Fa)/fi)*A", "vars": [{"id": "Li", "label": "Límite inferior Lᵢ de la clase del cuantil"}, {"id": "k", "label": "Orden k (ej. 3 para Q₃)"}, {"id": "n", "label": "Total de datos n"}, {"id": "m", "label": "m (4 cuartiles, 10 deciles, 100 percentiles)"}, {"id": "Fa", "label": "Acumulada de la clase anterior F₍ᵢ₋₁₎"}, {"id": "fi", "label": "Frecuencia de esa clase fᵢ"}, {"id": "A", "label": "Amplitud A"}], "map": {"L_i": "Li", "k": "k", "n": "n", "m": "m", "F_i−1": "Fa", "f_i": "fi", "A": "A"}}, {"id": "varianza", "subject": "estadistica", "cat": "Tema 4 · Medidas de dispersión", "name": "Varianza muestral", "short": "", "icon": "sigma", "plain": "s² = Σ(xᵢ − x̄)² / (n − 1)", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></math>", "donde": [["s²", "varianza"], ["xᵢ", "cada dato"], ["x̄", "media"], ["n", "número de datos"]], "fn": "varianza", "vars": [{"id": "x", "label": "Datos (separados por comas)", "list": true}]}, {"id": "varcalc", "subject": "estadistica", "cat": "Tema 4 · Medidas de dispersión", "name": "Varianza muestral (forma de cálculo)", "short": "s² · con totales", "icon": "sigma", "plain": "s² = [Σxᵢ² − (Σxᵢ)²/n] / (n − 1)", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msup><msub><mi>x</mi><mi>i</mi></msub><mn>2</mn></msup><mo>−</mo><mfrac><mrow><msup><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>x</mi><mi>i</mi></msub></mrow><mn>2</mn></msup></mrow><mi>n</mi></mfrac></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></math>", "donde": [["s²", "varianza muestral"], ["Σxᵢ", "suma de los datos"], ["Σxᵢ²", "suma de los cuadrados de los datos"], ["n", "número de datos"], ["Nota", "forma práctica con totales; da lo mismo que la definición"]]}, {"id": "varagr", "subject": "estadistica", "cat": "Tema 4 · Medidas de dispersión", "name": "Varianza (datos agrupados)", "short": "", "icon": "sigma", "plain": "s² = Σ fᵢ(xᵢ − x̄)² / (n − 1)", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>k</mi></munderover><msub><mi>f</mi><mi>i</mi></msub><mspace width=\"0.167em\"></mspace><msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></math>", "donde": [["fᵢ", "frecuencia de la clase i"], ["xᵢ", "marca de clase"], ["x̄", "media"], ["k", "número de clases"], ["n", "Σfᵢ (total de datos)"]], "fn": "varAgr", "vars": [{"id": "x", "label": "Marcas de clase xᵢ (separadas por comas)", "list": true, "ph": "Ej.: 12, 17, 22, 27"}, {"id": "f", "label": "Frecuencias fᵢ (en el mismo orden)", "list": true, "ph": "Ej.: 4, 9, 6, 3"}]}, {"id": "desv", "subject": "estadistica", "cat": "Tema 4 · Medidas de dispersión", "name": "Desviación estándar", "short": "", "icon": "sigma", "plain": "s = √s²", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>s</mi><mo>=</mo><msqrt><msup><mi>s</mi><mn>2</mn></msup></msqrt></mrow></math>", "donde": [["s", "desviación estándar"], ["s²", "varianza"]], "fn": "desv", "vars": [{"id": "x", "label": "Datos (separados por comas)", "list": true}]}, {"id": "cv", "subject": "estadistica", "cat": "Tema 4 · Medidas de dispersión", "name": "Coeficiente de variación", "short": "CV · variabilidad relativa", "icon": "chart", "plain": "CV = (s / x̄)·100 %", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>C</mi><mi>V</mi><mo>=</mo><mfrac><mi>s</mi><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover></mfrac><mo>×</mo><mn>100</mn><mspace width=\"0.167em\"></mspace><mi>%</mi></mrow></math>", "donde": [["CV", "variabilidad relativa (en %)"], ["s", "desviación estándar"], ["x̄", "media"]], "fn": "cv", "unit": "%", "vars": [{"id": "x", "label": "Datos (separados por comas)", "list": true}]}, {"id": "ric", "subject": "estadistica", "cat": "Tema 4 · Medidas de dispersión", "name": "Rango intercuartílico", "short": "RIC · variación del 50 % central", "icon": "list", "plain": "RIC = Q₃ − Q₁", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>R</mi><mi>I</mi><mi>C</mi><mo>=</mo><msub><mi>Q</mi><mn>3</mn></msub><mo>−</mo><msub><mi>Q</mi><mn>1</mn></msub></mrow></math>", "donde": [["RIC", "rango intercuartílico"], ["Q₁ y Q₃", "primer y tercer cuartil"]], "expr": "q3-q1", "vars": [{"id": "q1", "label": "Primer cuartil Q₁"}, {"id": "q3", "label": "Tercer cuartil Q₃"}], "map": {"Q_1": "q1", "Q_3": "q3"}}, {"id": "atipicos", "subject": "estadistica", "cat": "Tema 4 · Medidas de dispersión", "name": "Límites de valores atípicos", "short": "RIC · rango intercuartílico (Q₃ − Q₁)", "icon": "list", "plain": "[Q₁ − 1,5·RIC ; Q₃ + 1,5·RIC]", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo stretchy=\"true\" form=\"prefix\">[</mo><mspace width=\"0.167em\"></mspace><msub><mi>Q</mi><mn>1</mn></msub><mo>−</mo><mn>1</mn><mo>,</mo><mn>5</mn><mspace width=\"0.167em\"></mspace><mi>R</mi><mi>I</mi><mi>C</mi><mspace width=\"0.333em\"></mspace><mo>;</mo><mspace width=\"0.333em\"></mspace><msub><mi>Q</mi><mn>3</mn></msub><mo>+</mo><mn>1</mn><mo>,</mo><mn>5</mn><mspace width=\"0.167em\"></mspace><mi>R</mi><mi>I</mi><mi>C</mi><mspace width=\"0.167em\"></mspace><mo stretchy=\"true\" form=\"postfix\">]</mo></mrow></math>", "donde": [["Q₁ y Q₃", "primer y tercer cuartil"], ["RIC", "Q₃ − Q₁. Fuera de estos límites, el dato es atípico"]], "fn": "atip", "vars": [{"id": "q1", "label": "Primer cuartil Q₁"}, {"id": "q3", "label": "Tercer cuartil Q₃"}], "map": {"Q_1": "q1", "Q_3": "q3"}}, {"id": "ap2", "subject": "estadistica", "cat": "Tema 5 · Medidas de forma", "name": "Coeficiente de asimetría de Pearson", "short": "AP₂ · sesgo de la distribución", "icon": "chart", "plain": "AP₂ = 3(x̄ − Me) / s", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>A</mi><mrow><mi>P</mi><mn>2</mn></mrow></msub><mo>=</mo><mfrac><mrow><mn>3</mn><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo>−</mo><mi>M</mi><mi>e</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow><mi>s</mi></mfrac></mrow></math>", "donde": [["x̄", "media"], ["Me", "mediana"], ["s", "desviación estándar"], ["Resultado", "positivo: cola a la derecha; negativo: cola a la izquierda; cerca de 0: simétrica"]], "expr": "3*(xb-Me)/s", "vars": [{"id": "xb", "label": "Media x̄"}, {"id": "Me", "label": "Mediana Me"}, {"id": "s", "label": "Desviación estándar s"}], "map": {"x̄": "xb", "Me": "Me", "s": "s"}}, {"id": "sumasdev", "subject": "estadistica", "cat": "Tema 6 · Correlación y regresión", "name": "Sumas de desviaciones (Sxy, Sxx, Syy)", "short": "base de r y de la recta", "icon": "chart", "plain": "Sxy = Σ(xᵢ − x̄)(yᵢ − ȳ) ; Sxx = Σ(xᵢ − x̄)² ; Syy = Σ(yᵢ − ȳ)²", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><msub><mi>S</mi><mi>x</mi><mi>y</mi></msub><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover></mrow><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover></mrow><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>S</mi><mi>x</mi><mi>x</mi></msub><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover></mrow><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>S</mi><mi>y</mi><mi>y</mi></msub><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover></mrow><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></mtd></mtr></mtable></math>", "donde": [["Sxy", "suma de productos cruzados"], ["Sxx y Syy", "sumas de cuadrados de X y de Y"], ["x̄, ȳ", "medias de X e Y"], ["Forma rápida", "Sxy = Σxᵢyᵢ − (Σxᵢ)(Σyᵢ)/n ; Sxx = Σxᵢ² − (Σxᵢ)²/n ; Syy = Σyᵢ² − (Σyᵢ)²/n"]]}, {"id": "pearson", "subject": "estadistica", "cat": "Tema 6 · Correlación y regresión", "name": "Correlación de Pearson", "short": "r · de −1 a +1", "icon": "chart", "plain": "r = Σ(xᵢ − x̄)(yᵢ − ȳ) / √[Σ(xᵢ − x̄)²·Σ(yᵢ − ȳ)²]", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow><msqrt><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></msqrt></mfrac></mrow></math>", "donde": [["r", "coeficiente de correlación (−1 a 1)"], ["xᵢ, yᵢ", "cada par de datos"], ["x̄, ȳ", "medias de X e Y"], ["n", "número de pares"]], "fn": "pearson", "vars": [{"id": "x", "label": "Datos X (separados por comas)", "list": true, "ph": "Ej.: 1, 2, 3, 4, 5"}, {"id": "y", "label": "Datos Y (mismo orden y cantidad)", "list": true, "ph": "Ej.: 2, 4, 5, 4, 6"}]}, {"id": "pendiente", "subject": "estadistica", "cat": "Tema 6 · Correlación y regresión", "name": "Pendiente", "short": "", "icon": "chart", "plain": "b = Sxy / Sxx", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>b</mi><mo>=</mo><mfrac><msub><mi>S</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><msub><mi>S</mi><mrow><mi>x</mi><mi>x</mi></mrow></msub></mfrac></mrow></math>", "donde": [["b", "pendiente"], ["Sxy", "Σ(xᵢ − x̄)(yᵢ − ȳ)"], ["Sxx", "Σ(xᵢ − x̄)²"]], "fn": "pendiente", "vars": [{"id": "x", "label": "Datos X (separados por comas)", "list": true, "ph": "Ej.: 1, 2, 3, 4, 5"}, {"id": "y", "label": "Datos Y (mismo orden y cantidad)", "list": true, "ph": "Ej.: 2, 4, 5, 4, 6"}]}, {"id": "intercepto", "subject": "estadistica", "cat": "Tema 6 · Correlación y regresión", "name": "Intercepto", "short": "", "icon": "chart", "plain": "a = ȳ − b·x̄", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>a</mi><mo>=</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover><mo>−</mo><mi>b</mi><mspace width=\"0.167em\"></mspace><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover></mrow></math>", "donde": [["a", "valor de Y cuando X = 0"], ["ȳ y x̄", "medias"], ["b", "pendiente"]], "expr": "yb-b*xb", "vars": [{"id": "yb", "label": "Media de Y (ȳ)"}, {"id": "b", "label": "Pendiente b"}, {"id": "xb", "label": "Media de X (x̄)"}], "map": {"ȳ": "yb", "b": "b", "x̄": "xb"}}, {"id": "recta", "subject": "estadistica", "cat": "Tema 6 · Correlación y regresión", "name": "Recta de regresión", "short": "", "icon": "chart", "plain": "ŷ = a + b·x", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mspace width=\"0.167em\"></mspace><mi>x</mi></mrow></math>", "donde": [["ŷ", "valor estimado de Y"], ["x", "valor de X para el que se predice"]], "expr": "a+b*x", "vars": [{"id": "a", "label": "Intercepto a"}, {"id": "b", "label": "Pendiente b"}, {"id": "x", "label": "Valor de X a predecir"}], "map": {"a": "a", "b": "b", "x": "x"}}, {"id": "r2", "subject": "estadistica", "cat": "Tema 6 · Correlación y regresión", "name": "Coeficiente de determinación", "short": "R² · variación explicada", "icon": "chart", "plain": "R² = r²", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msup><mi>r</mi><mn>2</mn></msup></mrow></math>", "donde": [["R²", "proporción de la variación de Y explicada por el modelo (0 a 1)"], ["r", "correlación de Pearson"]]}, {"id": "indice", "subject": "estadistica", "cat": "Tema 7 · Números índice", "name": "Índice simple", "short": "I · número índice (período base = 100)", "icon": "list", "plain": "Iₜ = (Pₜ / P₀)·100", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>I</mi><mi>t</mi></msub><mo>=</mo><mfrac><msub><mi>P</mi><mi>t</mi></msub><msub><mi>P</mi><mn>0</mn></msub></mfrac><mo>×</mo><mn>100</mn></mrow></math>", "donde": [["Iₜ", "índice en t"], ["Pₜ", "precio actual"], ["P₀", "precio del período base"]], "expr": "Pt/P0*100", "vars": [{"id": "Pt", "label": "Precio actual Pₜ"}, {"id": "P0", "label": "Precio del período base P₀"}], "map": {"P_t": "Pt", "P_0": "P0"}}, {"id": "varpct", "subject": "estadistica", "cat": "Tema 7 · Números índice", "name": "Variación porcentual", "short": "Δ% · cambio entre períodos", "icon": "list", "plain": "Δ% = (Iₜ − Iₜ₋₁) / Iₜ₋₁ × 100", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>Δ</mi><mi>%</mi><mo>=</mo><mfrac><mrow><msub><mi>I</mi><mi>t</mi></msub><mo>−</mo><msub><mi>I</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><msub><mi>I</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mfrac><mo>×</mo><mn>100</mn></mrow></math>", "donde": [["Iₜ e Iₜ₋₁", "índices de dos períodos consecutivos con la misma base"], ["Resultado", "con un índice de precios es la tasa de inflación"]], "expr": "(It-Ia)/Ia*100", "unit": "%", "vars": [{"id": "It", "label": "Índice del período Iₜ"}, {"id": "Ia", "label": "Índice del período anterior Iₜ₋₁"}], "map": {"I_t": "It", "I_t−1": "Ia"}}, {"id": "laspeyres", "subject": "estadistica", "cat": "Tema 7 · Números índice", "name": "Índice de Laspeyres", "short": "LP · cantidades de la base", "icon": "list", "plain": "LP = Σ(pᵢₜ·qᵢ₀) / Σ(pᵢ₀·qᵢ₀) × 100", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>L</mi><mi>P</mi><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>p</mi><mrow><mi>i</mi><mi>t</mi></mrow></msub><mspace width=\"0.167em\"></mspace><msub><mi>q</mi><mrow><mi>i</mi><mn>0</mn></mrow></msub></mrow><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>p</mi><mrow><mi>i</mi><mn>0</mn></mrow></msub><mspace width=\"0.167em\"></mspace><msub><mi>q</mi><mrow><mi>i</mi><mn>0</mn></mrow></msub></mrow></mfrac><mo>×</mo><mn>100</mn></mrow></math>", "donde": [["pᵢₜ, pᵢ₀", "precio del bien i en t y en la base"], ["qᵢ₀", "cantidad del bien i en la base"], ["n", "número de bienes"]], "fn": "laspeyres", "vars": [{"id": "pt", "label": "Precios actuales pᵢₜ (separados por comas)", "list": true, "ph": "Ej.: 5, 8, 3"}, {"id": "p0", "label": "Precios base pᵢ₀ (mismo orden)", "list": true, "ph": "Ej.: 4, 6, 3"}, {"id": "q0", "label": "Cantidades base qᵢ₀ (mismo orden)", "list": true, "ph": "Ej.: 10, 20, 15"}]}, {"id": "compl", "subject": "estadistica", "cat": "Tema 8 · Probabilidad", "name": "Regla del complemento", "short": "lo contrario de A", "icon": "sigma", "plain": "P(Aᶜ) = 1 − P(A)", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><msup><mi>A</mi><mi>c</mi></msup><mo>)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mrow><mi>P</mi><mo>(</mo><mi>A</mi><mo>)</mo></mrow></mrow></math>", "donde": [["Aᶜ", "suceso contrario de A"]]}, {"id": "adic", "subject": "estadistica", "cat": "Tema 8 · Probabilidad", "name": "Regla de la adición", "short": "A o B", "icon": "sigma", "plain": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow><mo>)</mo></mrow><mo>=</mo><mrow><mi>P</mi><mo>(</mo><mi>A</mi><mo>)</mo></mrow><mo>+</mo><mrow><mi>P</mi><mo>(</mo><mi>B</mi><mo>)</mo></mrow><mo>−</mo><mrow><mi>P</mi><mo>(</mo><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow><mo>)</mo></mrow></mrow></math>", "donde": [["P(A ∪ B)", "probabilidad de A o B"], ["P(A ∩ B)", "probabilidad de A y B a la vez"]]}, {"id": "condic", "subject": "estadistica", "cat": "Tema 8 · Probabilidad", "name": "Probabilidad condicional", "short": "A dado que ocurrió B", "icon": "sigma", "plain": "P(A | B) = P(A ∩ B) / P(B)", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><mrow><mi>A</mi><mo>∣</mo><mi>B</mi></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mi>P</mi><mo>(</mo><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow><mo>)</mo></mrow><mrow><mi>P</mi><mo>(</mo><mi>B</mi><mo>)</mo></mrow></mfrac></mrow></math>", "donde": [["P(A | B)", "probabilidad de A dado que ocurrió B"], ["Condición", "válida si P(B) > 0"]]}, {"id": "ptotal", "subject": "estadistica", "cat": "Tema 8 · Probabilidad", "name": "Probabilidad total", "short": "P(B) con varias causas", "icon": "sigma", "plain": "P(B) = Σ P(B | Aᵢ)·P(Aᵢ)", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><mi>B</mi><mo>)</mo></mrow><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><mrow><mi>P</mi><mo>(</mo><mrow><mi>B</mi><mo>∣</mo><msub><mi>A</mi><mi>i</mi></msub></mrow><mo>)</mo></mrow><mspace width=\"0.167em\"></mspace><mrow><mi>P</mi><mo>(</mo><msub><mi>A</mi><mi>i</mi></msub><mo>)</mo></mrow></mrow></math>", "donde": [["Aᵢ", "causas mutuamente excluyentes que cubren todo el espacio muestral"], ["P(B | Aᵢ)", "probabilidad de B bajo la causa i"], ["P(Aᵢ)", "probabilidad de la causa i"]]}, {"id": "bayes", "subject": "estadistica", "cat": "Tema 8 · Probabilidad", "name": "Teorema de Bayes", "short": "de qué causa viene lo observado", "icon": "sigma", "plain": "P(Aᵢ|B) = P(B|Aᵢ)·P(Aᵢ) / Σ P(B|Aⱼ)·P(Aⱼ)", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><msub><mi>A</mi><mi>i</mi></msub><mo>∣</mo><mi>B</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mrow><mi>P</mi><mo>(</mo><mi>B</mi><mo>∣</mo><msub><mi>A</mi><mi>i</mi></msub><mo>)</mo></mrow><mspace width=\"0.167em\"></mspace><mrow><mi>P</mi><mo>(</mo><msub><mi>A</mi><mi>i</mi></msub><mo>)</mo></mrow></mrow><mrow><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>k</mi></munderover><mrow><mi>P</mi><mo>(</mo><mi>B</mi><mo>∣</mo><msub><mi>A</mi><mi>j</mi></msub><mo>)</mo></mrow><mspace width=\"0.167em\"></mspace><mrow><mi>P</mi><mo>(</mo><msub><mi>A</mi><mi>j</mi></msub><mo>)</mo></mrow></mrow></mfrac></mrow></math>", "donde": [["P(Aᵢ|B)", "probabilidad de la causa Aᵢ dado que ocurrió B"], ["P(Aᵢ)", "probabilidad inicial de la causa i"], ["P(B|Aᵢ)", "probabilidad de B bajo la causa i"], ["k", "número de causas (excluyentes y exhaustivas)"]], "fn": "bayes", "vars": [{"id": "pa", "label": "Probabilidades iniciales P(Aⱼ) (suman 1)", "list": true, "ph": "Ej.: 0,5, 0,3, 0,2"}, {"id": "pb", "label": "Probabilidades P(B|Aⱼ) (mismo orden)", "list": true, "ph": "Ej.: 0,01, 0,02, 0,05"}, {"id": "i", "label": "Número de la causa i que quieres calcular (1, 2, 3…)"}]}, {"id": "comb", "subject": "estadistica", "cat": "Tema 8 · Probabilidad", "name": "Combinaciones", "short": "elegir r de n sin orden", "icon": "sigma", "plain": "C(n, r) = n! / [r!(n − r)!]", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>C</mi><mrow><mi>n</mi><mo>,</mo><mi>r</mi></mrow></msub><mo>=</mo><mrow><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mi>r</mi><mo>!</mo><mo>(</mo><mi>n</mi><mo>−</mo><mi>r</mi><mo>)</mo><mo>!</mo></mrow></mfrac><mo>=</mo><mfrac linethickness=\"0\"><mi>n</mi><mi>r</mi></mfrac></mrow></mrow></math>", "donde": [["C(n, r)", "formas de elegir r elementos de n sin importar el orden"], ["n!", "factorial de n"]], "fn": "comb", "vars": [{"id": "n", "label": "Total de elementos n"}, {"id": "r", "label": "Elementos a elegir r"}], "map": {"n": "n", "r": "r"}}, {"id": "binom", "subject": "estadistica", "cat": "Tema 9 · Distribuciones de probabilidad", "name": "Distribución binomial", "short": "éxitos en n ensayos", "icon": "sigma", "plain": "P(X = x) = C(n, x)·pˣ·qⁿ⁻ˣ", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><mi>X</mi><mo>=</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac linethickness=\"0\"><mi>n</mi><mi>x</mi></mfrac><mspace width=\"0.167em\"></mspace><msup><mi>p</mi><mi>x</mi></msup><mspace width=\"0.167em\"></mspace><msup><mi>q</mi><mrow><mi>n</mi><mo>−</mo><mi>x</mi></mrow></msup></mrow></math>", "donde": [["x", "número de éxitos"], ["n", "número de ensayos independientes"], ["p", "probabilidad de éxito en cada ensayo"], ["q", "1 − p"], ["Media y varianza", "np y npq"]], "fn": "binom", "vars": [{"id": "n", "label": "Número de ensayos n"}, {"id": "x", "label": "Número de éxitos x"}, {"id": "p", "label": "Probabilidad de éxito p (entre 0 y 1)"}], "map": {"n": "n", "x": "x", "p": "p"}}, {"id": "poisson", "subject": "estadistica", "cat": "Tema 9 · Distribuciones de probabilidad", "name": "Distribución de Poisson", "short": "sucesos en un intervalo", "icon": "sigma", "plain": "P(X = x) = e^(−λ)·λˣ / x!", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><mi>X</mi><mo>=</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mo>−</mo><mi>λ</mi></mrow></msup><mspace width=\"0.167em\"></mspace><msup><mi>λ</mi><mi>x</mi></msup></mrow><mrow><mi>x</mi><mo>!</mo></mrow></mfrac></mrow></math>", "donde": [["x", "número de sucesos"], ["λ", "número medio de sucesos en el intervalo"], ["e", "≈ 2,71828"], ["Media y varianza", "ambas iguales a λ"]], "fn": "poisson", "vars": [{"id": "lam", "label": "Número medio de sucesos λ"}, {"id": "x", "label": "Número de sucesos x"}], "map": {"λ": "lam", "x": "x"}}, {"id": "eemedia", "subject": "estadistica", "cat": "Tema 10 · Inferencia estadística", "name": "Error estándar de la media", "short": "σ de la media muestral", "icon": "chart", "plain": "σx̄ = σ / √n", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>σ</mi><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover></msub><mo>=</mo><mfrac><mi>σ</mi><mrow><msqrt><mi>n</mi></msqrt></mrow></mfrac></mrow></math>", "donde": [["σx̄", "desviación estándar de la media muestral"], ["σ", "desviación estándar poblacional"], ["n", "tamaño de la muestra"]]}, {"id": "icmedia", "subject": "estadistica", "cat": "Tema 10 · Inferencia estadística", "name": "Intervalo de confianza para la media (σ desconocida)", "short": "x̄ ± t · s/√n", "icon": "chart", "plain": "x̄ ± t(α/2, n−1)·s/√n", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo>±</mo><msub><mi>t</mi><mrow><mi>α</mi><mo>/</mo><mn>2</mn><mo>,</mo><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mspace width=\"0.167em\"></mspace><mfrac><mi>s</mi><mrow><msqrt><mi>n</mi></msqrt></mrow></mfrac></mrow></math>", "donde": [["x̄", "media muestral"], ["t(α/2, n−1)", "valor crítico t con n − 1 grados de libertad"], ["s", "desviación estándar muestral"], ["n", "tamaño de la muestra"]]}, {"id": "icprop", "subject": "estadistica", "cat": "Tema 10 · Inferencia estadística", "name": "Intervalo de confianza para una proporción", "short": "p̂ ± Z · error", "icon": "chart", "plain": "p̂ ± Z(α/2)·√[p̂(1 − p̂)/n]", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mover><mi>p</mi><mo accent=\"true\">̂</mo></mover><mo>±</mo><msub><mi>Z</mi><mrow><mi>α</mi><mo>/</mo><mn>2</mn></mrow></msub><mspace width=\"0.167em\"></mspace><msqrt><mfrac><mrow><mover><mi>p</mi><mo accent=\"true\">̂</mo></mover><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>−</mo><mover><mi>p</mi><mo accent=\"true\">̂</mo></mover></mrow><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow><mi>n</mi></mfrac></msqrt></mrow></math>", "donde": [["p̂", "proporción muestral"], ["Z(α/2)", "valor crítico de la normal (1,96 para 95 %)"], ["n", "tamaño de la muestra"]]}, {"id": "tstat", "subject": "estadistica", "cat": "Tema 10 · Inferencia estadística", "name": "Estadístico t para la media", "short": "contraste de la media", "icon": "chart", "plain": "t = (x̄ − μ₀) / (s/√n)", "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo>−</mo><msub><mi>μ</mi><mn>0</mn></msub></mrow><mrow><mfrac><mi>s</mi><mrow><msqrt><mi>n</mi></msqrt></mrow></mfrac></mrow></mfrac></mrow></math>", "donde": [["x̄", "media muestral"], ["μ₀", "valor hipotético de la media"], ["s", "desviación estándar muestral"], ["n", "tamaño de la muestra"]]}, {"id": "velocidad", "subject": "fisica", "cat": "Cinemática", "name": "Velocidad media", "tex": "v = d / t", "short": "Distancia entre tiempo", "icon": "zap", "expr": "d/t", "unit": "m/s", "vars": [{"id": "d", "label": "Distancia d (m)", "meaning": "Distancia recorrida, en metros"}, {"id": "t", "label": "Tiempo t (s)", "meaning": "Tiempo empleado, en segundos"}]}, {"id": "molaridad", "subject": "quimica", "cat": "Disoluciones", "name": "Molaridad", "tex": "M = n / V", "short": "Moles por litro", "icon": "flask", "expr": "n/V", "unit": "mol/L", "vars": [{"id": "n", "label": "Moles de soluto n (mol)", "meaning": "Cantidad de soluto"}, {"id": "V", "label": "Volumen V (L)", "meaning": "Volumen de la disolución, en litros"}]}]
+[
+ {
+  "id": "nprop",
+  "subject": "estadistica",
+  "cat": "Tema 1 · Muestreo y curva normal",
+  "name": "Tamaño de muestra (proporción)",
+  "short": "",
+  "icon": "sigma",
+  "plain": "n₀ = Z²·p·q / e²",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>n</mi><mn>0</mn></msub><mo>=</mo><mfrac><mrow><msup><mi>Z</mi><mn>2</mn></msup><mspace width=\"0.167em\"></mspace><mi>p</mi><mspace width=\"0.167em\"></mspace><mi>q</mi></mrow><msup><mi>e</mi><mn>2</mn></msup></mfrac></mrow></math>",
+  "donde": [
+   [
+    "n₀",
+    "tamaño de muestra"
+   ],
+   [
+    "Z",
+    "valor de la normal según la confianza (1,96 para 95 %)"
+   ],
+   [
+    "p",
+    "proporción esperada (0,5 si se desconoce)"
+   ],
+   [
+    "q",
+    "1 − p"
+   ],
+   [
+    "e",
+    "error máximo admitido"
+   ],
+   [
+    "Nota",
+    "redondear hacia arriba"
+   ]
+  ],
+  "fn": "nProp",
+  "unit": "datos",
+  "vars": [
+   {
+    "id": "Z",
+    "label": "Valor Z (1,96 para 95 % de confianza)"
+   },
+   {
+    "id": "p",
+    "label": "Proporción esperada p (0,5 si no se conoce)"
+   },
+   {
+    "id": "e",
+    "label": "Error máximo e (ej. 0,05)"
+   }
+  ],
+  "map": {
+   "Z": "Z",
+   "p": "p",
+   "e": "e"
+  }
+ },
+ {
+  "id": "nfin",
+  "subject": "estadistica",
+  "cat": "Tema 1 · Muestreo y curva normal",
+  "name": "Tamaño de muestra (población finita)",
+  "short": "",
+  "icon": "sigma",
+  "plain": "n = N·Z²·p·q / [e²(N − 1) + Z²·p·q]",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>n</mi><mo>=</mo><mfrac><mrow><mi>N</mi><mspace width=\"0.167em\"></mspace><msup><mi>Z</mi><mn>2</mn></msup><mspace width=\"0.167em\"></mspace><mi>p</mi><mspace width=\"0.167em\"></mspace><mi>q</mi></mrow><mrow><msup><mi>e</mi><mn>2</mn></msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>N</mi><mo>−</mo><mn>1</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>+</mo><msup><mi>Z</mi><mn>2</mn></msup><mspace width=\"0.167em\"></mspace><mi>p</mi><mspace width=\"0.167em\"></mspace><mi>q</mi></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "N",
+    "tamaño de la población"
+   ],
+   [
+    "Z",
+    "valor de la normal según la confianza (1,96 para 95 %)"
+   ],
+   [
+    "p",
+    "proporción esperada (0,5 si se desconoce)"
+   ],
+   [
+    "q",
+    "1 − p"
+   ],
+   [
+    "e",
+    "error máximo admitido"
+   ],
+   [
+    "Nota",
+    "redondear hacia arriba"
+   ]
+  ],
+  "fn": "nFin",
+  "unit": "datos",
+  "vars": [
+   {
+    "id": "N",
+    "label": "Tamaño de la población N"
+   },
+   {
+    "id": "Z",
+    "label": "Valor Z (1,96 para 95 %)"
+   },
+   {
+    "id": "p",
+    "label": "Proporción esperada p (0,5 si no se conoce)"
+   },
+   {
+    "id": "e",
+    "label": "Error máximo e (ej. 0,05)"
+   }
+  ],
+  "map": {
+   "N": "N",
+   "Z": "Z",
+   "p": "p",
+   "e": "e"
+  }
+ },
+ {
+  "id": "zeta",
+  "subject": "estadistica",
+  "cat": "Tema 1 · Muestreo y curva normal",
+  "name": "Puntuación Z",
+  "short": "z · desviaciones respecto a la media",
+  "icon": "chart",
+  "plain": "z = (x − x̄) / s",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>z</mi><mo>=</mo><mfrac><mrow><mi>x</mi><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover></mrow><mi>s</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "z",
+    "cuántas desviaciones se aleja el dato de la media"
+   ],
+   [
+    "x",
+    "dato"
+   ],
+   [
+    "x̄",
+    "media"
+   ],
+   [
+    "s",
+    "desviación estándar"
+   ],
+   [
+    "Población",
+    "con población se usan μ y σ"
+   ]
+  ],
+  "expr": "(x-xb)/s",
+  "vars": [
+   {
+    "id": "x",
+    "label": "Dato x"
+   },
+   {
+    "id": "xb",
+    "label": "Media x̄"
+   },
+   {
+    "id": "s",
+    "label": "Desviación estándar s"
+   }
+  ],
+  "map": {
+   "x": "x",
+   "x̄": "xb",
+   "s": "s"
+  }
+ },
+ {
+  "id": "pnorm",
+  "subject": "estadistica",
+  "cat": "Tema 1 · Muestreo y curva normal",
+  "name": "Probabilidad normal en un intervalo",
+  "short": "P · área bajo la curva normal",
+  "icon": "sigma",
+  "plain": "P(a ≤ X ≤ b) = Φ(z_b) − Φ(z_a)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><mi>a</mi><mo>≤</mo><mi>X</mi><mo>≤</mo><mi>b</mi><mo>)</mo></mrow><mo>=</mo><mi>Φ</mi><mo>(</mo><msub><mi>z</mi><mi>b</mi></msub><mo>)</mo><mo>−</mo><mi>Φ</mi><mo>(</mo><msub><mi>z</mi><mi>a</mi></msub><mo>)</mo></mrow></math>",
+  "donde": [
+   [
+    "Φ",
+    "función de distribución acumulada de la normal estándar (aquí la calcula el programa)"
+   ],
+   [
+    "zₐ y z_b",
+    "valores estandarizados de a y de b (se calculan con la puntuación z)"
+   ]
+  ],
+  "fn": "normInt",
+  "vars": [
+   {
+    "id": "za",
+    "label": "z del límite inferior a"
+   },
+   {
+    "id": "zb",
+    "label": "z del límite superior b"
+   }
+  ],
+  "map": {
+   "z_a": "za",
+   "z_b": "zb"
+  }
+ },
+ {
+  "id": "frel",
+  "subject": "estadistica",
+  "cat": "Tema 2 · Distribución de frecuencias",
+  "name": "Frecuencia relativa",
+  "short": "fr · proporción de datos",
+  "icon": "list",
+  "plain": "fr = f / n",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>f</mi><mi>r</mi><mo>=</mo><mfrac><mi>f</mi><mi>n</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "fr",
+    "frecuencia relativa"
+   ],
+   [
+    "f",
+    "frecuencia absoluta"
+   ],
+   [
+    "n",
+    "total de datos"
+   ]
+  ],
+  "expr": "f/n",
+  "vars": [
+   {
+    "id": "f",
+    "label": "Frecuencia absoluta f"
+   },
+   {
+    "id": "n",
+    "label": "Total de datos n"
+   }
+  ],
+  "map": {
+   "f": "f",
+   "n": "n"
+  }
+ },
+ {
+  "id": "facum",
+  "subject": "estadistica",
+  "cat": "Tema 2 · Distribución de frecuencias",
+  "name": "Frecuencia acumulada",
+  "short": "Fᵢ · datos hasta la clase i",
+  "icon": "list",
+  "plain": "Fᵢ = F₍ᵢ₋₁₎ + fᵢ",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>F</mi><mi>i</mi></msub><mo>=</mo><msub><mi>F</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>f</mi><mi>i</mi></msub></mrow></math>",
+  "donde": [
+   [
+    "Fᵢ",
+    "acumulada hasta la clase i"
+   ],
+   [
+    "F₍ᵢ₋₁₎",
+    "acumulada de la clase anterior (F₀ = 0)"
+   ],
+   [
+    "fᵢ",
+    "frecuencia de la clase i"
+   ]
+  ],
+  "expr": "Fa+f",
+  "vars": [
+   {
+    "id": "Fa",
+    "label": "Acumulada de la clase anterior F₍ᵢ₋₁₎ (0 en la primera)"
+   },
+   {
+    "id": "f",
+    "label": "Frecuencia de la clase fᵢ"
+   }
+  ],
+  "map": {
+   "F_i−1": "Fa",
+   "f_i": "f"
+  }
+ },
+ {
+  "id": "marca",
+  "subject": "estadistica",
+  "cat": "Tema 2 · Distribución de frecuencias",
+  "name": "Marca de clase",
+  "short": "xᵢ · punto medio del intervalo",
+  "icon": "list",
+  "plain": "xᵢ = (Lᵢ + Lₛ) / 2",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>L</mi><mi>i</mi></msub><mo>+</mo><msub><mi>L</mi><mi>s</mi></msub></mrow><mn>2</mn></mfrac></mrow></math>",
+  "donde": [
+   [
+    "xᵢ",
+    "punto medio del intervalo"
+   ],
+   [
+    "Lᵢ y Lₛ",
+    "límites inferior y superior"
+   ]
+  ],
+  "expr": "(Li+Ls)/2",
+  "vars": [
+   {
+    "id": "Li",
+    "label": "Límite inferior Lᵢ"
+   },
+   {
+    "id": "Ls",
+    "label": "Límite superior Lₛ"
+   }
+  ],
+  "map": {
+   "L_i": "Li",
+   "L_s": "Ls"
+  }
+ },
+ {
+  "id": "rango",
+  "subject": "estadistica",
+  "cat": "Tema 2 · Distribución de frecuencias",
+  "name": "Rango",
+  "short": "R · dato mayor − dato menor",
+  "icon": "list",
+  "plain": "R = x_máx − x_mín",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>R</mi><mo>=</mo><msub><mi>x</mi><mtext mathvariant=\"normal\">máx</mtext></msub><mo>−</mo><msub><mi>x</mi><mtext mathvariant=\"normal\">mín</mtext></msub></mrow></math>",
+  "donde": [
+   [
+    "R",
+    "rango"
+   ],
+   [
+    "x_máx",
+    "dato mayor"
+   ],
+   [
+    "x_mín",
+    "dato menor"
+   ]
+  ],
+  "expr": "xmax-xmin",
+  "vars": [
+   {
+    "id": "xmax",
+    "label": "Dato mayor x_máx"
+   },
+   {
+    "id": "xmin",
+    "label": "Dato menor x_mín"
+   }
+  ],
+  "map": {
+   "x_máx": "xmax",
+   "x_mín": "xmin"
+  }
+ },
+ {
+  "id": "sturges",
+  "subject": "estadistica",
+  "cat": "Tema 2 · Distribución de frecuencias",
+  "name": "Número de intervalos (Sturges)",
+  "short": "k · número de clases",
+  "icon": "list",
+  "plain": "k = 1 + 3,322·log₁₀(n)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>k</mi><mo>=</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>,</mo><mn>322</mn><mspace width=\"0.167em\"></mspace><msub><mo>log</mo><mn>10</mn></msub><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>n</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow></math>",
+  "donde": [
+   [
+    "k",
+    "número de intervalos"
+   ],
+   [
+    "n",
+    "total de datos (se redondea k)"
+   ],
+   [
+    "Nota",
+    "redondear k al entero"
+   ]
+  ],
+  "fn": "sturges",
+  "unit": "intervalos",
+  "vars": [
+   {
+    "id": "n",
+    "label": "Total de datos n"
+   }
+  ],
+  "map": {
+   "n": "n"
+  }
+ },
+ {
+  "id": "amplitud",
+  "subject": "estadistica",
+  "cat": "Tema 2 · Distribución de frecuencias",
+  "name": "Amplitud del intervalo",
+  "short": "",
+  "icon": "list",
+  "plain": "A = R / k",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>A</mi><mo>=</mo><mfrac><mi>R</mi><mi>k</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "A",
+    "amplitud"
+   ],
+   [
+    "R",
+    "rango (dato mayor − dato menor)"
+   ],
+   [
+    "k",
+    "número de intervalos"
+   ],
+   [
+    "Nota",
+    "redondear hacia arriba"
+   ]
+  ],
+  "expr": "R/k",
+  "vars": [
+   {
+    "id": "R",
+    "label": "Rango R (dato mayor − dato menor)"
+   },
+   {
+    "id": "k",
+    "label": "Número de intervalos k"
+   }
+  ],
+  "map": {
+   "R": "R",
+   "k": "k"
+  }
+ },
+ {
+  "id": "media",
+  "subject": "estadistica",
+  "cat": "Tema 3 · Medidas de posición",
+  "name": "Media muestral",
+  "short": "",
+  "icon": "chart",
+  "plain": "x̄ = Σxᵢ / n",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>x</mi><mi>i</mi></msub></mrow><mi>n</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "x̄",
+    "media"
+   ],
+   [
+    "xᵢ",
+    "cada dato"
+   ],
+   [
+    "n",
+    "número de datos"
+   ]
+  ],
+  "fn": "media",
+  "vars": [
+   {
+    "id": "x",
+    "label": "Datos (separados por comas)",
+    "list": true
+   }
+  ]
+ },
+ {
+  "id": "mediaagr",
+  "subject": "estadistica",
+  "cat": "Tema 3 · Medidas de posición",
+  "name": "Media (datos agrupados)",
+  "short": "",
+  "icon": "chart",
+  "plain": "x̄ = Σ(fᵢ·xᵢ) / n",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>k</mi></munderover><msub><mi>f</mi><mi>i</mi></msub><mspace width=\"0.167em\"></mspace><msub><mi>x</mi><mi>i</mi></msub></mrow><mi>n</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "fᵢ",
+    "frecuencia de cada intervalo"
+   ],
+   [
+    "xᵢ",
+    "marca de clase"
+   ],
+   [
+    "k",
+    "número de intervalos"
+   ]
+  ],
+  "fn": "mediaAgr",
+  "vars": [
+   {
+    "id": "x",
+    "label": "Marcas de clase xᵢ (separadas por comas)",
+    "list": true,
+    "ph": "Ej.: 12, 17, 22, 27"
+   },
+   {
+    "id": "f",
+    "label": "Frecuencias fᵢ (en el mismo orden)",
+    "list": true,
+    "ph": "Ej.: 4, 9, 6, 3"
+   }
+  ]
+ },
+ {
+  "id": "medianant",
+  "subject": "estadistica",
+  "cat": "Tema 3 · Medidas de posición",
+  "name": "Mediana (datos no agrupados)",
+  "short": "Me · dato central",
+  "icon": "chart",
+  "plain": "n impar: Me = x₍(n+1)/2₎ ; n par: Me = [x₍n/2₎ + x₍n/2+1₎] / 2",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mtext>n impar:</mtext><mspace width=\"0.5em\"></mspace><mi>M</mi><mi>e</mi><mo>=</mo><msub><mi>x</mi><mrow><mo>(</mo><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac><mo>)</mo></mrow></msub></mrow></mtd></mtr><mtr><mtd><mrow><mtext>n par:</mtext><mspace width=\"1em\"></mspace><mi>M</mi><mi>e</mi><mo>=</mo><mfrac><mrow><msub><mi>x</mi><mrow><mo>(</mo><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>)</mo></mrow></msub><mo>+</mo><msub><mi>x</mi><mrow><mo>(</mo><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></mrow><mo>)</mo></mrow></msub></mrow><mn>2</mn></mfrac></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "Me",
+    "mediana"
+   ],
+   [
+    "x₍k₎",
+    "dato en la posición k, con los datos ordenados de menor a mayor"
+   ],
+   [
+    "n",
+    "número de datos"
+   ]
+  ]
+ },
+ {
+  "id": "medianaagr",
+  "subject": "estadistica",
+  "cat": "Tema 3 · Medidas de posición",
+  "name": "Mediana (datos agrupados)",
+  "short": "",
+  "icon": "chart",
+  "plain": "Me = Lᵢ + [(n/2 − F₍ᵢ₋₁₎) / fᵢ]·A",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>M</mi><mi>e</mi><mo>=</mo><msub><mi>L</mi><mi>i</mi></msub><mo>+</mo><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mfrac><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>−</mo><msub><mi>F</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><msub><mi>f</mi><mi>i</mi></msub></mfrac><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mi>A</mi></mrow></math>",
+  "donde": [
+   [
+    "Lᵢ",
+    "límite inferior de la clase mediana"
+   ],
+   [
+    "F₍ᵢ₋₁₎",
+    "acumulada de la clase anterior"
+   ],
+   [
+    "fᵢ",
+    "frecuencia de esa clase"
+   ],
+   [
+    "A",
+    "amplitud"
+   ]
+  ],
+  "expr": "Li+((n/2-Fa)/fi)*A",
+  "vars": [
+   {
+    "id": "Li",
+    "label": "Límite inferior Lᵢ de la clase mediana"
+   },
+   {
+    "id": "n",
+    "label": "Total de datos n"
+   },
+   {
+    "id": "Fa",
+    "label": "Frecuencia acumulada de la clase anterior F₍ᵢ₋₁₎"
+   },
+   {
+    "id": "fi",
+    "label": "Frecuencia de la clase mediana fᵢ"
+   },
+   {
+    "id": "A",
+    "label": "Amplitud A"
+   }
+  ],
+  "map": {
+   "L_i": "Li",
+   "n": "n",
+   "F_i−1": "Fa",
+   "f_i": "fi",
+   "A": "A"
+  }
+ },
+ {
+  "id": "modaagr",
+  "subject": "estadistica",
+  "cat": "Tema 3 · Medidas de posición",
+  "name": "Moda (datos agrupados)",
+  "short": "",
+  "icon": "chart",
+  "plain": "Mo = Lᵢ + [d₁ / (d₁ + d₂)]·A",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>M</mi><mi>o</mi><mo>=</mo><msub><mi>L</mi><mi>i</mi></msub><mo>+</mo><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mfrac><msub><mi>d</mi><mn>1</mn></msub><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>+</mo><msub><mi>d</mi><mn>2</mn></msub></mrow></mfrac><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mi>A</mi></mrow></math>",
+  "donde": [
+   [
+    "Lᵢ",
+    "límite inferior de la clase modal"
+   ],
+   [
+    "d₁ y d₂",
+    "diferencia de frecuencia con la clase anterior y la siguiente"
+   ],
+   [
+    "A",
+    "amplitud"
+   ]
+  ],
+  "expr": "Li+(d1/(d1+d2))*A",
+  "vars": [
+   {
+    "id": "Li",
+    "label": "Límite inferior Lᵢ de la clase modal"
+   },
+   {
+    "id": "d1",
+    "label": "d₁ (diferencia con la clase anterior)"
+   },
+   {
+    "id": "d2",
+    "label": "d₂ (diferencia con la clase siguiente)"
+   },
+   {
+    "id": "A",
+    "label": "Amplitud A"
+   }
+  ],
+  "map": {
+   "L_i": "Li",
+   "d_1": "d1",
+   "d_2": "d2",
+   "A": "A"
+  }
+ },
+ {
+  "id": "cuantilagr",
+  "subject": "estadistica",
+  "cat": "Tema 3 · Medidas de posición",
+  "name": "Cuartil, decil o percentil (agrupados)",
+  "short": "Cₖ · Q, D o P en datos agrupados",
+  "icon": "chart",
+  "plain": "Cₖ = Lᵢ + [(k·n/m − F₍ᵢ₋₁₎) / fᵢ]·A",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>C</mi><mi>k</mi></msub><mo>=</mo><msub><mi>L</mi><mi>i</mi></msub><mo>+</mo><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mfrac><mrow><mfrac><mrow><mi>k</mi><mo>·</mo><mi>n</mi></mrow><mi>m</mi></mfrac><mo>−</mo><msub><mi>F</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><msub><mi>f</mi><mi>i</mi></msub></mfrac><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mi>A</mi></mrow></math>",
+  "donde": [
+   [
+    "Cₖ",
+    "cuantil de orden k"
+   ],
+   [
+    "m",
+    "4 (cuartiles), 10 (deciles) o 100 (percentiles)"
+   ],
+   [
+    "Lᵢ",
+    "límite real inferior de la clase que contiene al cuantil"
+   ],
+   [
+    "F₍ᵢ₋₁₎",
+    "acumulada de la clase anterior"
+   ],
+   [
+    "fᵢ",
+    "frecuencia de esa clase"
+   ],
+   [
+    "A",
+    "amplitud"
+   ]
+  ],
+  "expr": "Li+((k*n/m-Fa)/fi)*A",
+  "vars": [
+   {
+    "id": "Li",
+    "label": "Límite inferior Lᵢ de la clase del cuantil"
+   },
+   {
+    "id": "k",
+    "label": "Orden k (ej. 3 para Q₃)"
+   },
+   {
+    "id": "n",
+    "label": "Total de datos n"
+   },
+   {
+    "id": "m",
+    "label": "m (4 cuartiles, 10 deciles, 100 percentiles)"
+   },
+   {
+    "id": "Fa",
+    "label": "Acumulada de la clase anterior F₍ᵢ₋₁₎"
+   },
+   {
+    "id": "fi",
+    "label": "Frecuencia de esa clase fᵢ"
+   },
+   {
+    "id": "A",
+    "label": "Amplitud A"
+   }
+  ],
+  "map": {
+   "L_i": "Li",
+   "k": "k",
+   "n": "n",
+   "m": "m",
+   "F_i−1": "Fa",
+   "f_i": "fi",
+   "A": "A"
+  }
+ },
+ {
+  "id": "varianza",
+  "subject": "estadistica",
+  "cat": "Tema 4 · Medidas de dispersión",
+  "name": "Varianza muestral",
+  "short": "",
+  "icon": "sigma",
+  "plain": "s² = Σ(xᵢ − x̄)² / (n − 1)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "s²",
+    "varianza"
+   ],
+   [
+    "xᵢ",
+    "cada dato"
+   ],
+   [
+    "x̄",
+    "media"
+   ],
+   [
+    "n",
+    "número de datos"
+   ]
+  ],
+  "fn": "varianza",
+  "vars": [
+   {
+    "id": "x",
+    "label": "Datos (separados por comas)",
+    "list": true
+   }
+  ]
+ },
+ {
+  "id": "varcalc",
+  "subject": "estadistica",
+  "cat": "Tema 4 · Medidas de dispersión",
+  "name": "Varianza muestral (forma de cálculo)",
+  "short": "s² · con totales",
+  "icon": "sigma",
+  "plain": "s² = [Σxᵢ² − (Σxᵢ)²/n] / (n − 1)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msup><msub><mi>x</mi><mi>i</mi></msub><mn>2</mn></msup><mo>−</mo><mfrac><mrow><msup><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>x</mi><mi>i</mi></msub></mrow><mn>2</mn></msup></mrow><mi>n</mi></mfrac></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "s²",
+    "varianza muestral"
+   ],
+   [
+    "Σxᵢ",
+    "suma de los datos"
+   ],
+   [
+    "Σxᵢ²",
+    "suma de los cuadrados de los datos"
+   ],
+   [
+    "n",
+    "número de datos"
+   ],
+   [
+    "Nota",
+    "forma práctica con totales; da lo mismo que la definición"
+   ]
+  ]
+ },
+ {
+  "id": "varagr",
+  "subject": "estadistica",
+  "cat": "Tema 4 · Medidas de dispersión",
+  "name": "Varianza (datos agrupados)",
+  "short": "",
+  "icon": "sigma",
+  "plain": "s² = Σ fᵢ(xᵢ − x̄)² / (n − 1)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>k</mi></munderover><msub><mi>f</mi><mi>i</mi></msub><mspace width=\"0.167em\"></mspace><msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "fᵢ",
+    "frecuencia de la clase i"
+   ],
+   [
+    "xᵢ",
+    "marca de clase"
+   ],
+   [
+    "x̄",
+    "media"
+   ],
+   [
+    "k",
+    "número de clases"
+   ],
+   [
+    "n",
+    "Σfᵢ (total de datos)"
+   ]
+  ],
+  "fn": "varAgr",
+  "vars": [
+   {
+    "id": "x",
+    "label": "Marcas de clase xᵢ (separadas por comas)",
+    "list": true,
+    "ph": "Ej.: 12, 17, 22, 27"
+   },
+   {
+    "id": "f",
+    "label": "Frecuencias fᵢ (en el mismo orden)",
+    "list": true,
+    "ph": "Ej.: 4, 9, 6, 3"
+   }
+  ]
+ },
+ {
+  "id": "desv",
+  "subject": "estadistica",
+  "cat": "Tema 4 · Medidas de dispersión",
+  "name": "Desviación estándar",
+  "short": "",
+  "icon": "sigma",
+  "plain": "s = √s²",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>s</mi><mo>=</mo><msqrt><msup><mi>s</mi><mn>2</mn></msup></msqrt></mrow></math>",
+  "donde": [
+   [
+    "s",
+    "desviación estándar"
+   ],
+   [
+    "s²",
+    "varianza"
+   ]
+  ],
+  "fn": "desv",
+  "vars": [
+   {
+    "id": "x",
+    "label": "Datos (separados por comas)",
+    "list": true
+   }
+  ]
+ },
+ {
+  "id": "cv",
+  "subject": "estadistica",
+  "cat": "Tema 4 · Medidas de dispersión",
+  "name": "Coeficiente de variación",
+  "short": "CV · variabilidad relativa",
+  "icon": "chart",
+  "plain": "CV = (s / x̄)·100 %",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>C</mi><mi>V</mi><mo>=</mo><mfrac><mi>s</mi><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover></mfrac><mo>×</mo><mn>100</mn><mspace width=\"0.167em\"></mspace><mi>%</mi></mrow></math>",
+  "donde": [
+   [
+    "CV",
+    "variabilidad relativa (en %)"
+   ],
+   [
+    "s",
+    "desviación estándar"
+   ],
+   [
+    "x̄",
+    "media"
+   ]
+  ],
+  "fn": "cv",
+  "unit": "%",
+  "vars": [
+   {
+    "id": "x",
+    "label": "Datos (separados por comas)",
+    "list": true
+   }
+  ]
+ },
+ {
+  "id": "ric",
+  "subject": "estadistica",
+  "cat": "Tema 4 · Medidas de dispersión",
+  "name": "Rango intercuartílico",
+  "short": "RIC · variación del 50 % central",
+  "icon": "list",
+  "plain": "RIC = Q₃ − Q₁",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>R</mi><mi>I</mi><mi>C</mi><mo>=</mo><msub><mi>Q</mi><mn>3</mn></msub><mo>−</mo><msub><mi>Q</mi><mn>1</mn></msub></mrow></math>",
+  "donde": [
+   [
+    "RIC",
+    "rango intercuartílico"
+   ],
+   [
+    "Q₁ y Q₃",
+    "primer y tercer cuartil"
+   ]
+  ],
+  "expr": "q3-q1",
+  "vars": [
+   {
+    "id": "q1",
+    "label": "Primer cuartil Q₁"
+   },
+   {
+    "id": "q3",
+    "label": "Tercer cuartil Q₃"
+   }
+  ],
+  "map": {
+   "Q_1": "q1",
+   "Q_3": "q3"
+  }
+ },
+ {
+  "id": "atipicos",
+  "subject": "estadistica",
+  "cat": "Tema 4 · Medidas de dispersión",
+  "name": "Límites de valores atípicos",
+  "short": "RIC · rango intercuartílico (Q₃ − Q₁)",
+  "icon": "list",
+  "plain": "[Q₁ − 1,5·RIC ; Q₃ + 1,5·RIC]",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo stretchy=\"true\" form=\"prefix\">[</mo><mspace width=\"0.167em\"></mspace><msub><mi>Q</mi><mn>1</mn></msub><mo>−</mo><mn>1</mn><mo>,</mo><mn>5</mn><mspace width=\"0.167em\"></mspace><mi>R</mi><mi>I</mi><mi>C</mi><mspace width=\"0.333em\"></mspace><mo>;</mo><mspace width=\"0.333em\"></mspace><msub><mi>Q</mi><mn>3</mn></msub><mo>+</mo><mn>1</mn><mo>,</mo><mn>5</mn><mspace width=\"0.167em\"></mspace><mi>R</mi><mi>I</mi><mi>C</mi><mspace width=\"0.167em\"></mspace><mo stretchy=\"true\" form=\"postfix\">]</mo></mrow></math>",
+  "donde": [
+   [
+    "Q₁ y Q₃",
+    "primer y tercer cuartil"
+   ],
+   [
+    "RIC",
+    "Q₃ − Q₁. Fuera de estos límites, el dato es atípico"
+   ]
+  ],
+  "fn": "atip",
+  "vars": [
+   {
+    "id": "q1",
+    "label": "Primer cuartil Q₁"
+   },
+   {
+    "id": "q3",
+    "label": "Tercer cuartil Q₃"
+   }
+  ],
+  "map": {
+   "Q_1": "q1",
+   "Q_3": "q3"
+  }
+ },
+ {
+  "id": "ap2",
+  "subject": "estadistica",
+  "cat": "Tema 5 · Medidas de forma",
+  "name": "Coeficiente de asimetría de Pearson",
+  "short": "AP₂ · sesgo de la distribución",
+  "icon": "chart",
+  "plain": "AP₂ = 3(x̄ − Me) / s",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>A</mi><mrow><mi>P</mi><mn>2</mn></mrow></msub><mo>=</mo><mfrac><mrow><mn>3</mn><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo>−</mo><mi>M</mi><mi>e</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow><mi>s</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "x̄",
+    "media"
+   ],
+   [
+    "Me",
+    "mediana"
+   ],
+   [
+    "s",
+    "desviación estándar"
+   ],
+   [
+    "Resultado",
+    "positivo: cola a la derecha; negativo: cola a la izquierda; cerca de 0: simétrica"
+   ]
+  ],
+  "expr": "3*(xb-Me)/s",
+  "vars": [
+   {
+    "id": "xb",
+    "label": "Media x̄"
+   },
+   {
+    "id": "Me",
+    "label": "Mediana Me"
+   },
+   {
+    "id": "s",
+    "label": "Desviación estándar s"
+   }
+  ],
+  "map": {
+   "x̄": "xb",
+   "Me": "Me",
+   "s": "s"
+  }
+ },
+ {
+  "id": "sumasdev",
+  "subject": "estadistica",
+  "cat": "Tema 6 · Correlación y regresión",
+  "name": "Sumas de desviaciones (Sxy, Sxx, Syy)",
+  "short": "base de r y de la recta",
+  "icon": "chart",
+  "plain": "Sxy = Σ(xᵢ − x̄)(yᵢ − ȳ) ; Sxx = Σ(xᵢ − x̄)² ; Syy = Σ(yᵢ − ȳ)²",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><msub><mi>S</mi><mi>x</mi><mi>y</mi></msub><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover></mrow><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover></mrow><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>S</mi><mi>x</mi><mi>x</mi></msub><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover></mrow><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>S</mi><mi>y</mi><mi>y</mi></msub><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover></mrow><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "Sxy",
+    "suma de productos cruzados"
+   ],
+   [
+    "Sxx y Syy",
+    "sumas de cuadrados de X y de Y"
+   ],
+   [
+    "x̄, ȳ",
+    "medias de X e Y"
+   ],
+   [
+    "Forma rápida",
+    "Sxy = Σxᵢyᵢ − (Σxᵢ)(Σyᵢ)/n ; Sxx = Σxᵢ² − (Σxᵢ)²/n ; Syy = Σyᵢ² − (Σyᵢ)²/n"
+   ]
+  ]
+ },
+ {
+  "id": "pearson",
+  "subject": "estadistica",
+  "cat": "Tema 6 · Correlación y regresión",
+  "name": "Correlación de Pearson",
+  "short": "r · de −1 a +1",
+  "icon": "chart",
+  "plain": "r = Σ(xᵢ − x̄)(yᵢ − ȳ) / √[Σ(xᵢ − x̄)²·Σ(yᵢ − ȳ)²]",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow><msqrt><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></msqrt></mfrac></mrow></math>",
+  "donde": [
+   [
+    "r",
+    "coeficiente de correlación (−1 a 1)"
+   ],
+   [
+    "xᵢ, yᵢ",
+    "cada par de datos"
+   ],
+   [
+    "x̄, ȳ",
+    "medias de X e Y"
+   ],
+   [
+    "n",
+    "número de pares"
+   ]
+  ],
+  "fn": "pearson",
+  "vars": [
+   {
+    "id": "x",
+    "label": "Datos X (separados por comas)",
+    "list": true,
+    "ph": "Ej.: 1, 2, 3, 4, 5"
+   },
+   {
+    "id": "y",
+    "label": "Datos Y (mismo orden y cantidad)",
+    "list": true,
+    "ph": "Ej.: 2, 4, 5, 4, 6"
+   }
+  ]
+ },
+ {
+  "id": "pendiente",
+  "subject": "estadistica",
+  "cat": "Tema 6 · Correlación y regresión",
+  "name": "Pendiente",
+  "short": "",
+  "icon": "chart",
+  "plain": "b = Sxy / Sxx",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>b</mi><mo>=</mo><mfrac><msub><mi>S</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><msub><mi>S</mi><mrow><mi>x</mi><mi>x</mi></mrow></msub></mfrac></mrow></math>",
+  "donde": [
+   [
+    "b",
+    "pendiente"
+   ],
+   [
+    "Sxy",
+    "Σ(xᵢ − x̄)(yᵢ − ȳ)"
+   ],
+   [
+    "Sxx",
+    "Σ(xᵢ − x̄)²"
+   ]
+  ],
+  "fn": "pendiente",
+  "vars": [
+   {
+    "id": "x",
+    "label": "Datos X (separados por comas)",
+    "list": true,
+    "ph": "Ej.: 1, 2, 3, 4, 5"
+   },
+   {
+    "id": "y",
+    "label": "Datos Y (mismo orden y cantidad)",
+    "list": true,
+    "ph": "Ej.: 2, 4, 5, 4, 6"
+   }
+  ]
+ },
+ {
+  "id": "intercepto",
+  "subject": "estadistica",
+  "cat": "Tema 6 · Correlación y regresión",
+  "name": "Intercepto",
+  "short": "",
+  "icon": "chart",
+  "plain": "a = ȳ − b·x̄",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>a</mi><mo>=</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover><mo>−</mo><mi>b</mi><mspace width=\"0.167em\"></mspace><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover></mrow></math>",
+  "donde": [
+   [
+    "a",
+    "valor de Y cuando X = 0"
+   ],
+   [
+    "ȳ y x̄",
+    "medias"
+   ],
+   [
+    "b",
+    "pendiente"
+   ]
+  ],
+  "expr": "yb-b*xb",
+  "vars": [
+   {
+    "id": "yb",
+    "label": "Media de Y (ȳ)"
+   },
+   {
+    "id": "b",
+    "label": "Pendiente b"
+   },
+   {
+    "id": "xb",
+    "label": "Media de X (x̄)"
+   }
+  ],
+  "map": {
+   "ȳ": "yb",
+   "b": "b",
+   "x̄": "xb"
+  }
+ },
+ {
+  "id": "recta",
+  "subject": "estadistica",
+  "cat": "Tema 6 · Correlación y regresión",
+  "name": "Recta de regresión",
+  "short": "",
+  "icon": "chart",
+  "plain": "ŷ = a + b·x",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mspace width=\"0.167em\"></mspace><mi>x</mi></mrow></math>",
+  "donde": [
+   [
+    "ŷ",
+    "valor estimado de Y"
+   ],
+   [
+    "x",
+    "valor de X para el que se predice"
+   ]
+  ],
+  "expr": "a+b*x",
+  "vars": [
+   {
+    "id": "a",
+    "label": "Intercepto a"
+   },
+   {
+    "id": "b",
+    "label": "Pendiente b"
+   },
+   {
+    "id": "x",
+    "label": "Valor de X a predecir"
+   }
+  ],
+  "map": {
+   "a": "a",
+   "b": "b",
+   "x": "x"
+  }
+ },
+ {
+  "id": "r2",
+  "subject": "estadistica",
+  "cat": "Tema 6 · Correlación y regresión",
+  "name": "Coeficiente de determinación",
+  "short": "R² · variación explicada",
+  "icon": "chart",
+  "plain": "R² = r²",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msup><mi>r</mi><mn>2</mn></msup></mrow></math>",
+  "donde": [
+   [
+    "R²",
+    "proporción de la variación de Y explicada por el modelo (0 a 1)"
+   ],
+   [
+    "r",
+    "correlación de Pearson"
+   ]
+  ]
+ },
+ {
+  "id": "indice",
+  "subject": "estadistica",
+  "cat": "Tema 7 · Números índice",
+  "name": "Índice simple",
+  "short": "I · número índice (período base = 100)",
+  "icon": "list",
+  "plain": "Iₜ = (Pₜ / P₀)·100",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>I</mi><mi>t</mi></msub><mo>=</mo><mfrac><msub><mi>P</mi><mi>t</mi></msub><msub><mi>P</mi><mn>0</mn></msub></mfrac><mo>×</mo><mn>100</mn></mrow></math>",
+  "donde": [
+   [
+    "Iₜ",
+    "índice en t"
+   ],
+   [
+    "Pₜ",
+    "precio actual"
+   ],
+   [
+    "P₀",
+    "precio del período base"
+   ]
+  ],
+  "expr": "Pt/P0*100",
+  "vars": [
+   {
+    "id": "Pt",
+    "label": "Precio actual Pₜ"
+   },
+   {
+    "id": "P0",
+    "label": "Precio del período base P₀"
+   }
+  ],
+  "map": {
+   "P_t": "Pt",
+   "P_0": "P0"
+  }
+ },
+ {
+  "id": "varpct",
+  "subject": "estadistica",
+  "cat": "Tema 7 · Números índice",
+  "name": "Variación porcentual",
+  "short": "Δ% · cambio entre períodos",
+  "icon": "list",
+  "plain": "Δ% = (Iₜ − Iₜ₋₁) / Iₜ₋₁ × 100",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>Δ</mi><mi>%</mi><mo>=</mo><mfrac><mrow><msub><mi>I</mi><mi>t</mi></msub><mo>−</mo><msub><mi>I</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><msub><mi>I</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mfrac><mo>×</mo><mn>100</mn></mrow></math>",
+  "donde": [
+   [
+    "Iₜ e Iₜ₋₁",
+    "índices de dos períodos consecutivos con la misma base"
+   ],
+   [
+    "Resultado",
+    "con un índice de precios es la tasa de inflación"
+   ]
+  ],
+  "expr": "(It-Ia)/Ia*100",
+  "unit": "%",
+  "vars": [
+   {
+    "id": "It",
+    "label": "Índice del período Iₜ"
+   },
+   {
+    "id": "Ia",
+    "label": "Índice del período anterior Iₜ₋₁"
+   }
+  ],
+  "map": {
+   "I_t": "It",
+   "I_t−1": "Ia"
+  }
+ },
+ {
+  "id": "laspeyres",
+  "subject": "estadistica",
+  "cat": "Tema 7 · Números índice",
+  "name": "Índice de Laspeyres",
+  "short": "LP · cantidades de la base",
+  "icon": "list",
+  "plain": "LP = Σ(pᵢₜ·qᵢ₀) / Σ(pᵢ₀·qᵢ₀) × 100",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>L</mi><mi>P</mi><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>p</mi><mrow><mi>i</mi><mi>t</mi></mrow></msub><mspace width=\"0.167em\"></mspace><msub><mi>q</mi><mrow><mi>i</mi><mn>0</mn></mrow></msub></mrow><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>p</mi><mrow><mi>i</mi><mn>0</mn></mrow></msub><mspace width=\"0.167em\"></mspace><msub><mi>q</mi><mrow><mi>i</mi><mn>0</mn></mrow></msub></mrow></mfrac><mo>×</mo><mn>100</mn></mrow></math>",
+  "donde": [
+   [
+    "pᵢₜ, pᵢ₀",
+    "precio del bien i en t y en la base"
+   ],
+   [
+    "qᵢ₀",
+    "cantidad del bien i en la base"
+   ],
+   [
+    "n",
+    "número de bienes"
+   ]
+  ],
+  "fn": "laspeyres",
+  "vars": [
+   {
+    "id": "pt",
+    "label": "Precios actuales pᵢₜ (separados por comas)",
+    "list": true,
+    "ph": "Ej.: 5, 8, 3"
+   },
+   {
+    "id": "p0",
+    "label": "Precios base pᵢ₀ (mismo orden)",
+    "list": true,
+    "ph": "Ej.: 4, 6, 3"
+   },
+   {
+    "id": "q0",
+    "label": "Cantidades base qᵢ₀ (mismo orden)",
+    "list": true,
+    "ph": "Ej.: 10, 20, 15"
+   }
+  ]
+ },
+ {
+  "id": "compl",
+  "subject": "estadistica",
+  "cat": "Tema 8 · Probabilidad",
+  "name": "Regla del complemento",
+  "short": "lo contrario de A",
+  "icon": "sigma",
+  "plain": "P(Aᶜ) = 1 − P(A)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><msup><mi>A</mi><mi>c</mi></msup><mo>)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mrow><mi>P</mi><mo>(</mo><mi>A</mi><mo>)</mo></mrow></mrow></math>",
+  "donde": [
+   [
+    "Aᶜ",
+    "suceso contrario de A"
+   ]
+  ]
+ },
+ {
+  "id": "adic",
+  "subject": "estadistica",
+  "cat": "Tema 8 · Probabilidad",
+  "name": "Regla de la adición",
+  "short": "A o B",
+  "icon": "sigma",
+  "plain": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow><mo>)</mo></mrow><mo>=</mo><mrow><mi>P</mi><mo>(</mo><mi>A</mi><mo>)</mo></mrow><mo>+</mo><mrow><mi>P</mi><mo>(</mo><mi>B</mi><mo>)</mo></mrow><mo>−</mo><mrow><mi>P</mi><mo>(</mo><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow><mo>)</mo></mrow></mrow></math>",
+  "donde": [
+   [
+    "P(A ∪ B)",
+    "probabilidad de A o B"
+   ],
+   [
+    "P(A ∩ B)",
+    "probabilidad de A y B a la vez"
+   ]
+  ]
+ },
+ {
+  "id": "condic",
+  "subject": "estadistica",
+  "cat": "Tema 8 · Probabilidad",
+  "name": "Probabilidad condicional",
+  "short": "A dado que ocurrió B",
+  "icon": "sigma",
+  "plain": "P(A | B) = P(A ∩ B) / P(B)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><mrow><mi>A</mi><mo>∣</mo><mi>B</mi></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mi>P</mi><mo>(</mo><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow><mo>)</mo></mrow><mrow><mi>P</mi><mo>(</mo><mi>B</mi><mo>)</mo></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "P(A | B)",
+    "probabilidad de A dado que ocurrió B"
+   ],
+   [
+    "Condición",
+    "válida si P(B) > 0"
+   ]
+  ]
+ },
+ {
+  "id": "ptotal",
+  "subject": "estadistica",
+  "cat": "Tema 8 · Probabilidad",
+  "name": "Probabilidad total",
+  "short": "P(B) con varias causas",
+  "icon": "sigma",
+  "plain": "P(B) = Σ P(B | Aᵢ)·P(Aᵢ)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><mi>B</mi><mo>)</mo></mrow><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><mrow><mi>P</mi><mo>(</mo><mrow><mi>B</mi><mo>∣</mo><msub><mi>A</mi><mi>i</mi></msub></mrow><mo>)</mo></mrow><mspace width=\"0.167em\"></mspace><mrow><mi>P</mi><mo>(</mo><msub><mi>A</mi><mi>i</mi></msub><mo>)</mo></mrow></mrow></math>",
+  "donde": [
+   [
+    "Aᵢ",
+    "causas mutuamente excluyentes que cubren todo el espacio muestral"
+   ],
+   [
+    "P(B | Aᵢ)",
+    "probabilidad de B bajo la causa i"
+   ],
+   [
+    "P(Aᵢ)",
+    "probabilidad de la causa i"
+   ]
+  ]
+ },
+ {
+  "id": "bayes",
+  "subject": "estadistica",
+  "cat": "Tema 8 · Probabilidad",
+  "name": "Teorema de Bayes",
+  "short": "de qué causa viene lo observado",
+  "icon": "sigma",
+  "plain": "P(Aᵢ|B) = P(B|Aᵢ)·P(Aᵢ) / Σ P(B|Aⱼ)·P(Aⱼ)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><msub><mi>A</mi><mi>i</mi></msub><mo>∣</mo><mi>B</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mrow><mi>P</mi><mo>(</mo><mi>B</mi><mo>∣</mo><msub><mi>A</mi><mi>i</mi></msub><mo>)</mo></mrow><mspace width=\"0.167em\"></mspace><mrow><mi>P</mi><mo>(</mo><msub><mi>A</mi><mi>i</mi></msub><mo>)</mo></mrow></mrow><mrow><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>k</mi></munderover><mrow><mi>P</mi><mo>(</mo><mi>B</mi><mo>∣</mo><msub><mi>A</mi><mi>j</mi></msub><mo>)</mo></mrow><mspace width=\"0.167em\"></mspace><mrow><mi>P</mi><mo>(</mo><msub><mi>A</mi><mi>j</mi></msub><mo>)</mo></mrow></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "P(Aᵢ|B)",
+    "probabilidad de la causa Aᵢ dado que ocurrió B"
+   ],
+   [
+    "P(Aᵢ)",
+    "probabilidad inicial de la causa i"
+   ],
+   [
+    "P(B|Aᵢ)",
+    "probabilidad de B bajo la causa i"
+   ],
+   [
+    "k",
+    "número de causas (excluyentes y exhaustivas)"
+   ]
+  ],
+  "fn": "bayes",
+  "vars": [
+   {
+    "id": "pa",
+    "label": "Probabilidades iniciales P(Aⱼ) (suman 1)",
+    "list": true,
+    "ph": "Ej.: 0,5, 0,3, 0,2"
+   },
+   {
+    "id": "pb",
+    "label": "Probabilidades P(B|Aⱼ) (mismo orden)",
+    "list": true,
+    "ph": "Ej.: 0,01, 0,02, 0,05"
+   },
+   {
+    "id": "i",
+    "label": "Número de la causa i que quieres calcular (1, 2, 3…)"
+   }
+  ]
+ },
+ {
+  "id": "comb",
+  "subject": "estadistica",
+  "cat": "Tema 8 · Probabilidad",
+  "name": "Combinaciones",
+  "short": "elegir r de n sin orden",
+  "icon": "sigma",
+  "plain": "C(n, r) = n! / [r!(n − r)!]",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>C</mi><mrow><mi>n</mi><mo>,</mo><mi>r</mi></mrow></msub><mo>=</mo><mrow><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mi>r</mi><mo>!</mo><mo>(</mo><mi>n</mi><mo>−</mo><mi>r</mi><mo>)</mo><mo>!</mo></mrow></mfrac><mo>=</mo><mfrac linethickness=\"0\"><mi>n</mi><mi>r</mi></mfrac></mrow></mrow></math>",
+  "donde": [
+   [
+    "C(n, r)",
+    "formas de elegir r elementos de n sin importar el orden"
+   ],
+   [
+    "n!",
+    "factorial de n"
+   ]
+  ],
+  "fn": "comb",
+  "vars": [
+   {
+    "id": "n",
+    "label": "Total de elementos n"
+   },
+   {
+    "id": "r",
+    "label": "Elementos a elegir r"
+   }
+  ],
+  "map": {
+   "n": "n",
+   "r": "r"
+  }
+ },
+ {
+  "id": "binom",
+  "subject": "estadistica",
+  "cat": "Tema 9 · Distribuciones de probabilidad",
+  "name": "Distribución binomial",
+  "short": "éxitos en n ensayos",
+  "icon": "sigma",
+  "plain": "P(X = x) = C(n, x)·pˣ·qⁿ⁻ˣ",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><mi>X</mi><mo>=</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac linethickness=\"0\"><mi>n</mi><mi>x</mi></mfrac><mspace width=\"0.167em\"></mspace><msup><mi>p</mi><mi>x</mi></msup><mspace width=\"0.167em\"></mspace><msup><mi>q</mi><mrow><mi>n</mi><mo>−</mo><mi>x</mi></mrow></msup></mrow></math>",
+  "donde": [
+   [
+    "x",
+    "número de éxitos"
+   ],
+   [
+    "n",
+    "número de ensayos independientes"
+   ],
+   [
+    "p",
+    "probabilidad de éxito en cada ensayo"
+   ],
+   [
+    "q",
+    "1 − p"
+   ],
+   [
+    "Media y varianza",
+    "np y npq"
+   ]
+  ],
+  "fn": "binom",
+  "vars": [
+   {
+    "id": "n",
+    "label": "Número de ensayos n"
+   },
+   {
+    "id": "x",
+    "label": "Número de éxitos x"
+   },
+   {
+    "id": "p",
+    "label": "Probabilidad de éxito p (entre 0 y 1)"
+   }
+  ],
+  "map": {
+   "n": "n",
+   "x": "x",
+   "p": "p"
+  }
+ },
+ {
+  "id": "poisson",
+  "subject": "estadistica",
+  "cat": "Tema 9 · Distribuciones de probabilidad",
+  "name": "Distribución de Poisson",
+  "short": "sucesos en un intervalo",
+  "icon": "sigma",
+  "plain": "P(X = x) = e^(−λ)·λˣ / x!",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mi>P</mi><mo>(</mo><mi>X</mi><mo>=</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mo>−</mo><mi>λ</mi></mrow></msup><mspace width=\"0.167em\"></mspace><msup><mi>λ</mi><mi>x</mi></msup></mrow><mrow><mi>x</mi><mo>!</mo></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "x",
+    "número de sucesos"
+   ],
+   [
+    "λ",
+    "número medio de sucesos en el intervalo"
+   ],
+   [
+    "e",
+    "≈ 2,71828"
+   ],
+   [
+    "Media y varianza",
+    "ambas iguales a λ"
+   ]
+  ],
+  "fn": "poisson",
+  "vars": [
+   {
+    "id": "lam",
+    "label": "Número medio de sucesos λ"
+   },
+   {
+    "id": "x",
+    "label": "Número de sucesos x"
+   }
+  ],
+  "map": {
+   "λ": "lam",
+   "x": "x"
+  }
+ },
+ {
+  "id": "eemedia",
+  "subject": "estadistica",
+  "cat": "Tema 10 · Inferencia estadística",
+  "name": "Error estándar de la media",
+  "short": "σ de la media muestral",
+  "icon": "chart",
+  "plain": "σx̄ = σ / √n",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>σ</mi><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover></msub><mo>=</mo><mfrac><mi>σ</mi><mrow><msqrt><mi>n</mi></msqrt></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "σx̄",
+    "desviación estándar de la media muestral"
+   ],
+   [
+    "σ",
+    "desviación estándar poblacional"
+   ],
+   [
+    "n",
+    "tamaño de la muestra"
+   ]
+  ]
+ },
+ {
+  "id": "icmedia",
+  "subject": "estadistica",
+  "cat": "Tema 10 · Inferencia estadística",
+  "name": "Intervalo de confianza para la media (σ desconocida)",
+  "short": "x̄ ± t · s/√n",
+  "icon": "chart",
+  "plain": "x̄ ± t(α/2, n−1)·s/√n",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo>±</mo><msub><mi>t</mi><mrow><mi>α</mi><mo>/</mo><mn>2</mn><mo>,</mo><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mspace width=\"0.167em\"></mspace><mfrac><mi>s</mi><mrow><msqrt><mi>n</mi></msqrt></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "x̄",
+    "media muestral"
+   ],
+   [
+    "t(α/2, n−1)",
+    "valor crítico t con n − 1 grados de libertad"
+   ],
+   [
+    "s",
+    "desviación estándar muestral"
+   ],
+   [
+    "n",
+    "tamaño de la muestra"
+   ]
+  ]
+ },
+ {
+  "id": "icprop",
+  "subject": "estadistica",
+  "cat": "Tema 10 · Inferencia estadística",
+  "name": "Intervalo de confianza para una proporción",
+  "short": "p̂ ± Z · error",
+  "icon": "chart",
+  "plain": "p̂ ± Z(α/2)·√[p̂(1 − p̂)/n]",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mover><mi>p</mi><mo accent=\"true\">̂</mo></mover><mo>±</mo><msub><mi>Z</mi><mrow><mi>α</mi><mo>/</mo><mn>2</mn></mrow></msub><mspace width=\"0.167em\"></mspace><msqrt><mfrac><mrow><mover><mi>p</mi><mo accent=\"true\">̂</mo></mover><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>−</mo><mover><mi>p</mi><mo accent=\"true\">̂</mo></mover></mrow><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow><mi>n</mi></mfrac></msqrt></mrow></math>",
+  "donde": [
+   [
+    "p̂",
+    "proporción muestral"
+   ],
+   [
+    "Z(α/2)",
+    "valor crítico de la normal (1,96 para 95 %)"
+   ],
+   [
+    "n",
+    "tamaño de la muestra"
+   ]
+  ]
+ },
+ {
+  "id": "tstat",
+  "subject": "estadistica",
+  "cat": "Tema 10 · Inferencia estadística",
+  "name": "Estadístico t para la media",
+  "short": "contraste de la media",
+  "icon": "chart",
+  "plain": "t = (x̄ − μ₀) / (s/√n)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo>−</mo><msub><mi>μ</mi><mn>0</mn></msub></mrow><mrow><mfrac><mi>s</mi><mrow><msqrt><mi>n</mi></msqrt></mrow></mfrac></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "x̄",
+    "media muestral"
+   ],
+   [
+    "μ₀",
+    "valor hipotético de la media"
+   ],
+   [
+    "s",
+    "desviación estándar muestral"
+   ],
+   [
+    "n",
+    "tamaño de la muestra"
+   ]
+  ]
+ },
+ {
+  "id": "velocidad",
+  "subject": "fisica",
+  "cat": "Cinemática",
+  "name": "Velocidad media",
+  "tex": "v = d / t",
+  "short": "Distancia entre tiempo",
+  "icon": "zap",
+  "expr": "d/t",
+  "unit": "m/s",
+  "vars": [
+   {
+    "id": "d",
+    "label": "Distancia d (m)",
+    "meaning": "Distancia recorrida, en metros"
+   },
+   {
+    "id": "t",
+    "label": "Tiempo t (s)",
+    "meaning": "Tiempo empleado, en segundos"
+   }
+  ]
+ },
+ {
+  "id": "molaridad",
+  "subject": "quimica",
+  "cat": "Disoluciones",
+  "name": "Molaridad",
+  "tex": "M = n / V",
+  "short": "Moles por litro",
+  "icon": "flask",
+  "expr": "n/V",
+  "unit": "mol/L",
+  "vars": [
+   {
+    "id": "n",
+    "label": "Moles de soluto n (mol)",
+    "meaning": "Cantidad de soluto"
+   },
+   {
+    "id": "V",
+    "label": "Volumen V (L)",
+    "meaning": "Volumen de la disolución, en litros"
+   }
+  ]
+ },
+ {
+  "id": "f2-coulomb",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Ley de Coulomb",
+  "short": "",
+  "icon": "zap",
+  "plain": "F = k(|q₁q₂|)/r²",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>F</mi><mo>=</mo><mi>k</mi><mfrac><mrow><mo stretchy=\"true\" form=\"prefix\">|</mo><msub><mi>q</mi><mn>1</mn></msub><msub><mi>q</mi><mn>2</mn></msub><mo stretchy=\"true\" form=\"postfix\">|</mo></mrow><msup><mi>r</mi><mn>2</mn></msup></mfrac></mrow></math>",
+  "donde": [
+   [
+    "F",
+    "magnitud de la fuerza eléctrica entre las dos cargas, en newtons (N)."
+   ],
+   [
+    "k",
+    "constante de Coulomb; vale aproximadamente 9×10⁹ N·m²/C²."
+   ],
+   [
+    "q₁, q₂",
+    "valores de las dos cargas puntuales, en coulombs (C)."
+   ],
+   [
+    "r",
+    "distancia que separa las cargas, en metros (m). Si se duplica, la fuerza se reduce a la cuarta parte."
+   ]
+  ]
+ },
+ {
+  "id": "f2-campoE",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Campo eléctrico de una carga puntual",
+  "short": "",
+  "icon": "zap",
+  "plain": "E = k(|Q|)/r²",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>E</mi><mo>=</mo><mi>k</mi><mfrac><mrow><mo stretchy=\"true\" form=\"prefix\">|</mo><mi>Q</mi><mo stretchy=\"true\" form=\"postfix\">|</mo></mrow><msup><mi>r</mi><mn>2</mn></msup></mfrac></mrow></math>",
+  "donde": [
+   [
+    "E",
+    "intensidad del campo eléctrico en el punto considerado, en N/C."
+   ],
+   [
+    "k",
+    "constante de Coulomb (9×10⁹ N·m²/C²)."
+   ],
+   [
+    "Q",
+    "carga que genera el campo, en coulombs (C); su signo indica si el campo sale (+) o entra (−)."
+   ],
+   [
+    "r",
+    "distancia desde la carga hasta el punto, en metros (m)."
+   ]
+  ]
+ },
+ {
+  "id": "f2-potencialV",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Potencial eléctrico de una carga puntual",
+  "short": "",
+  "icon": "zap",
+  "plain": "V = kQ/r",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>V</mi><mo>=</mo><mi>k</mi><mfrac><mi>Q</mi><mi>r</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "V",
+    "potencial eléctrico en el punto, en volts (V). Es escalar."
+   ],
+   [
+    "k",
+    "constante de Coulomb (9×10⁹ N·m²/C²)."
+   ],
+   [
+    "Q",
+    "carga que genera el potencial, en coulombs (C), con su signo."
+   ],
+   [
+    "r",
+    "distancia desde la carga hasta el punto, en metros (m)."
+   ]
+  ]
+ },
+ {
+  "id": "f2-trabajoE",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Trabajo en un campo eléctrico",
+  "short": "",
+  "icon": "zap",
+  "plain": "W = qV ; V = W/q",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>W</mi><mo>=</mo><mi>q</mi><mi>V</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>V</mi><mo>=</mo><mfrac><mi>W</mi><mi>q</mi></mfrac></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "W",
+    "trabajo o energía transferida al mover la carga, en joules (J)."
+   ],
+   [
+    "q",
+    "carga que se desplaza, en coulombs (C)."
+   ],
+   [
+    "V",
+    "diferencia de potencial entre los dos puntos, en volts (V). 1 V = 1 J/C."
+   ]
+  ]
+ },
+ {
+  "id": "f2-corriente",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Corriente eléctrica",
+  "short": "",
+  "icon": "zap",
+  "plain": "I = Q/t",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>I</mi><mo>=</mo><mfrac><mi>Q</mi><mi>t</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "I",
+    "corriente eléctrica, en amperes (A)."
+   ],
+   [
+    "Q",
+    "carga que atraviesa la sección del conductor, en coulombs (C)."
+   ],
+   [
+    "t",
+    "tiempo que dura el paso de la carga, en segundos (s). 1 A = 1 C/s."
+   ]
+  ]
+ },
+ {
+  "id": "f2-resistividad",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Resistencia de un conductor",
+  "short": "",
+  "icon": "zap",
+  "plain": "R = ρL/A",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>R</mi><mo>=</mo><mi>ρ</mi><mfrac><mi>L</mi><mi>A</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "R",
+    "resistencia eléctrica del conductor, en ohms (Ω)."
+   ],
+   [
+    "ρ",
+    "resistividad del material, en Ω·m (baja en el cobre, muy alta en los aislantes)."
+   ],
+   [
+    "L",
+    "longitud del conductor, en metros (m); más largo, más resistencia."
+   ],
+   [
+    "A",
+    "área de la sección transversal, en m²; más grueso, menos resistencia."
+   ]
+  ]
+ },
+ {
+  "id": "f2-ohm",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Ley de Ohm",
+  "short": "",
+  "icon": "zap",
+  "plain": "V = IR ; I = V/R ; R = V/I",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>V</mi><mo>=</mo><mi>I</mi><mi>R</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>I</mi><mo>=</mo><mfrac><mi>V</mi><mi>R</mi></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><mi>R</mi><mo>=</mo><mfrac><mi>V</mi><mi>I</mi></mfrac></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "V",
+    "voltaje o diferencia de potencial aplicada, en volts (V)."
+   ],
+   [
+    "I",
+    "corriente que circula, en amperes (A)."
+   ],
+   [
+    "R",
+    "resistencia del componente, en ohms (Ω). Vale para componentes óhmicos."
+   ]
+  ]
+ },
+ {
+  "id": "f2-potencia",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Potencia eléctrica",
+  "short": "",
+  "icon": "zap",
+  "plain": "P = VI",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>P</mi><mo>=</mo><mi>V</mi><mi>I</mi></mrow></math>",
+  "donde": [
+   [
+    "P",
+    "potencia, es decir, la energía transferida por segundo, en watts (W)."
+   ],
+   [
+    "V",
+    "voltaje entre los extremos del elemento, en volts (V)."
+   ],
+   [
+    "I",
+    "corriente que lo atraviesa, en amperes (A)."
+   ]
+  ]
+ },
+ {
+  "id": "f2-joule",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Potencia disipada (efecto Joule)",
+  "short": "",
+  "icon": "zap",
+  "plain": "P = I²R ; P = V²/R",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>P</mi><mo>=</mo><msup><mi>I</mi><mn>2</mn></msup><mi>R</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>P</mi><mo>=</mo><mfrac><msup><mi>V</mi><mn>2</mn></msup><mi>R</mi></mfrac></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "P",
+    "potencia convertida en calor en la resistencia, en watts (W)."
+   ],
+   [
+    "I",
+    "corriente que circula por la resistencia, en amperes (A); se usa la primera forma si la conoces."
+   ],
+   [
+    "V",
+    "voltaje en la resistencia, en volts (V); se usa la segunda forma si lo conoces."
+   ],
+   [
+    "R",
+    "resistencia, en ohms (Ω)."
+   ]
+  ]
+ },
+ {
+  "id": "f2-energiaE",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Energía eléctrica consumida",
+  "short": "",
+  "icon": "zap",
+  "plain": "E = Pt",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>E</mi><mo>=</mo><mi>P</mi><mi>t</mi></mrow></math>",
+  "donde": [
+   [
+    "E",
+    "energía consumida, en kWh (facturas) o en joules (J)."
+   ],
+   [
+    "P",
+    "potencia del equipo, en kW o W."
+   ],
+   [
+    "t",
+    "tiempo de funcionamiento, en horas o segundos. 1 kWh = 3,6×10⁶ J."
+   ]
+  ]
+ },
+ {
+  "id": "f2-kirchhoffI",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Ley de corrientes de Kirchhoff (nodos)",
+  "short": "",
+  "icon": "zap",
+  "plain": "Σ I_entrada = Σ I_salida",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>∑</mo><msub><mi>I</mi><mtext mathvariant=\"normal\">entrada</mtext></msub><mo>=</mo><mo>∑</mo><msub><mi>I</mi><mtext mathvariant=\"normal\">salida</mtext></msub></mrow></math>",
+  "donde": [
+   [
+    "I_entrada",
+    "corrientes que llegan al nodo, en amperes (A)."
+   ],
+   [
+    "I_salida",
+    "corrientes que salen del nodo, en amperes (A). Expresa la conservación de la carga."
+   ]
+  ]
+ },
+ {
+  "id": "f2-kirchhoffV",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Ley de voltajes de Kirchhoff (mallas)",
+  "short": "",
+  "icon": "zap",
+  "plain": "Σ V = 0",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>∑</mo><mi>V</mi><mo>=</mo><mn>0</mn></mrow></math>",
+  "donde": [
+   [
+    "V",
+    "cada subida (fuentes) y caída (resistencias) de voltaje en una malla cerrada, en volts (V). Las subidas se compensan con las caídas; expresa la conservación de la energía."
+   ]
+  ]
+ },
+ {
+  "id": "f2-serie",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Resistencias en serie",
+  "short": "",
+  "icon": "zap",
+  "plain": "R_eq = R₁ + R₂ + R₃ + …",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>R</mi><mtext mathvariant=\"normal\">eq</mtext></msub><mo>=</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><msub><mi>R</mi><mn>3</mn></msub><mo>+</mo><mi>…</mi></mrow></math>",
+  "donde": [
+   [
+    "R_eq",
+    "resistencia equivalente del conjunto, en ohms (Ω)."
+   ],
+   [
+    "R₁, R₂, R₃",
+    "resistencias individuales, en ohms (Ω)."
+   ],
+   [
+    "Nota",
+    "la corriente es la misma en todas y el voltaje se reparte entre ellas."
+   ]
+  ]
+ },
+ {
+  "id": "f2-paralelo",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Resistencias en paralelo",
+  "short": "",
+  "icon": "zap",
+  "plain": "1/R_eq = 1/R₁ + 1/R₂ + 1/R₃ + … ; R_eq = R₁R₂/(R₁ + R₂)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mfrac><mn>1</mn><msub><mi>R</mi><mtext mathvariant=\"normal\">eq</mtext></msub></mfrac><mo>=</mo><mfrac><mn>1</mn><msub><mi>R</mi><mn>1</mn></msub></mfrac><mo>+</mo><mfrac><mn>1</mn><msub><mi>R</mi><mn>2</mn></msub></mfrac><mo>+</mo><mfrac><mn>1</mn><msub><mi>R</mi><mn>3</mn></msub></mfrac><mo>+</mo><mi>…</mi></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>R</mi><mtext mathvariant=\"normal\">eq</mtext></msub><mo>=</mo><mfrac><mrow><msub><mi>R</mi><mn>1</mn></msub><msub><mi>R</mi><mn>2</mn></msub></mrow><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow></mfrac></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "R_eq",
+    "resistencia equivalente, en ohms (Ω); siempre menor que la menor de las resistencias."
+   ],
+   [
+    "R₁, R₂, R₃",
+    "resistencias de cada rama, en ohms (Ω)."
+   ],
+   [
+    "Nota",
+    "la segunda expresión es el atajo para solo dos resistencias; el voltaje es el mismo en todas las ramas."
+   ]
+  ]
+ },
+ {
+  "id": "f2-vAlterno",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Voltaje alterno instantáneo",
+  "short": "",
+  "icon": "zap",
+  "plain": "v(t) = V_max sen (ω t)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>v</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>t</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>=</mo><msub><mi>V</mi><mo>max</mo></msub><mo>sen</mo><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>ω</mi><mi>t</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow></math>",
+  "donde": [
+   [
+    "v(t)",
+    "voltaje en el instante t, en volts (V)."
+   ],
+   [
+    "V_max",
+    "valor máximo o amplitud de la onda, en volts (V)."
+   ],
+   [
+    "ω",
+    "frecuencia angular, en rad/s."
+   ],
+   [
+    "t",
+    "tiempo, en segundos (s). La calculadora debe estar en radianes."
+   ]
+  ]
+ },
+ {
+  "id": "f2-omegaT",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Frecuencia angular y periodo",
+  "short": "",
+  "icon": "zap",
+  "plain": "ω = 2π f ; T = 1/f",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>ω</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>f</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>T</mi><mo>=</mo><mfrac><mn>1</mn><mi>f</mi></mfrac></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "ω",
+    "frecuencia angular, en radianes por segundo (rad/s)."
+   ],
+   [
+    "f",
+    "frecuencia, en hertz (Hz): ciclos por segundo."
+   ],
+   [
+    "T",
+    "periodo, en segundos (s): duración de un ciclo. A 60 Hz, T ≈ 16,7 ms."
+   ]
+  ]
+ },
+ {
+  "id": "f2-rms",
+  "subject": "fisica2",
+  "cat": "Parte I · Electrostática y fundamentos de electricidad",
+  "name": "Valor eficaz (RMS)",
+  "short": "",
+  "icon": "zap",
+  "plain": "V_rms = (V_max)/(√2) ; I_rms = (I_max)/(√2)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><msub><mi>V</mi><mtext mathvariant=\"normal\">rms</mtext></msub><mo>=</mo><mfrac><msub><mi>V</mi><mo>max</mo></msub><msqrt><mn>2</mn></msqrt></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>I</mi><mtext mathvariant=\"normal\">rms</mtext></msub><mo>=</mo><mfrac><msub><mi>I</mi><mo>max</mo></msub><msqrt><mn>2</mn></msqrt></mfrac></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "V_rms, I_rms",
+    "voltaje y corriente eficaces; producen el mismo calor que una corriente continua. Son los valores de 120 V o 220 V de la red."
+   ],
+   [
+    "V_max, I_max",
+    "valores máximos de la onda alterna (V y A)."
+   ]
+  ]
+ },
+ {
+  "id": "f2-fuerzaCarga",
+  "subject": "fisica2",
+  "cat": "Parte II · Magnetismo y generación eléctrica",
+  "name": "Fuerza magnética sobre una carga en movimiento",
+  "short": "",
+  "icon": "zap",
+  "plain": "F = qvB sen θ",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>F</mi><mo>=</mo><mi>q</mi><mi>v</mi><mi>B</mi><mo>sen</mo><mi>θ</mi></mrow></math>",
+  "donde": [
+   [
+    "F",
+    "magnitud de la fuerza magnética, en newtons (N)."
+   ],
+   [
+    "q",
+    "carga que se mueve, en coulombs (C)."
+   ],
+   [
+    "v",
+    "velocidad de la carga, en m/s."
+   ],
+   [
+    "B",
+    "campo magnético, en teslas (T)."
+   ],
+   [
+    "θ",
+    "ángulo entre la velocidad y el campo. Máxima a 90° y nula a 0°."
+   ]
+  ]
+ },
+ {
+  "id": "f2-fuerzaCable",
+  "subject": "fisica2",
+  "cat": "Parte II · Magnetismo y generación eléctrica",
+  "name": "Fuerza magnética sobre un conductor",
+  "short": "",
+  "icon": "zap",
+  "plain": "F = BIL sen θ",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>F</mi><mo>=</mo><mi>B</mi><mi>I</mi><mi>L</mi><mo>sen</mo><mi>θ</mi></mrow></math>",
+  "donde": [
+   [
+    "F",
+    "fuerza magnética sobre el conductor, en newtons (N)."
+   ],
+   [
+    "B",
+    "campo magnético, en teslas (T)."
+   ],
+   [
+    "I",
+    "corriente del conductor, en amperes (A)."
+   ],
+   [
+    "L",
+    "longitud del conductor que está dentro del campo, en metros (m)."
+   ],
+   [
+    "θ",
+    "ángulo entre la corriente y el campo."
+   ]
+  ]
+ },
+ {
+  "id": "f2-Bcable",
+  "subject": "fisica2",
+  "cat": "Parte II · Magnetismo y generación eléctrica",
+  "name": "Campo magnético de un cable largo",
+  "short": "",
+  "icon": "zap",
+  "plain": "B = (μ₀I)/(2π r)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>B</mi><mo>=</mo><mfrac><mrow><msub><mi>μ</mi><mn>0</mn></msub><mi>I</mi></mrow><mrow><mn>2</mn><mi>π</mi><mi>r</mi></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "B",
+    "campo magnético a la distancia r del cable, en teslas (T)."
+   ],
+   [
+    "μ₀",
+    "permeabilidad del vacío: 4π×10⁻⁷ T·m/A."
+   ],
+   [
+    "I",
+    "corriente del cable, en amperes (A)."
+   ],
+   [
+    "r",
+    "distancia perpendicular desde el cable, en metros (m)."
+   ]
+  ]
+ },
+ {
+  "id": "f2-Bsolenoide",
+  "subject": "fisica2",
+  "cat": "Parte II · Magnetismo y generación eléctrica",
+  "name": "Campo magnético de un solenoide",
+  "short": "",
+  "icon": "zap",
+  "plain": "B = μ₀N/LI",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>B</mi><mo>=</mo><msub><mi>μ</mi><mn>0</mn></msub><mfrac><mi>N</mi><mi>L</mi></mfrac><mi>I</mi></mrow></math>",
+  "donde": [
+   [
+    "B",
+    "campo magnético dentro del solenoide, en teslas (T)."
+   ],
+   [
+    "μ₀",
+    "permeabilidad del vacío: 4π×10⁻⁷ T·m/A."
+   ],
+   [
+    "N",
+    "número total de vueltas de la bobina."
+   ],
+   [
+    "L",
+    "longitud del solenoide, en metros (m); N/L son las vueltas por metro."
+   ],
+   [
+    "I",
+    "corriente, en amperes (A)."
+   ]
+  ]
+ },
+ {
+  "id": "f2-femGen",
+  "subject": "fisica2",
+  "cat": "Parte II · Magnetismo y generación eléctrica",
+  "name": "Fem máxima de un generador",
+  "short": "",
+  "icon": "zap",
+  "plain": "ℰ_max = NBAω",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>ℰ</mi><mo>max</mo></msub><mo>=</mo><mi>N</mi><mi>B</mi><mi>A</mi><mi>ω</mi></mrow></math>",
+  "donde": [
+   [
+    "ℰ_max",
+    "fem máxima producida por la bobina que gira, en volts (V)."
+   ],
+   [
+    "N",
+    "número de vueltas de la bobina."
+   ],
+   [
+    "B",
+    "campo magnético, en teslas (T)."
+   ],
+   [
+    "A",
+    "área de la bobina, en m²."
+   ],
+   [
+    "ω",
+    "velocidad angular de giro, en rad/s (ω = 2πf)."
+   ]
+  ]
+ },
+ {
+  "id": "f2-flujo",
+  "subject": "fisica2",
+  "cat": "Parte III · Inducción magnética y máquinas eléctricas",
+  "name": "Flujo magnético",
+  "short": "",
+  "icon": "zap",
+  "plain": "Φ = BA cos θ",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>Φ</mi><mo>=</mo><mi>B</mi><mi>A</mi><mo>cos</mo><mi>θ</mi></mrow></math>",
+  "donde": [
+   [
+    "Φ",
+    "flujo magnético a través de la superficie, en webers (Wb)."
+   ],
+   [
+    "B",
+    "campo magnético, en teslas (T)."
+   ],
+   [
+    "A",
+    "área de la superficie, en m²."
+   ],
+   [
+    "θ",
+    "ángulo entre B y la normal a la superficie: 0° da flujo máximo y 90° da flujo cero."
+   ]
+  ]
+ },
+ {
+  "id": "f2-faraday",
+  "subject": "fisica2",
+  "cat": "Parte III · Inducción magnética y máquinas eléctricas",
+  "name": "Ley de Faraday",
+  "short": "",
+  "icon": "zap",
+  "plain": "ℰ = - N(ΔΦ)/(Δ t)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>ℰ</mi><mo>=</mo><mo>−</mo><mi>N</mi><mfrac><mrow><mi>Δ</mi><mi>Φ</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "ℰ",
+    "fuerza electromotriz inducida, en volts (V)."
+   ],
+   [
+    "N",
+    "número de vueltas de la bobina."
+   ],
+   [
+    "ΔΦ",
+    "cambio del flujo magnético, en webers (Wb)."
+   ],
+   [
+    "Δt",
+    "tiempo en que ocurre ese cambio, en segundos (s). El signo negativo es la ley de Lenz: la corriente inducida se opone al cambio de flujo."
+   ]
+  ]
+ },
+ {
+  "id": "f2-femMov",
+  "subject": "fisica2",
+  "cat": "Parte III · Inducción magnética y máquinas eléctricas",
+  "name": "Fem y corriente por movimiento",
+  "short": "",
+  "icon": "zap",
+  "plain": "ℰ = BLv sen θ ; I = (ℰ)/R",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>ℰ</mi><mo>=</mo><mi>B</mi><mi>L</mi><mi>v</mi><mo>sen</mo><mi>θ</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>I</mi><mo>=</mo><mfrac><mi>ℰ</mi><mi>R</mi></mfrac></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "ℰ",
+    "fem inducida entre los extremos del conductor, en volts (V)."
+   ],
+   [
+    "B",
+    "campo magnético, en teslas (T)."
+   ],
+   [
+    "L",
+    "longitud del conductor dentro del campo, en metros (m)."
+   ],
+   [
+    "v",
+    "velocidad del conductor, en m/s."
+   ],
+   [
+    "θ",
+    "ángulo entre v y B (si son perpendiculares, sen θ = 1)."
+   ],
+   [
+    "I, R",
+    "corriente inducida (A) y resistencia total del circuito (Ω)."
+   ]
+  ]
+ },
+ {
+  "id": "f2-trafoV",
+  "subject": "fisica2",
+  "cat": "Parte III · Inducción magnética y máquinas eléctricas",
+  "name": "Transformador: voltajes y vueltas",
+  "short": "",
+  "icon": "zap",
+  "plain": "V₁/V₂ = N₁/N₂ ; V₂ = V₁N₂/N₁",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mfrac><msub><mi>V</mi><mn>1</mn></msub><msub><mi>V</mi><mn>2</mn></msub></mfrac><mo>=</mo><mfrac><msub><mi>N</mi><mn>1</mn></msub><msub><mi>N</mi><mn>2</mn></msub></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>V</mi><mn>2</mn></msub><mo>=</mo><msub><mi>V</mi><mn>1</mn></msub><mfrac><msub><mi>N</mi><mn>2</mn></msub><msub><mi>N</mi><mn>1</mn></msub></mfrac></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "V₁, V₂",
+    "voltajes del primario y del secundario, en volts (V)."
+   ],
+   [
+    "N₁, N₂",
+    "número de vueltas de cada devanado."
+   ],
+   [
+    "Nota",
+    "si N₂ > N₁ el transformador eleva el voltaje; si N₂ < N₁ lo reduce. Solo funciona con corriente alterna."
+   ]
+  ]
+ },
+ {
+  "id": "f2-trafoI",
+  "subject": "fisica2",
+  "cat": "Parte III · Inducción magnética y máquinas eléctricas",
+  "name": "Transformador: corrientes y potencia",
+  "short": "",
+  "icon": "zap",
+  "plain": "I₁/I₂ = N₂/N₁ ; V₁I₁ = V₂I₂",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mfrac><msub><mi>I</mi><mn>1</mn></msub><msub><mi>I</mi><mn>2</mn></msub></mfrac><mo>=</mo><mfrac><msub><mi>N</mi><mn>2</mn></msub><msub><mi>N</mi><mn>1</mn></msub></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>V</mi><mn>1</mn></msub><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><msub><mi>V</mi><mn>2</mn></msub><msub><mi>I</mi><mn>2</mn></msub></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "I₁, I₂",
+    "corrientes del primario y del secundario, en amperes (A)."
+   ],
+   [
+    "N₁, N₂",
+    "vueltas del primario y del secundario."
+   ],
+   [
+    "V₁I₁ = V₂I₂",
+    "potencia de entrada igual a la de salida (transformador ideal): si el voltaje sube, la corriente baja."
+   ]
+  ]
+ },
+ {
+  "id": "f2-eficiencia",
+  "subject": "fisica2",
+  "cat": "Parte III · Inducción magnética y máquinas eléctricas",
+  "name": "Eficiencia",
+  "short": "",
+  "icon": "zap",
+  "plain": "η = P_salida/P_entrada × 100",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>η</mi><mo>=</mo><mfrac><msub><mi>P</mi><mtext mathvariant=\"normal\">salida</mtext></msub><msub><mi>P</mi><mtext mathvariant=\"normal\">entrada</mtext></msub></mfrac><mo>×</mo><mn>100</mn></mrow></math>",
+  "donde": [
+   [
+    "η",
+    "eficiencia, en porcentaje (%)."
+   ],
+   [
+    "P_salida",
+    "potencia útil que entrega la máquina, en watts (W)."
+   ],
+   [
+    "P_entrada",
+    "potencia que recibe, en watts (W). En máquinas reales η < 100 % por las pérdidas."
+   ]
+  ]
+ },
+ {
+  "id": "f2-velSinc",
+  "subject": "fisica2",
+  "cat": "Parte III · Inducción magnética y máquinas eléctricas",
+  "name": "Velocidad sincrónica",
+  "short": "",
+  "icon": "zap",
+  "plain": "nₛ = 120f/p",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>n</mi><mi>s</mi></msub><mo>=</mo><mfrac><mrow><mn>120</mn><mi>f</mi></mrow><mi>p</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "nₛ",
+    "velocidad del campo magnético giratorio, en rpm."
+   ],
+   [
+    "f",
+    "frecuencia de la red, en hertz (Hz)."
+   ],
+   [
+    "p",
+    "número de polos del motor. Ejemplo: 4 polos y 60 Hz dan 1800 rpm."
+   ]
+  ]
+ },
+ {
+  "id": "f2-deslizamiento",
+  "subject": "fisica2",
+  "cat": "Parte III · Inducción magnética y máquinas eléctricas",
+  "name": "Deslizamiento de un motor de inducción",
+  "short": "",
+  "icon": "zap",
+  "plain": "s = (nₛ - n)/nₛ",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>s</mi><mo>=</mo><mfrac><mrow><msub><mi>n</mi><mi>s</mi></msub><mo>−</mo><mi>n</mi></mrow><msub><mi>n</mi><mi>s</mi></msub></mfrac></mrow></math>",
+  "donde": [
+   [
+    "s",
+    "deslizamiento, adimensional (se puede expresar en %)."
+   ],
+   [
+    "nₛ",
+    "velocidad sincrónica, en rpm."
+   ],
+   [
+    "n",
+    "velocidad real del rotor, en rpm. Siempre es menor que nₛ en un motor de inducción."
+   ]
+  ]
+ }
+]
