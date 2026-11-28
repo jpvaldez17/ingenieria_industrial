@@ -111,7 +111,7 @@ function dtInner(){
 function dtFill(e){const x=dtCur();if(x)e.style.setProperty('--g',gcol(x.n));e.innerHTML=dtInner()}
 const dtHTML=()=>{
  if(!GL)loadGlos().then(()=>{const e=document.getElementById('dtec');if(e)dtFill(e)});
- const x=dtCur();return`<div class="dato dtec" id="dtec" style="--g:${x?gcol(x.n):'#336B75'}">${dtInner()}</div>`};
+ const x=dtCur();return`<div class="dato dtec" id="dtec" data-act="dtgo" style="--g:${x?gcol(x.n):'#336B75'}">${dtInner()}</div>`};
 
 /* ===== Pantallas ===== */
 function home(){
@@ -120,9 +120,9 @@ function home(){
  const favs=S.favs.map(f=>{const[sid,tid]=f.split('/'),t=topics(sid).find(x=>x.id==tid);return t?`<a class="row" href="#/tema/${f}">${ic('bookmark',16)}<span>${esc(t.t)}</span>${ic('chevR',16)}</a>`:''}).join('');
  const tl=(h,c,hz,i,t,sb)=>`<a class="acc" href="${h}" style="--c:${c};--haz:${hz}"><span class="bd">${ic(i,22)}</span><span class="at"><b>${t}</b><small>${sb}</small></span></a>`;
  return `<div class="search"><a href="#/buscar">${ic('search')}<span>Buscar materia, tema, fórmula…</span></a>${stand?'':`<button data-act="inst">${ic('download',16)} Instalar</button>`}</div>
- <div class="card cur curm" style="--c:var(--tq)"><a class="curh" href="#/materia/${cur}"><div class="r"><span><b>${s.name}</b> <small>· ${semTxt(cur)}</small></span>${ic('chevR',18)}</div><div class="bar"><i style="width:${p}%"></i></div></a>
+ <div class="card cur curm" style="--c:var(--tq)"><a class="curh" href="#/materia/${cur}"><div class="r"><span class="curt"><span class="curl">Datos de asignatura:</span> <b>${s.name}</b> <small>· ${semTxt(cur)}</small></span>${ic('chevR',18)}</div><div class="bar"><i style="width:${p}%"></i></div></a>
  <hr class="curs">
- <div class="curd"><strong><span class="curl">Datos de asignatura:</span> <em>${dt.t}</em></strong><p>${dt.p}</p><a class="pillb" href="${dt.href}">Más información ${ic('arrow',14)}</a></div></div>
+ <div class="curd"><strong>${dt.t}</strong><p>${dt.p}</p><a class="pillb" href="${dt.href}">Más información ${ic('arrow',14)}</a></div></div>
  ${dtHTML()}
  <h2 class="acch">${ic('grid',20)} ACCESOS DIRECTOS</h2>
  <div class="accs">${tl('#/materia/'+cur,'#1686c9','42,160,240',s.icon,s.short,D.sub[cur]?'Unidades y temas':'Próximamente')}${tl('#/formulario/'+cur,'#15965a','34,192,111','calc','Calculadoras','Fórmulas y cálculo')}${tl('#/biblioteca','#e67e00','255,122,0','lib','Biblioteca','PDF y apuntes')}${tl('#/carrera','#8b5e3c','185,28,40','cap','Mi carrera','Materias por semestre')}</div>
@@ -396,6 +396,7 @@ document.addEventListener('click',async e=>{
  else if(a=='open')lopen(+d.id);
  else if(a=='del')ldel(+d.id);
  else if(a=='vclose')closeVisor()
+ else if(a=='dtgo'){cat='eval';CAMF=null;location.hash='#/biblioteca'}
  else if(a=='dtn')dtMove(1);
  else if(a=='dtp')dtMove(-1);
  else if(a=='gfilt'){GP=!GP;gRefresh()}

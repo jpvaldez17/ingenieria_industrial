@@ -872,3 +872,9 @@ math .mo-f{color:#1f5fd1;font-size:.6em}
 .dato.dtec .db strong{color:#9b1c28}
 .dato.dtec .db p{color:#000}
 .dtec .dnav .ic{color:#ff2d3f!important}
+
+/* v81: etiqueta junto a la materia, flechas blancas y Dato técnico que abre el Glosario */
+.curt{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;min-width:0}
+.curd strong{color:var(--tq)}
+.dtec .dnav .ic{color:#fff!important}
+.dato.dtec{cursor:pointer}
