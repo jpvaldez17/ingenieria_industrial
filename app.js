@@ -22,7 +22,7 @@ book:'<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0
 Object.assign(I,{gear:'<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',x:'<path d="M18 6 6 18M6 6l12 12"/>',cloud:'<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>',refresh:'<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',ext:'<path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>',bookopen:'<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>',bulb:'<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/>',grid:'<rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/>',arrow:'<path d="M5 12h14M12 5l7 7-7 7"/>',download:'<path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/>'});
 const PAL=['#1d8fe0','#f97316','#16a34a','#e11d48','#7c3aed','#0d9488','#eab308','#db2777','#0ea5e9','#ef4444'];
 const ic=(n,s=20,f='none')=>`<svg class="ic" width="${s}" height="${s}" viewBox="0 0 24 24" fill="${f}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[n]||''}</svg>`;
-Object.assign(I,{upload:'<path d="M12 15V3"/><path d="m7 8 5-5 5 5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>',wa:'<path d="M3 21l1.65-4.9A9 9 0 1 1 8 19.4z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.3-1.3-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/>'});
+Object.assign(I,{upload:'<path d="M12 15V3"/><path d="m7 8 5-5 5 5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>'});
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const fmt=n=>typeof n==='number'?(+n.toFixed(4)).toLocaleString('es-BO',{maximumFractionDigits:4}):n;
@@ -401,16 +401,15 @@ document.addEventListener('click',async e=>{
  else if(a=='gfsec'){const n=+d.n;GF.has(n)?GF.delete(n):GF.add(n);gRefresh()}
  else if(a=='bkload'){const i=$('#bki');if(i)i.click()}
  else if(a=='bkdown')bkDown();
- else if(a=='bkshare')bkShare();
  else if(a=='gfclr'){GF.clear();gRefresh()}});
 
-/* ===== Respaldo del avance: descargar, compartir por WhatsApp y cargar un archivo JSON (notas, temas estudiados, favoritos…) ===== */
+/* ===== Respaldo del avance: descargar y cargar un archivo JSON (notas, temas estudiados, favoritos…) ===== */
 const BKK=['nord','last','favs','done','cur','notas','est','misf'];
 const bkFmt=t=>t?new Date(t).toLocaleString('es',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):null;
 const bkDates=()=>`<span><b>Última carga</b>${bkFmt(S.bk.carga)||'Sin cargas todavía'}</span><span><b>Último respaldo</b>${bkFmt(S.bk.resp)||'Sin respaldos todavía'}</span>`;
-function bkHTML(){const bt=(act,c,h,i,t,s)=>`<button class="bkbtn" data-act="${act}" style="--c:${c};--haz:${h}"><span class="bd">${ic(i,22)}</span><b>${t}</b><small>${s}</small></button>`;
+function bkHTML(){const bt=(act,c,h,i,t,s)=>`<button class="bkbtn" data-act="${act}" style="--c:${c};--haz:${h}"><span class="bd">${ic(i,22)}</span><span class="bkt"><b>${t}</b><small>${s}</small></span></button>`;
  return `<section class="bk"><h2 class="acch">${ic('cloud',20)} Respaldo del avance</h2>
- <div class="bkb">${bt('bkload','#22c55e','34,197,94','upload','Cargar datos','Desde un JSON')}${bt('bkdown','#dc2626','220,38,38','download','Descargar datos','Guardar JSON')}${bt('bkshare','#25d366','37,211,102','wa','WhatsApp','Compartir')}</div>
+ <div class="bkb">${bt('bkload','#22c55e','34,197,94','upload','Cargar datos','Desde un JSON')}${bt('bkdown','#dc2626','220,38,38','download','Descargar datos','Guardar JSON')}</div>
  <p class="bkd" id="bkd">${bkDates()}</p><input type="file" id="bki" accept=".json,.txt,application/json,text/plain" hidden></section>`}
 const bkRefresh=()=>{const e=$('#bkd');if(e)e.innerHTML=bkDates()};
 const bkPersist=()=>{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})};
@@ -419,12 +418,6 @@ const bkJSON=()=>JSON.stringify({app:'IndustriApp',tipo:'respaldo',version:1,fec
 const bkName=()=>{const d=new Date(),p=x=>String(x).padStart(2,'0');return `IndustriApp-respaldo-${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`};
 function bkSave(blob,name){const u=URL.createObjectURL(blob),l=document.createElement('a');l.href=u;l.download=name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
 async function bkDown(){try{bkSave(new Blob([bkJSON()],{type:'application/json'}),bkName()+'.json');await bkStamp('resp');bkPersist();toast('Respaldo descargado ✓')}catch(e){alert('No se pudo descargar el respaldo.')}}
-async function bkShare(){const js=bkJSON(),n=bkName(),opts=[[n+'.json','application/json'],[n+'.json','text/plain'],[n+'.txt','text/plain']];
- try{for(const[nm,ty]of opts){const f=new File([js],nm,{type:ty});
-   if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'Respaldo de IndustriApp'});await bkStamp('resp');bkPersist();toast('Respaldo compartido ✓');return}}}
- catch(e){if(e&&e.name=='AbortError')return}
- bkSave(new Blob([js],{type:'application/json'}),n+'.json');await bkStamp('resp');
- alert('Este navegador no permite compartir archivos desde la app. Se descargó el respaldo: envíalo por WhatsApp desde la carpeta Descargas.')}
 async function bkImport(file){let j;
  try{j=JSON.parse(await file.text())}catch(e){alert('El archivo no es un respaldo válido de IndustriApp.');return}
  const d=j&&j.app=='IndustriApp'&&j.datos&&typeof j.datos=='object'?j.datos:null;
