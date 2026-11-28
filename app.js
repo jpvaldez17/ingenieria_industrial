@@ -370,7 +370,7 @@ const swBlock=el=>{for(;el&&el!==document.body&&el.nodeType==1;el=el.parentEleme
 document.addEventListener('touchstart',e=>{if(e.touches.length!=1){swOk=false;return}const t=e.touches[0];swX=t.clientX;swY=t.clientY;swT=Date.now();swOk=swX>28&&swX<innerWidth-28&&!swBlock(e.target)},{passive:true});
 document.addEventListener('touchcancel',()=>{swOk=false},{passive:true});
 document.addEventListener('touchend',e=>{if(!swOk)return;swOk=false;const t=e.changedTouches[0],dx=t.clientX-swX,dy=t.clientY-swY;if(Math.abs(dx)<70||Math.abs(dx)<Math.abs(dy)*1.7||Date.now()-swT>700)return;if(String(getSelection()||''))return;const cur=document.querySelector('nav a.on');if(!cur)return;const j=SW_TABS.indexOf(cur.dataset.r)+(dx<0?1:-1);if(j<0||j>=SW_TABS.length)return;SLD=dx<0?'sl-n':'sl-p';const n=document.querySelector(`nav a[data-r="${SW_TABS[j]}"]`);if(n)n.click()},{passive:true});
-window.addEventListener('hashchange',async e=>{const oh='#'+((e.oldURL||'').split('#')[1]||'/inicio'),sc=SS.get('scr',{});sc[oh]=scrollY;SS.set('scr',sc);const rs=RESTORE;RESTORE=false;tab='c';scrollTo(0,0);await render();if(SLD){app.classList.remove('sl-n','sl-p');void app.offsetWidth;app.classList.add(SLD);SLD=''}if(rs){const y=SS.get('scr',{})[location.hash||'#/inicio'];if(y)scrollTo(0,y)}});
+window.addEventListener('hashchange',async e=>{if(SKIP){SKIP=false;return}const oh='#'+((e.oldURL||'').split('#')[1]||'/inicio'),sc=SS.get('scr',{});sc[oh]=scrollY;SS.set('scr',sc);const rs=RESTORE;RESTORE=false;tab='c';scrollTo(0,0);await render();if(SLD){app.classList.remove('sl-n','sl-p');void app.offsetWidth;app.classList.add(SLD);SLD=''}if(rs){const y=SS.get('scr',{})[location.hash||'#/inicio'];if(y)scrollTo(0,y)}});
 /* Al tocar otra pestaña del menú, vuelve al lugar donde la dejaste (materia, tema, fórmula…) y a su posición; tocar la pestaña activa va a su inicio */
 document.addEventListener('click',e=>{const n=e.target.closest&&e.target.closest('nav a[data-r]');if(!n||n.classList.contains('on'))return;const h=SS.get('lt',{})[n.dataset.r];if(!h||h===(location.hash||'#/inicio'))return;e.preventDefault();RESTORE=true;location.hash=h},true);
 
@@ -963,13 +963,48 @@ function sciKey(k0,el){const S_=SCI;let k=k0;
  else addC(TOK[k]||k);
  sciDraw()}
 
+/*BACKNAV-START*/
+/* ===== Botón «atrás» del sistema: sube un nivel (tema → materia → carrera → inicio) y al llegar a Inicio se cierra todo ===== */
+const SID=Math.random().toString(36).slice(2);let HI=0,CUR='#/inicio',SKIP=false,NORM=false;
+try{sessionStorage.removeItem('lt');sessionStorage.removeItem('scr');sessionStorage.removeItem('uopen')}catch(e){}
+try{history.replaceState({s:SID,i:0},'',location.pathname+location.search+'#/inicio')}catch(e){}
+const parOf=h=>{const[r,x]=String(h).replace(/^#\/?/,'').split('/');return !r||r=='inicio'?null:r=='materia'?'#/carrera':r=='tema'?'#/materia/'+x:r=='calc'?(x?'#/formulario/'+x:'#/formulario'):'#/inicio'};
+const resetOpen=()=>{UO.clear();OPEN.clear();GOPEN.clear();GQ='';GF.clear();try{sessionStorage.removeItem('lt');sessionStorage.removeItem('scr')}catch(e){}};
+const ovOpen=()=>{const p=document.getElementById('sci'),f=document.getElementById('af');return !!document.getElementById('vw')||!!(p&&!p.hidden)||!!(f&&!f.hidden)};
+const closeOv=()=>{closeVisor();sciClose();afClose()};
+const showAt=(j,t)=>{if(j===0&&t!=='#/inicio'){history.pushState({s:SID,i:1},'',t);HI=1}else{history.replaceState({s:SID,i:j},'',t);HI=j}};
+addEventListener('popstate',e=>{
+ const st=e.state,h=location.hash||'#/inicio',chg=h!==CUR;
+ if(NORM){NORM=false;HI=0;if(chg){history.replaceState({s:SID,i:0},'','#/inicio');SKIP=true}CUR='#/inicio';return}
+ if(!st){/* navegación nueva (enlace o botón del menú) */
+  HI++;history.replaceState({s:SID,i:HI},'');CUR=h;
+  if(h==='#/inicio'){resetOpen();if(HI>0){NORM=true;history.go(-HI)}}
+  return}
+ if(st.s!==SID){/* entradas de una sesión anterior: seguir hacia atrás y salir */
+  if(chg)SKIP=true;history.back();return}
+ const j=st.i;
+ if(j>=HI){HI=j;CUR=h;return}
+ /* retroceso del sistema */
+ if(chg)SKIP=true;
+ const cur=CUR;
+ if(ovOpen()){closeOv();showAt(j,cur);return}
+ const t=parOf(cur);
+ if(!t){history.back();return}
+ closeOv();CUR=t;tab='c';scrollTo(0,0);
+ if(t==='#/inicio'){
+  resetOpen();
+  if(j>0){history.replaceState({s:SID,i:j},'',t);HI=j;NORM=true;history.go(-j)}else{history.replaceState({s:SID,i:0},'',t);HI=0}
+ }else showAt(j,t);
+ render()});
+addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
+/*BACKNAV-END*/
 /* ===== Arranque, estado de conexión y PWA ===== */
 document.querySelectorAll('[data-i]').forEach(n=>n.innerHTML=ic(n.dataset.i,+n.dataset.s||22));
 (async()=>{
  const j=async u=>(await fetch(u)).json();
  try{D.career=await j('career.json');D.formulas=await j('formulas.json');D.fbase=D.formulas;D.sub={};
   S.nord=(await kvGet('nord'))||[];S.last=(await kvGet('last'))||{};S.favs=(await kvGet('favs'))||[];S.done=(await kvGet('done'))||[];S.sc=(await kvGet('sc'))||S.sc;S.cur=(await kvGet('cur'))||null;S.notas=(await kvGet('notas'))||{};S.est=(await kvGet('est'))||{};S.misf=(await kvGet('misf'))||[];S.bk=(await kvGet('bk'))||{};
-  if(/[?&]migrar\b/.test(location.search)){let c=0;for(const[k,s]of Object.entries(D.career.subjects))if(s.nota!=null&&S.notas[k]===undefined){S.notas[k]=s.nota;c++}await kvSet('notas',S.notas);history.replaceState(null,'',location.pathname+location.hash);setTimeout(()=>toast(c?`Notas copiadas a este celular: ${c}`:'No había notas por copiar'),700)}
+  if(/[?&]migrar\b/.test(location.search)){let c=0;for(const[k,s]of Object.entries(D.career.subjects))if(s.nota!=null&&S.notas[k]===undefined){S.notas[k]=s.nota;c++}await kvSet('notas',S.notas);history.replaceState(history.state,'',location.pathname+location.hash);setTimeout(()=>toast(c?`Notas copiadas a este celular: ${c}`:'No había notas por copiar'),700)}
  tx('kv','readwrite',s=>s.delete('gdrive')).catch(()=>{});mergeF();render();bkPersist()}
  catch(e){app.innerHTML='<div class="empty">No se pudieron cargar los datos. Abre la app desde un servidor (no con doble clic) o conéctate una vez a internet.</div>'}})();
 if('serviceWorker'in navigator){const had=navigator.serviceWorker.controller;
