@@ -947,3 +947,18 @@ math .mo-f{color:#1f5fd1;font-size:.6em}
 .thead.tm h1{color:#fff}
 .sec{background:#fff;border-radius:16px;padding:12px 14px;margin:12px 0}
 .sec h3{color:var(--tq)}
+
+/* v88: cabecera de la materia en gris oscuro con Volver blanco; avance más pequeño; tema: «Unidad N» arriba y solo el título debajo; guardar sin borde (ícono rojo, relleno negro al guardar); títulos de sección con ícono en círculo negro y color propio */
+.thead.sh{background:#23272b}
+.thead.sh .r .vb{height:36px;background:#fff;color:#111;border:0;box-sizing:border-box;padding-top:0;padding-bottom:0}
+.thead.sh .r .vb .bk{color:#111}
+.thead.sh .r .vb .ic{color:#e11d2e}
+.thead.sh small.pgt{font-size:.72rem;margin-top:2px}
+.thead.tm .r .icb[data-act="fav"]{border:0}
+.thead.tm .r .icb[data-act="fav"] .ic{color:#e11d2e}
+.sec h3{border-left:0;padding-left:0;gap:10px;color:var(--hc,var(--tq));margin-bottom:8px}
+.sec h3 .shi{flex:none;width:34px;height:34px;border-radius:50%;background:#111;display:grid;place-items:center;font-style:normal}
+.sec h3 .shi .ic{color:var(--hc,var(--tq))}
+.sec h3.hs-bookc{--hc:#8b5e3c}
+.sec h3.hs-gear{--hc:#9b1c28}
+.sec h3.hs-bulb{--hc:#0e9f8e}
