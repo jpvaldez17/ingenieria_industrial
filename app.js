@@ -22,6 +22,7 @@ book:'<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0
 Object.assign(I,{gear:'<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',x:'<path d="M18 6 6 18M6 6l12 12"/>',cloud:'<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>',refresh:'<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',ext:'<path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>',bookopen:'<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>',bulb:'<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/>',grid:'<rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/>',arrow:'<path d="M5 12h14M12 5l7 7-7 7"/>',download:'<path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/>'});
 const PAL=['#1d8fe0','#f97316','#16a34a','#e11d48','#7c3aed','#0d9488','#eab308','#db2777','#0ea5e9','#ef4444'];
 const ic=(n,s=20,f='none')=>`<svg class="ic" width="${s}" height="${s}" viewBox="0 0 24 24" fill="${f}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[n]||''}</svg>`;
+Object.assign(I,{upload:'<path d="M12 15V3"/><path d="m7 8 5-5 5 5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>',wa:'<path d="M3 21l1.65-4.9A9 9 0 1 1 8 19.4z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.3-1.3-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/>'});
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const fmt=n=>typeof n==='number'?(+n.toFixed(4)).toLocaleString('es-BO',{maximumFractionDigits:4}):n;
@@ -70,7 +71,7 @@ const kvGet=k=>tx('kv','readonly',s=>s.get(k)),kvSet=(k,v)=>tx('kv','readwrite',
 /* ===== Estado y datos (los contenidos viven en /data/*.json) ===== */
 const UOPEN=()=>{try{return JSON.parse(sessionStorage.getItem('uopen')||'[]')}catch(e){return[]}};
 document.addEventListener('toggle',e=>{const d=e.target;if(!d||!d.matches||!d.matches('details.unit[data-k]'))return;const k=d.dataset.k,a=UOPEN().filter(x=>x!==k);if(d.open)a.push(k);try{sessionStorage.setItem('uopen',JSON.stringify(a))}catch(e){}},true);
-let D={},S={nord:[],last:{},favs:[],done:[],misf:[],cur:null,notas:{},est:{},sc:{ok:0,bad:0}},tab='c',cat='pdf',fsub='estadistica';
+let D={},S={nord:[],last:{},favs:[],done:[],misf:[],cur:null,notas:{},est:{},sc:{ok:0,bad:0},bk:{}},tab='c',cat='pdf',fsub='estadistica';
 const save=()=>{kvSet('favs',S.favs);kvSet('done',S.done);kvSet('sc',S.sc)};
 /* Carga bajo demanda: el contenido de cada materia se descarga solo cuando se necesita (al abrirla o al buscar) */
 const subFetch={};
@@ -125,7 +126,7 @@ function home(){
  <h2 class="acch">${ic('grid',20)} ACCESOS DIRECTOS</h2>
  <div class="accs">${tl('#/materia/'+cur,'#1686c9','42,160,240',s.icon,s.short,D.sub[cur]?'Unidades y temas':'Próximamente')}${tl('#/formulario/'+cur,'#15965a','34,192,111','calc','Calculadoras','Fórmulas y cálculo')}${tl('#/biblioteca','#e67e00','255,122,0','lib','Biblioteca','PDF y apuntes')}${tl('#/carrera','#8b5e3c','185,28,40','cap','Mi carrera','Materias por semestre')}</div>
  ${favs?`<h2>Favoritos</h2><div class="card">${favs}</div>`:''}
- ${chartNotas()}`}
+ ${chartNotas()}${bkHTML()}`}
 
 /* Estado y nota de cada materia: lo que marques o escribas se guarda en este dispositivo */
 const ESTS=[['aprobada','Aprobada'],['curso','En curso'],['pendiente','Pendiente']];
@@ -398,7 +399,48 @@ document.addEventListener('click',async e=>{
  else if(a=='dtp')dtMove(-1);
  else if(a=='gfilt'){GP=!GP;gRefresh()}
  else if(a=='gfsec'){const n=+d.n;GF.has(n)?GF.delete(n):GF.add(n);gRefresh()}
+ else if(a=='bkload'){const i=$('#bki');if(i)i.click()}
+ else if(a=='bkdown')bkDown();
+ else if(a=='bkshare')bkShare();
  else if(a=='gfclr'){GF.clear();gRefresh()}});
+
+/* ===== Respaldo del avance: descargar, compartir por WhatsApp y cargar un archivo JSON (notas, temas estudiados, favoritos…) ===== */
+const BKK=['nord','last','favs','done','cur','notas','est','misf'];
+const bkFmt=t=>t?new Date(t).toLocaleString('es',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):null;
+const bkDates=()=>`<span><b>Última carga</b>${bkFmt(S.bk.carga)||'Sin cargas todavía'}</span><span><b>Último respaldo</b>${bkFmt(S.bk.resp)||'Sin respaldos todavía'}</span>`;
+function bkHTML(){const bt=(act,c,h,i,t,s)=>`<button class="bkbtn" data-act="${act}" style="--c:${c};--haz:${h}"><span class="bd">${ic(i,22)}</span><b>${t}</b><small>${s}</small></button>`;
+ return `<section class="bk"><h2 class="acch">${ic('cloud',20)} Respaldo del avance</h2>
+ <div class="bkb">${bt('bkload','#22c55e','34,197,94','upload','Cargar datos','Desde un JSON')}${bt('bkdown','#dc2626','220,38,38','download','Descargar datos','Guardar JSON')}${bt('bkshare','#25d366','37,211,102','wa','WhatsApp','Compartir')}</div>
+ <p class="bkd" id="bkd">${bkDates()}</p><input type="file" id="bki" accept=".json,.txt,application/json,text/plain" hidden></section>`}
+const bkRefresh=()=>{const e=$('#bkd');if(e)e.innerHTML=bkDates()};
+const bkPersist=()=>{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})};
+const bkStamp=async k=>{S.bk[k]=Date.now();await kvSet('bk',S.bk);bkRefresh()};
+const bkJSON=()=>JSON.stringify({app:'IndustriApp',tipo:'respaldo',version:1,fecha:new Date().toISOString(),datos:Object.fromEntries(BKK.map(k=>[k,S[k]]))},null,1);
+const bkName=()=>{const d=new Date(),p=x=>String(x).padStart(2,'0');return `IndustriApp-respaldo-${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`};
+function bkSave(blob,name){const u=URL.createObjectURL(blob),l=document.createElement('a');l.href=u;l.download=name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+async function bkDown(){try{bkSave(new Blob([bkJSON()],{type:'application/json'}),bkName()+'.json');await bkStamp('resp');bkPersist();toast('Respaldo descargado ✓')}catch(e){alert('No se pudo descargar el respaldo.')}}
+async function bkShare(){const js=bkJSON(),n=bkName(),opts=[[n+'.json','application/json'],[n+'.json','text/plain'],[n+'.txt','text/plain']];
+ try{for(const[nm,ty]of opts){const f=new File([js],nm,{type:ty});
+   if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'Respaldo de IndustriApp'});await bkStamp('resp');bkPersist();toast('Respaldo compartido ✓');return}}}
+ catch(e){if(e&&e.name=='AbortError')return}
+ bkSave(new Blob([js],{type:'application/json'}),n+'.json');await bkStamp('resp');
+ alert('Este navegador no permite compartir archivos desde la app. Se descargó el respaldo: envíalo por WhatsApp desde la carpeta Descargas.')}
+async function bkImport(file){let j;
+ try{j=JSON.parse(await file.text())}catch(e){alert('El archivo no es un respaldo válido de IndustriApp.');return}
+ const d=j&&j.app=='IndustriApp'&&j.datos&&typeof j.datos=='object'?j.datos:null;
+ if(!d){alert('El archivo no es un respaldo válido de IndustriApp.');return}
+ const arr=x=>Array.isArray(x)?x:[],obj=x=>x&&typeof x=='object'&&!Array.isArray(x)?x:{};
+ const nN=Object.values(obj(d.notas)).filter(v=>v!=null).length,nT=arr(d.done).length;
+ if(!confirm(`Respaldo del ${bkFmt(j.fecha)||'archivo'}:\n• ${nN} ${nN==1?'nota':'notas'}\n• ${nT} ${nT==1?'tema estudiado':'temas estudiados'}\n\nSe combinará con los datos de este dispositivo: no se borra nada de lo que ya tienes. Si una misma nota está en ambos, se usa la del archivo.\n\n¿Continuar?`))return;
+ try{S.notas={...S.notas,...obj(d.notas)};S.est={...S.est,...obj(d.est)};S.last={...S.last,...obj(d.last)};
+  S.done=[...new Set([...S.done,...arr(d.done)])];S.favs=[...new Set([...S.favs,...arr(d.favs)])];
+  S.nord=[...new Set([...arr(d.nord),...S.nord])].filter(k=>S.notas[k]!=null&&!isNaN(S.notas[k]));
+  const mf=new Map(S.misf.map(f=>[f.id,f]));arr(d.misf).forEach(f=>{if(f&&f.id!=null)mf.set(f.id,f)});S.misf=[...mf.values()];
+  if(!S.cur&&d.cur)S.cur=d.cur;
+  await Promise.all(['notas','est','last','done','favs','nord','misf','cur'].map(k=>kvSet(k,S[k])));
+  S.bk.carga=Date.now();await kvSet('bk',S.bk);bkPersist();mergeF();await render();toast('Datos cargados ✓')}
+ catch(e){alert('No se pudieron guardar los datos en este dispositivo.')}}
+document.addEventListener('change',e=>{const t=e.target;if(t&&t.id=='bki'){const f=t.files[0];t.value='';if(f)bkImport(f)}});
 
 const toast=m=>{let t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),1600)};
 const notaIn=k=>document.querySelector(`input.nota[data-k="${k}"]`),notaAc=k=>document.querySelector(`.nac[data-k="${k}"]`);
@@ -928,9 +970,9 @@ document.querySelectorAll('[data-i]').forEach(n=>n.innerHTML=ic(n.dataset.i,+n.d
 (async()=>{
  const j=async u=>(await fetch(u)).json();
  try{D.career=await j('career.json');D.formulas=await j('formulas.json');D.fbase=D.formulas;D.sub={};
-  S.nord=(await kvGet('nord'))||[];S.last=(await kvGet('last'))||{};S.favs=(await kvGet('favs'))||[];S.done=(await kvGet('done'))||[];S.sc=(await kvGet('sc'))||S.sc;S.cur=(await kvGet('cur'))||null;S.notas=(await kvGet('notas'))||{};S.est=(await kvGet('est'))||{};S.misf=(await kvGet('misf'))||[];
+  S.nord=(await kvGet('nord'))||[];S.last=(await kvGet('last'))||{};S.favs=(await kvGet('favs'))||[];S.done=(await kvGet('done'))||[];S.sc=(await kvGet('sc'))||S.sc;S.cur=(await kvGet('cur'))||null;S.notas=(await kvGet('notas'))||{};S.est=(await kvGet('est'))||{};S.misf=(await kvGet('misf'))||[];S.bk=(await kvGet('bk'))||{};
   if(/[?&]migrar\b/.test(location.search)){let c=0;for(const[k,s]of Object.entries(D.career.subjects))if(s.nota!=null&&S.notas[k]===undefined){S.notas[k]=s.nota;c++}await kvSet('notas',S.notas);history.replaceState(null,'',location.pathname+location.hash);setTimeout(()=>toast(c?`Notas copiadas a este celular: ${c}`:'No había notas por copiar'),700)}
- tx('kv','readwrite',s=>s.delete('gdrive')).catch(()=>{});mergeF();render()}
+ tx('kv','readwrite',s=>s.delete('gdrive')).catch(()=>{});mergeF();render();bkPersist()}
  catch(e){app.innerHTML='<div class="empty">No se pudieron cargar los datos. Abre la app desde un servidor (no con doble clic) o conéctate una vez a internet.</div>'}})();
 if('serviceWorker'in navigator){const had=navigator.serviceWorker.controller;
  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had)location.reload()});
