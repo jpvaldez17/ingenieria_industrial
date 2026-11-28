@@ -2487,26 +2487,22 @@
   ]
  },
  {
-  "id": "fm-proporcion",
+  "id": "fm-porcentaje",
   "subject": "fundmat",
   "cat": "Tema 1 · Aritmética y números reales",
-  "name": "Proporción (propiedad fundamental)",
+  "name": "Porcentaje",
   "short": "",
   "icon": "sigma",
-  "plain": "a/b = c/d ⇒ a · d = b · c",
-  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mfrac><mi>a</mi><mi>b</mi></mfrac><mo>=</mo><mfrac><mi>c</mi><mi>d</mi></mfrac><mo>⇒</mo><mi>a</mi><mo>⋅</mo><mi>d</mi><mo>=</mo><mi>b</mi><mo>⋅</mo><mi>c</mi></mrow></math>",
+  "plain": "p % = p/100",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>p</mi><mi>%</mi><mo>=</mo><mfrac><mi>p</mi><mn>100</mn></mfrac></mrow></math>",
   "donde": [
    [
-    "a, d",
-    "extremos de la proporción."
+    "p",
+    "valor del porcentaje (p = 15 significa 15 %)."
    ],
    [
-    "b, c",
-    "medios de la proporción."
-   ],
-   [
-    "Condición",
-    "b ≠ 0 y d ≠ 0; el producto de los extremos es igual al producto de los medios."
+    "Uso",
+    "el p % de una cantidad Q es (p/100)·Q; por ejemplo, el 15 % de 240 es 36."
    ]
   ]
  },
@@ -2535,34 +2531,14 @@
   ]
  },
  {
-  "id": "fm-valor-absoluto",
-  "subject": "fundmat",
-  "cat": "Tema 1 · Aritmética y números reales",
-  "name": "Valor absoluto",
-  "short": "",
-  "icon": "sigma",
-  "plain": "|x| = x si x ≥ 0 ; |x| = -x si x < 0",
-  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mrow><mo form=\"prefix\" stretchy=\"true\">|</mo><mi>x</mi><mo form=\"postfix\" stretchy=\"true\">|</mo></mrow><mo>=</mo><mi>x</mi><mrow><mtext mathvariant=\"normal\">si </mtext></mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd><mrow><mrow><mo form=\"prefix\" stretchy=\"true\">|</mo><mi>x</mi><mo form=\"postfix\" stretchy=\"true\">|</mo></mrow><mo>=</mo><mo>−</mo><mi>x</mi><mrow><mtext mathvariant=\"normal\">si </mtext></mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow></mtd></mtr></mtable></math>",
-  "donde": [
-   [
-    "x",
-    "número real."
-   ],
-   [
-    "|x|",
-    "distancia de x al cero en la recta numérica; nunca es negativo."
-   ]
-  ]
- },
- {
-  "id": "fm-cuadrado-binomio",
+  "id": "fm-productos-notables",
   "subject": "fundmat",
   "cat": "Tema 2 · Álgebra y polinomios",
-  "name": "Cuadrado de un binomio",
+  "name": "Productos notables",
   "short": "",
   "icon": "sigma",
-  "plain": "(a + b)² = a² + 2ab + b² ; (a - b)² = a² - 2ab + b²",
-  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><msup><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mtd></mtr><mtr><mtd><mrow><msup><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mtd></mtr></mtable></math>",
+  "plain": "(a + b)² = a² + 2ab + b² ; (a - b)² = a² - 2ab + b² ; (a + b)(a - b) = a² - b²",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><msup><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mtd></mtr><mtr><mtd><mrow><msup><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mtd></mtr><mtr><mtd><mrow><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mtd></mtr></mtable></math>",
   "donde": [
    [
     "a, b",
@@ -2571,26 +2547,10 @@
    [
     "2ab",
     "doble producto del primer por el segundo término; error frecuente: creer que (a + b)² = a² + b²."
-   ]
-  ]
- },
- {
-  "id": "fm-diferencia-cuadrados",
-  "subject": "fundmat",
-  "cat": "Tema 2 · Álgebra y polinomios",
-  "name": "Diferencia de cuadrados",
-  "short": "",
-  "icon": "sigma",
-  "plain": "(a + b)(a - b) = a² - b²",
-  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math>",
-  "donde": [
-   [
-    "a, b",
-    "términos de los binomios (números o expresiones algebraicas)."
    ],
    [
     "Uso",
-    "de derecha a izquierda sirve para factorizar a² − b² como producto de la suma por la diferencia."
+    "de derecha a izquierda sirven para factorizar: a² − b² = (a + b)(a − b)."
    ]
   ]
  },
@@ -2635,6 +2595,50 @@
    [
     "b",
     "término independiente."
+   ]
+  ]
+ },
+ {
+  "id": "fm-vieta",
+  "subject": "fundmat",
+  "cat": "Tema 3 · Ecuaciones algebraicas",
+  "name": "Relaciones de Vieta",
+  "short": "",
+  "icon": "sigma",
+  "plain": "x₁ + x₂ = -b/a ; x₁ x₂ = c/a",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo>−</mo><mfrac><mi>b</mi><mi>a</mi></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mi>c</mi><mi>a</mi></mfrac></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "x<sub>1</sub>, x<sub>2</sub>",
+    "soluciones de la ecuación ax² + bx + c = 0."
+   ],
+   [
+    "a, b, c",
+    "coeficientes de la ecuación; a ≠ 0."
+   ]
+  ]
+ },
+ {
+  "id": "fm-forma-factorizada",
+  "subject": "fundmat",
+  "cat": "Tema 3 · Ecuaciones algebraicas",
+  "name": "Forma factorizada de la cuadrática",
+  "short": "",
+  "icon": "sigma",
+  "plain": "ax² + bx + c = a(x - x₁)(x - x₂)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mi>a</mi><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mn>1</mn></msub><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mn>2</mn></msub><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow></math>",
+  "donde": [
+   [
+    "x",
+    "variable."
+   ],
+   [
+    "a, b, c",
+    "coeficientes de la ecuación; a ≠ 0."
+   ],
+   [
+    "x<sub>1</sub>, x<sub>2</sub>",
+    "soluciones (raíces) de la ecuación ax² + bx + c = 0."
    ]
   ]
  },
@@ -2691,22 +2695,26 @@
   ]
  },
  {
-  "id": "fm-vieta",
+  "id": "fm-cubica-vieta",
   "subject": "fundmat",
   "cat": "Tema 3 · Ecuaciones algebraicas",
-  "name": "Relaciones de Vieta",
+  "name": "Ecuación cúbica y relaciones de Vieta",
   "short": "",
   "icon": "sigma",
-  "plain": "x₁ + x₂ = -b/a ; x₁ x₂ = c/a",
-  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo>−</mo><mfrac><mi>b</mi><mi>a</mi></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mi>c</mi><mi>a</mi></mfrac></mrow></mtd></mtr></mtable></math>",
+  "plain": "ax³ + bx² + cx + d = 0 ; x₁ + x₂ + x₃ = -b/a ; x₁ x₂ x₃ = -d/a",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>a</mi><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mi>b</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>c</mi><mi>x</mi><mo>+</mo><mi>d</mi><mo>=</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>+</mo><msub><mi>x</mi><mn>3</mn></msub><mo>=</mo><mo>−</mo><mfrac><mi>b</mi><mi>a</mi></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><msub><mi>x</mi><mn>3</mn></msub><mo>=</mo><mo>−</mo><mfrac><mi>d</mi><mi>a</mi></mfrac></mrow></mtd></mtr></mtable></math>",
   "donde": [
    [
-    "x<sub>1</sub>, x<sub>2</sub>",
-    "soluciones de la ecuación ax² + bx + c = 0."
+    "a, b, c, d",
+    "coeficientes de la ecuación; a ≠ 0."
    ],
    [
-    "a, b, c",
-    "coeficientes de la ecuación; a ≠ 0."
+    "x<sub>1</sub>, x<sub>2</sub>, x<sub>3</sub>",
+    "soluciones de la ecuación (tres raíces reales, o una real y dos complejas conjugadas)."
+   ],
+   [
+    "Uso",
+    "sirven para comprobar las raíces halladas; si una raíz r se conoce, se divide entre (x − r) con la regla de Ruffini."
    ]
   ]
  },
@@ -2739,6 +2747,34 @@
   ]
  },
  {
+  "id": "fm-cramer-3x3",
+  "subject": "fundmat",
+  "cat": "Tema 4 · Sistemas de ecuaciones e inecuaciones",
+  "name": "Regla de Cramer (sistema 3×3)",
+  "short": "",
+  "icon": "sigma",
+  "plain": "x = Dₓ/D ; y = D_y/D ; z = D_z/D",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>x</mi><mo>=</mo><mfrac><msub><mi>D</mi><mi>x</mi></msub><mi>D</mi></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><mi>y</mi><mo>=</mo><mfrac><msub><mi>D</mi><mi>y</mi></msub><mi>D</mi></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><mi>z</mi><mo>=</mo><mfrac><msub><mi>D</mi><mi>z</mi></msub><mi>D</mi></mfrac></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "x, y, z",
+    "incógnitas del sistema de tres ecuaciones con tres incógnitas."
+   ],
+   [
+    "D",
+    "determinante de la matriz de coeficientes del sistema."
+   ],
+   [
+    "D<sub>x</sub>, D<sub>y</sub>, D<sub>z</sub>",
+    "determinantes que resultan de reemplazar en D la columna de x, y o z por la columna de términos independientes."
+   ],
+   [
+    "Condición",
+    "D ≠ 0; verificar la solución en las tres ecuaciones."
+   ]
+  ]
+ },
+ {
   "id": "fm-distancia-puntos",
   "subject": "fundmat",
   "cat": "Tema 5 · Funciones y gráficas",
@@ -2763,14 +2799,14 @@
   ]
  },
  {
-  "id": "fm-pendiente",
+  "id": "fm-pendiente-recta",
   "subject": "fundmat",
   "cat": "Tema 5 · Funciones y gráficas",
-  "name": "Pendiente de una recta",
+  "name": "Pendiente y ecuación de la recta",
   "short": "",
   "icon": "sigma",
-  "plain": "m = (y₂ - y₁)/(x₂ - x₁)",
-  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>m</mi><mo>=</mo><mfrac><mrow><msub><mi>y</mi><mn>2</mn></msub><mo>−</mo><msub><mi>y</mi><mn>1</mn></msub></mrow><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>−</mo><msub><mi>x</mi><mn>1</mn></msub></mrow></mfrac></mrow></math>",
+  "plain": "m = (y₂ - y₁)/(x₂ - x₁) ; f(x) = mx + b",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>m</mi><mo>=</mo><mfrac><mrow><msub><mi>y</mi><mn>2</mn></msub><mo>−</mo><msub><mi>y</mi><mn>1</mn></msub></mrow><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>−</mo><msub><mi>x</mi><mn>1</mn></msub></mrow></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><mi>f</mi><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>x</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow></mtd></mtr></mtable></math>",
   "donde": [
    [
     "m",
@@ -2782,31 +2818,7 @@
    ],
    [
     "x<sub>2</sub>, y<sub>2</sub>",
-    "coordenadas de otro punto de la recta."
-   ],
-   [
-    "Condición",
-    "x₁ ≠ x₂; si x₁ = x₂ la recta es vertical y no tiene pendiente."
-   ]
-  ]
- },
- {
-  "id": "fm-recta",
-  "subject": "fundmat",
-  "cat": "Tema 5 · Funciones y gráficas",
-  "name": "Ecuación de la recta (pendiente y ordenada al origen)",
-  "short": "",
-  "icon": "sigma",
-  "plain": "f(x) = mx + b",
-  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>f</mi><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>x</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow></math>",
-  "donde": [
-   [
-    "f(x)",
-    "valor de la función (y) para cada x."
-   ],
-   [
-    "m",
-    "pendiente de la recta."
+    "coordenadas de otro punto de la recta (x₁ ≠ x₂; si x₁ = x₂ la recta es vertical y no tiene pendiente)."
    ],
    [
     "b",
@@ -2895,30 +2907,6 @@
    [
     "m, n",
     "exponentes."
-   ]
-  ]
- },
- {
-  "id": "fm-exponente-fraccionario",
-  "subject": "fundmat",
-  "cat": "Tema 6 · Exponentes, radicales y logaritmos",
-  "name": "Exponente fraccionario (radical como potencia)",
-  "short": "",
-  "icon": "sigma",
-  "plain": "a^(m/n) = (a^m)^(1/n)",
-  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>a</mi><mfrac><mi>m</mi><mi>n</mi></mfrac></msup><mo>=</mo><mroot><msup><mi>a</mi><mi>m</mi></msup><mi>n</mi></mroot></mrow></math>",
-  "donde": [
-   [
-    "a",
-    "base; si n es par, debe ser mayor o igual que cero para tener resultado real."
-   ],
-   [
-    "m",
-    "exponente de la potencia (numerador)."
-   ],
-   [
-    "n",
-    "índice de la raíz (denominador)."
    ]
   ]
  },
@@ -3139,6 +3127,30 @@
   ]
  },
  {
+  "id": "fm-modulo-direccion",
+  "subject": "fundmat",
+  "cat": "Tema 8 · Vectores y aplicaciones en física",
+  "name": "Módulo y dirección de un vector",
+  "short": "",
+  "icon": "sigma",
+  "plain": "A = √(Aₓ² + A_y²) ; θ = tan⁻¹(A_y/Aₓ)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>A</mi><mo>=</mo><msqrt><mrow><msubsup><mi>A</mi><mi>x</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>A</mi><mi>y</mi><mn>2</mn></msubsup></mrow></msqrt></mrow></mtd></mtr><mtr><mtd><mrow><mi>θ</mi><mo>=</mo><msup><mo>tan</mo><mrow><mo>−</mo><mn>1</mn></mrow></msup><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mfrac><msub><mi>A</mi><mi>y</mi></msub><msub><mi>A</mi><mi>x</mi></msub></mfrac><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "A",
+    "módulo del vector."
+   ],
+   [
+    "A<sub>x</sub>, A<sub>y</sub>",
+    "componentes rectangulares del vector."
+   ],
+   [
+    "θ",
+    "ángulo respecto al eje x positivo; en los cuadrantes II y III se suma 180° al resultado de la calculadora."
+   ]
+  ]
+ },
+ {
   "id": "fm-componentes-vector",
   "subject": "fundmat",
   "cat": "Tema 8 · Vectores y aplicaciones en física",
@@ -3167,30 +3179,6 @@
   ]
  },
  {
-  "id": "fm-modulo-direccion",
-  "subject": "fundmat",
-  "cat": "Tema 8 · Vectores y aplicaciones en física",
-  "name": "Módulo y dirección de un vector",
-  "short": "",
-  "icon": "sigma",
-  "plain": "A = √(Aₓ² + A_y²) ; θ = tan⁻¹(A_y/Aₓ)",
-  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>A</mi><mo>=</mo><msqrt><mrow><msubsup><mi>A</mi><mi>x</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>A</mi><mi>y</mi><mn>2</mn></msubsup></mrow></msqrt></mrow></mtd></mtr><mtr><mtd><mrow><mi>θ</mi><mo>=</mo><msup><mo>tan</mo><mrow><mo>−</mo><mn>1</mn></mrow></msup><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mfrac><msub><mi>A</mi><mi>y</mi></msub><msub><mi>A</mi><mi>x</mi></msub></mfrac><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow></mtd></mtr></mtable></math>",
-  "donde": [
-   [
-    "A",
-    "módulo del vector."
-   ],
-   [
-    "A<sub>x</sub>, A<sub>y</sub>",
-    "componentes rectangulares del vector."
-   ],
-   [
-    "θ",
-    "ángulo respecto al eje x positivo; en los cuadrantes II y III se suma 180° al resultado de la calculadora."
-   ]
-  ]
- },
- {
   "id": "fm-proporcionalidad",
   "subject": "fundmat",
   "cat": "Tema 8 · Vectores y aplicaciones en física",
@@ -3215,6 +3203,34 @@
    [
     "x<sub>2</sub>, y<sub>2</sub>",
     "segundo par de valores correspondientes."
+   ]
+  ]
+ },
+ {
+  "id": "fm-regla-tres",
+  "subject": "fundmat",
+  "cat": "Tema 8 · Vectores y aplicaciones en física",
+  "name": "Regla de tres directa e inversa",
+  "short": "",
+  "icon": "sigma",
+  "plain": "a/b = c/x ⇒ x = (b c)/a ; a · b = c · x ⇒ x = (a b)/c",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mfrac><mi>a</mi><mi>b</mi></mfrac><mo>=</mo><mfrac><mi>c</mi><mi>x</mi></mfrac><mo>⇒</mo><mi>x</mi><mo>=</mo><mfrac><mrow><mi>b</mi><mi>c</mi></mrow><mi>a</mi></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><mi>a</mi><mo>⋅</mo><mi>b</mi><mo>=</mo><mi>c</mi><mo>⋅</mo><mi>x</mi><mo>⇒</mo><mi>x</mi><mo>=</mo><mfrac><mrow><mi>a</mi><mi>b</mi></mrow><mi>c</mi></mfrac></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "a, b",
+    "par de valores conocidos de las dos magnitudes."
+   ],
+   [
+    "c",
+    "valor conocido de la primera magnitud en el segundo caso."
+   ],
+   [
+    "x",
+    "valor que se busca."
+   ],
+   [
+    "Directa / inversa",
+    "la primera fórmula vale si las magnitudes son directamente proporcionales; la segunda, si son inversamente proporcionales."
    ]
   ]
  },
