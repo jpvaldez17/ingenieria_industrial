@@ -1196,3 +1196,13 @@ button.cn-lk:active{background:color-mix(in srgb,var(--ac) 22%,transparent)}
 .k.ko{border-color:#d92b3a}
 .sci-p.dk .k.ko{border-color:#d92b3a}
 .k.on{background:#2b2b2b;border-color:var(--ks);color:#ffb066}
+/* ===== v103: resultado celeste de día; borde café en + − × ÷, MODE y (de noche) en la cruz de flechas; zona numérica más alta ===== */
+.sci-p:not(.dk) #sciR,.sci-p:not(.dk) #sciR small,.sci-p:not(.dk) #sciR.big{color:#4cc3ff}
+.sci-p:not(.dk) #sciR.bad{color:#ff7b88}
+.k.ko,.sci-p.dk .k.ko{border-color:#a8703a}
+.sci-p.dk .k.ko{border-color:#b9803f}
+.k[data-k="mode"]{border:1.5px solid #a8703a}
+.sci-p.dk .k[data-k="mode"]{border-color:#b9803f}
+.sci-p.dk .dpad{border:2px solid #b9803f}
+.sci-p .sci-k.c5 .k{height:clamp(36px,6.6dvh,56px)}
+.sci-p .sci-k.c5 .k.kn{font-size:1.55rem}
