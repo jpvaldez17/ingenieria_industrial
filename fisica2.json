@@ -1,232 +1,48 @@
 {
- "_nota": "Temario según el índice de Física II (material de estudio UPDS, Ingeniería Industrial). Contenido: material de estudio original por tema. frm = fórmulas esenciales, glos = glosario.",
+ "_nota": "Temario según el índice de Física II (material de estudio UPDS, Ingeniería Industrial): 3 partes y 26 capítulos. Cada capítulo reúne sus subtemas (n.m). frm = fórmulas esenciales, glos = glosario.",
  "units": [
   {
    "n": 1,
-   "title": "La electricidad y la carga eléctrica",
+   "title": "Electrostática y fundamentos de electricidad",
    "topics": [
-    "Carga eléctrica",
-    "Principios de la carga eléctrica",
-    "Electrización de los cuerpos",
-    "Ley de conservación de la carga"
+    "Cap. 1 · La electricidad y la carga eléctrica",
+    "Cap. 2 · Conductores, aislantes y comportamiento eléctrico de los materiales",
+    "Cap. 3 · Fuerza eléctrica y ley de Coulomb",
+    "Cap. 4 · Campo eléctrico",
+    "Cap. 5 · Potencial eléctrico y energía eléctrica",
+    "Cap. 6 · Corriente eléctrica, resistencia y ley de Ohm",
+    "Cap. 7 · Fuerza electromotriz, baterías y energía eléctrica",
+    "Cap. 8 · Circuitos de corriente continua",
+    "Cap. 9 · Conexiones en serie y paralelo",
+    "Cap. 10 · Corriente alterna",
+    "Cap. 11 · Instrumentos de medición eléctrica",
+    "Cap. 12 · Protoboard, componentes básicos y seguridad eléctrica"
    ]
   },
   {
    "n": 2,
-   "title": "Conductores, aislantes y comportamiento eléctrico de los materiales",
+   "title": "Magnetismo y generación eléctrica",
    "topics": [
-    "Conductores eléctricos",
-    "Aislantes eléctricos",
-    "Carga por inducción en conductores y aislantes"
+    "Cap. 13 · Magnetismo y propiedades magnéticas",
+    "Cap. 14 · Imanes, polos magnéticos y campo magnético",
+    "Cap. 15 · Fuerza magnética sobre cargas y conductores",
+    "Cap. 16 · Electromagnetismo",
+    "Cap. 17 · Solenoides y electroimanes",
+    "Cap. 18 · Principios de la generación eléctrica",
+    "Cap. 19 · Generadores eléctricos"
    ]
   },
   {
    "n": 3,
-   "title": "Fuerza eléctrica y ley de Coulomb",
+   "title": "Inducción magnética y máquinas eléctricas",
    "topics": [
-    "Ley de Coulomb",
-    "Forma vectorial de la ley de Coulomb",
-    "Principio de superposición"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Campo eléctrico",
-   "topics": [
-    "Definición de campo eléctrico",
-    "Campo eléctrico de una carga puntual",
-    "Líneas de campo eléctrico",
-    "Campo eléctrico debido a varias cargas"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Potencial eléctrico y energía eléctrica",
-   "topics": [
-    "Energía potencial eléctrica",
-    "Potencial eléctrico",
-    "Diferencia de potencial o voltaje"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Corriente eléctrica, resistencia y ley de Ohm",
-   "topics": [
-    "Corriente eléctrica",
-    "Resistencia eléctrica",
-    "Ley de Ohm"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Fuerza electromotriz, baterías y energía eléctrica",
-   "topics": [
-    "Fuerza electromotriz",
-    "Potencia eléctrica",
-    "Energía eléctrica"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Circuitos de corriente continua",
-   "topics": [
-    "Elementos de un circuito",
-    "Leyes de Kirchhoff",
-    "Resistencias en serie"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Conexiones en serie y paralelo",
-   "topics": [
-    "Resistencias en paralelo"
-   ]
-  },
-  {
-   "n": 10,
-   "title": "Corriente alterna",
-   "topics": [
-    "Forma de onda sinusoidal",
-    "Valor eficaz",
-    "Diferencias entre corriente continua y corriente alterna"
-   ]
-  },
-  {
-   "n": 11,
-   "title": "Instrumentos de medición eléctrica",
-   "topics": [
-    "Voltímetro",
-    "Amperímetro",
-    "Multímetro"
-   ]
-  },
-  {
-   "n": 12,
-   "title": "Protoboard, componentes básicos y seguridad eléctrica",
-   "topics": [
-    "Componentes básicos",
-    "Seguridad eléctrica"
-   ]
-  },
-  {
-   "n": 13,
-   "title": "Magnetismo y propiedades magnéticas",
-   "topics": [
-    "Origen del magnetismo",
-    "Imanes y polos magnéticos",
-    "Materiales magnéticos",
-    "Magnetización y dominios magnéticos"
-   ]
-  },
-  {
-   "n": 14,
-   "title": "Imanes, polos magnéticos y campo magnético",
-   "topics": [
-    "Campo magnético",
-    "Líneas de campo magnético"
-   ]
-  },
-  {
-   "n": 15,
-   "title": "Fuerza magnética sobre cargas y conductores",
-   "topics": [
-    "Fuerza sobre una carga en movimiento",
-    "Fuerza sobre un conductor con corriente"
-   ]
-  },
-  {
-   "n": 16,
-   "title": "Electromagnetismo",
-   "topics": [
-    "Campo magnético producido por una corriente",
-    "Ley de Ampère"
-   ]
-  },
-  {
-   "n": 17,
-   "title": "Solenoides y electroimanes",
-   "topics": [
-    "Solenoide",
-    "Electroimán"
-   ]
-  },
-  {
-   "n": 18,
-   "title": "Principios de la generación eléctrica",
-   "topics": [
-    "Conversión de energía",
-    "Principio de funcionamiento de un generador",
-    "Generadores de corriente alterna y continua"
-   ]
-  },
-  {
-   "n": 19,
-   "title": "Generadores eléctricos",
-   "topics": [
-    "Fuerza electromotriz generada",
-    "Factores que aumentan la fuerza electromotriz"
-   ]
-  },
-  {
-   "n": 20,
-   "title": "Inducción electromagnética",
-   "topics": [
-    "Condición para que exista inducción"
-   ]
-  },
-  {
-   "n": 21,
-   "title": "Flujo magnético y ley de Faraday",
-   "topics": [
-    "Flujo magnético",
-    "Flujo magnético en una bobina",
-    "Ley de Faraday"
-   ]
-  },
-  {
-   "n": 22,
-   "title": "Ley de Lenz",
-   "topics": [
-    "Enunciado de la ley de Lenz",
-    "Aplicación de la ley de Lenz",
-    "Relación con la conservación de la energía"
-   ]
-  },
-  {
-   "n": 23,
-   "title": "Fuerza electromotriz inducida",
-   "topics": [
-    "Fuerza electromotriz de movimiento",
-    "Corriente inducida"
-   ]
-  },
-  {
-   "n": 24,
-   "title": "Transformadores",
-   "topics": [
-    "Estructura de un transformador",
-    "Relación de transformación",
-    "Relación entre corrientes",
-    "Potencia en un transformador"
-   ]
-  },
-  {
-   "n": 25,
-   "title": "Motores eléctricos",
-   "topics": [
-    "Principio de funcionamiento",
-    "Componentes de un motor eléctrico",
-    "Fuerza contraelectromotriz",
-    "Tipos de motores eléctricos"
-   ]
-  },
-  {
-   "n": 26,
-   "title": "Clasificación y aplicaciones de las máquinas eléctricas",
-   "topics": [
-    "Clasificación general",
-    "Motores de corriente continua",
-    "Motores de corriente alterna"
+    "Cap. 20 · Inducción electromagnética",
+    "Cap. 21 · Flujo magnético y ley de Faraday",
+    "Cap. 22 · Ley de Lenz",
+    "Cap. 23 · Fuerza electromotriz inducida",
+    "Cap. 24 · Transformadores",
+    "Cap. 25 · Motores eléctricos",
+    "Cap. 26 · Clasificación y aplicaciones de las máquinas eléctricas"
    ]
   }
  ],
@@ -234,7 +50,7 @@
   "u1t1": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 1.1 Carga eléctrica",
      "html": "<p>La carga eléctrica es una propiedad fundamental de la materia. No se ve directamente, pero se detecta por sus efectos: atrae o repele a otras cargas, produce fuerzas, genera campos y, al moverse de forma organizada, forma una corriente. Existen dos tipos: positiva y negativa.</p>"
     },
     {
@@ -244,6 +60,42 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Un cuerpo con <math display=\"inline\"><mi>Q</mi></math> = −3,20 × 10⁻⁹ C recibió unos 2,00 × 10¹⁰ electrones. Parece una cifra enorme, pero a escala macroscópica la carga sigue siendo muy pequeña.</p></div>"
+    },
+    {
+     "h": "📖 1.2 Principios de la carga eléctrica",
+     "html": "<p>La carga eléctrica obedece tres principios que explican los fenómenos electrostáticos: se conserva, está cuantizada y permite la polarización de cuerpos neutros.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Conservación:</strong> la carga no se crea ni se destruye en un sistema aislado; solo pasa de un cuerpo a otro (si uno queda con exceso de electrones, el otro queda con déficit).</li>\n<li><strong>Cuantización:</strong> la carga aparece en múltiplos enteros de <math display=\"inline\"><mi>e</mi></math>; un cuerpo no puede tener una fracción de la carga de un electrón.<span class=\"fin\"><small>Carga cuantizada</small><code>Q = n · e</code></span></li>\n<li><strong>Polarización:</strong> un cuerpo neutro redistribuye temporalmente sus cargas cuando se le acerca otro cargado; como las cargas opuestas quedan más cerca, domina la atracción.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Una varilla de plástico cargada negativamente puede quedarse adherida a una pared neutra: los electrones de la superficie se alejan y la parte positiva, más cercana, atrae.</p></div>"
+    },
+    {
+     "h": "📖 1.3 Electrización de los cuerpos",
+     "html": "<p>Un cuerpo puede adquirir carga neta por tres procesos: frotamiento, contacto e inducción. En todos hay transferencia o redistribución de electrones.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Frotamiento:</strong> dos materiales distintos se ponen en contacto estrecho y se separan; algunos electrones pasan de uno a otro. El que gana electrones queda negativo y el que los pierde, positivo (plástico frotado con lana: el plástico queda negativo).</li>\n<li><strong>Contacto:</strong> un cuerpo cargado toca a un conductor neutro y parte de la carga se transfiere; ambos suelen quedar con el mismo signo, casi siempre con magnitudes distintas.</li>\n<li><strong>Inducción:</strong> no hay contacto: al acercar un objeto cargado a un conductor neutro, sus cargas se redistribuyen; si se conecta a tierra o se separa en dos partes, se obtiene un cuerpo con carga opuesta a la del objeto inductor.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>La inducción explica por qué un objeto neutro es atraído por un cuerpo cargado: aunque su carga neta sea cero, la redistribución produce una fuerza neta de atracción.</p></div>"
+    },
+    {
+     "h": "📖 1.4 Ley de conservación de la carga",
+     "html": "<p>En cualquier proceso físico, químico o eléctrico, la carga total de un sistema aislado permanece constante.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Idea:</strong> si dos cuerpos neutros se frotan, uno gana electrones y el otro los pierde: la carga positiva de uno es igual en magnitud a la negativa del otro y la suma sigue siendo cero.<span class=\"fin\"><small>Carga total del sistema</small><code>Q_total = Q₁ + Q₂ + … + Qₙ = constante</code></span></li>\n<li><strong>Alcance:</strong> se cumple tanto en fenómenos electrostáticos como en circuitos eléctricos.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Es una de las leyes más generales de la física. Más adelante es la base de la ley de corrientes de Kirchhoff en los nodos de un circuito.</p></div>"
     }
    ],
    "glos": [
@@ -262,25 +114,7 @@
     {
      "t": "Cuerpo neutro",
      "p": "objeto con igual cantidad de protones y electrones, de carga total nula."
-    }
-   ]
-  },
-  "u1t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>La carga eléctrica obedece tres principios que explican los fenómenos electrostáticos: se conserva, está cuantizada y permite la polarización de cuerpos neutros.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Conservación:</strong> la carga no se crea ni se destruye en un sistema aislado; solo pasa de un cuerpo a otro (si uno queda con exceso de electrones, el otro queda con déficit).</li>\n<li><strong>Cuantización:</strong> la carga aparece en múltiplos enteros de <math display=\"inline\"><mi>e</mi></math>; un cuerpo no puede tener una fracción de la carga de un electrón.<span class=\"fin\"><small>Carga cuantizada</small><code>Q = n · e</code></span></li>\n<li><strong>Polarización:</strong> un cuerpo neutro redistribuye temporalmente sus cargas cuando se le acerca otro cargado; como las cargas opuestas quedan más cerca, domina la atracción.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Una varilla de plástico cargada negativamente puede quedarse adherida a una pared neutra: los electrones de la superficie se alejan y la parte positiva, más cercana, atrae.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Cuantización",
      "p": "propiedad de la carga de aparecer solo en múltiplos enteros de la carga elemental."
@@ -292,25 +126,7 @@
     {
      "t": "Sistema aislado",
      "p": "conjunto de cuerpos que no intercambia carga con el exterior."
-    }
-   ]
-  },
-  "u1t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>Un cuerpo puede adquirir carga neta por tres procesos: frotamiento, contacto e inducción. En todos hay transferencia o redistribución de electrones.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Frotamiento:</strong> dos materiales distintos se ponen en contacto estrecho y se separan; algunos electrones pasan de uno a otro. El que gana electrones queda negativo y el que los pierde, positivo (plástico frotado con lana: el plástico queda negativo).</li>\n<li><strong>Contacto:</strong> un cuerpo cargado toca a un conductor neutro y parte de la carga se transfiere; ambos suelen quedar con el mismo signo, casi siempre con magnitudes distintas.</li>\n<li><strong>Inducción:</strong> no hay contacto: al acercar un objeto cargado a un conductor neutro, sus cargas se redistribuyen; si se conecta a tierra o se separa en dos partes, se obtiene un cuerpo con carga opuesta a la del objeto inductor.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>La inducción explica por qué un objeto neutro es atraído por un cuerpo cargado: aunque su carga neta sea cero, la redistribución produce una fuerza neta de atracción.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Electrización",
      "p": "proceso por el que un cuerpo adquiere carga eléctrica neta."
@@ -322,25 +138,7 @@
     {
      "t": "Inducción",
      "p": "electrización sin contacto, por redistribución de cargas ante un cuerpo cargado cercano."
-    }
-   ]
-  },
-  "u1t4": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>En cualquier proceso físico, químico o eléctrico, la carga total de un sistema aislado permanece constante.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Idea:</strong> si dos cuerpos neutros se frotan, uno gana electrones y el otro los pierde: la carga positiva de uno es igual en magnitud a la negativa del otro y la suma sigue siendo cero.<span class=\"fin\"><small>Carga total del sistema</small><code>Q_total = Q₁ + Q₂ + … + Qₙ = constante</code></span></li>\n<li><strong>Alcance:</strong> se cumple tanto en fenómenos electrostáticos como en circuitos eléctricos.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Es una de las leyes más generales de la física. Más adelante es la base de la ley de corrientes de Kirchhoff en los nodos de un circuito.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Ley de conservación de la carga",
      "p": "la carga total de un sistema aislado permanece constante."
@@ -351,10 +149,10 @@
     }
    ]
   },
-  "u2t1": {
+  "u1t2": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 2.1 Conductores eléctricos",
      "html": "<p>Un conductor es un material con cargas libres que se mueven con facilidad al aplicar una diferencia de potencial. En los metales, esas cargas son los electrones más externos de los átomos.</p>"
     },
     {
@@ -364,23 +162,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Por eso una carcasa metálica puede ofrecer cierta protección frente a campos eléctricos externos.</p></div>"
-    }
-   ],
-   "glos": [
-    {
-     "t": "Conductor",
-     "p": "material con cargas libres capaces de moverse con facilidad."
     },
     {
-     "t": "Electrones libres",
-     "p": "electrones externos de un metal que se desplazan dentro del material (también llamados de conducción)."
-    }
-   ]
-  },
-  "u2t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 2.2 Aislantes eléctricos",
      "html": "<p>Un aislante (o dieléctrico) es un material cuyas cargas no se mueven libremente porque los electrones están fuertemente ligados a sus átomos o moléculas.</p>"
     },
     {
@@ -390,27 +174,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Los aislantes no son perfectos: por eso cables, motores y equipos tienen límites de tensión que especifica el fabricante.</p></div>"
-    }
-   ],
-   "glos": [
-    {
-     "t": "Aislante (dieléctrico)",
-     "p": "material en el que las cargas no pueden moverse libremente."
     },
     {
-     "t": "Ruptura dieléctrica",
-     "p": "pérdida de la capacidad aislante cuando el voltaje es demasiado alto."
-    },
-    {
-     "t": "Polarización dieléctrica",
-     "p": "pequeña orientación o deformación de las moléculas de un aislante ante un campo eléctrico."
-    }
-   ]
-  },
-  "u2t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 2.3 Carga por inducción en conductores y aislantes",
      "html": "<p>Un cuerpo cargado que se acerca a un material neutro provoca una redistribución de cargas. El efecto es muy distinto en un conductor y en un aislante.</p>"
     },
     {
@@ -424,15 +190,35 @@
    ],
    "glos": [
     {
+     "t": "Conductor",
+     "p": "material con cargas libres capaces de moverse con facilidad."
+    },
+    {
+     "t": "Electrones libres",
+     "p": "electrones externos de un metal que se desplazan dentro del material (también llamados de conducción)."
+    },
+    {
+     "t": "Aislante (dieléctrico)",
+     "p": "material en el que las cargas no pueden moverse libremente."
+    },
+    {
+     "t": "Ruptura dieléctrica",
+     "p": "pérdida de la capacidad aislante cuando el voltaje es demasiado alto."
+    },
+    {
+     "t": "Polarización dieléctrica",
+     "p": "pequeña orientación o deformación de las moléculas de un aislante ante un campo eléctrico."
+    },
+    {
      "t": "Redistribución de cargas",
      "p": "movimiento de las cargas dentro de un cuerpo al acercarle otro cargado."
     }
    ]
   },
-  "u3t1": {
+  "u1t3": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 3.1 Ley de Coulomb",
      "html": "<p>La ley de Coulomb dice que la fuerza eléctrica entre dos cargas puntuales es proporcional al producto de sus cargas e inversamente proporcional al cuadrado de la distancia que las separa.</p>"
     },
     {
@@ -442,6 +228,30 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Ejemplo: <math display=\"inline\"><msub><mi>q</mi><mn>1</mn></msub></math> = +2,0 μC y <math display=\"inline\"><msub><mi>q</mi><mn>2</mn></msub></math> = −4,0 μC separadas 0,30 m se atraen con 0,80 N. Aun con microcoulombs, las fuerzas son apreciables a distancias pequeñas.</p></div>"
+    },
+    {
+     "h": "📖 3.2 Forma vectorial de la ley de Coulomb",
+     "html": "<p>La fuerza eléctrica es un vector: tiene magnitud, dirección y sentido. La forma vectorial de la ley de Coulomb incluye el signo de las cargas.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Fuerza vectorial:</strong> F₁₂ es la fuerza que <math display=\"inline\"><msub><mi>q</mi><mn>1</mn></msub></math> ejerce sobre <math display=\"inline\"><msub><mi>q</mi><mn>2</mn></msub></math>; r̂₁₂ es el vector unitario que apunta de <math display=\"inline\"><msub><mi>q</mi><mn>1</mn></msub></math> hacia <math display=\"inline\"><msub><mi>q</mi><mn>2</mn></msub></math>.<span class=\"fin\"><small>Forma vectorial</small><code>F₁₂ = k · q₁q₂ / r² · r̂₁₂</code></span></li>\n<li><strong>Signos:</strong> las cargas <math display=\"inline\"><msub><mi>q</mi><mn>1</mn></msub></math> y <math display=\"inline\"><msub><mi>q</mi><mn>2</mn></msub></math> se usan con su signo algebraico.</li>\n<li><strong>Producto q₁q₂:</strong> si es positivo, las cargas se repelen; si es negativo, se atraen.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>El signo del producto <math display=\"inline\"><msub><mi>q</mi><mn>1</mn></msub></math><math display=\"inline\"><msub><mi>q</mi><mn>2</mn></msub></math> basta para saber si hay atracción o repulsión.</p></div>"
+    },
+    {
+     "h": "📖 3.3 Principio de superposición",
+     "html": "<p>Cuando hay más de dos cargas, la fuerza total sobre una de ellas es la suma vectorial de las fuerzas que ejercen todas las demás: es el principio de superposición.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Principio de superposición:</strong> las fuerzas individuales se suman como vectores.<span class=\"fin\"><small>Fuerza neta</small><code>F_total = F₁ + F₂ + F₃ + …</code></span></li>\n<li><strong>Cómo sumar:</strong> misma dirección: se suman; direcciones opuestas: se restan; si forman un ángulo, se usan componentes rectangulares.</li>\n<li><strong>Error común:</strong> no basta con sumar los valores numéricos de las fuerzas, porque tienen dirección.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Si las fuerzas forman un ángulo, se descomponen en componentes <math display=\"inline\"><mi>x</mi></math> e <math display=\"inline\"><mi>y</mi></math> y luego se suman las componentes correspondientes.</p></div>"
     }
    ],
    "frm": [
@@ -459,47 +269,11 @@
     {
      "t": "Permitividad del vacío",
      "p": "constante ε₀ que permite escribir k = 1/(4πε₀)."
-    }
-   ]
-  },
-  "u3t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>La fuerza eléctrica es un vector: tiene magnitud, dirección y sentido. La forma vectorial de la ley de Coulomb incluye el signo de las cargas.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Fuerza vectorial:</strong> F₁₂ es la fuerza que <math display=\"inline\"><msub><mi>q</mi><mn>1</mn></msub></math> ejerce sobre <math display=\"inline\"><msub><mi>q</mi><mn>2</mn></msub></math>; r̂₁₂ es el vector unitario que apunta de <math display=\"inline\"><msub><mi>q</mi><mn>1</mn></msub></math> hacia <math display=\"inline\"><msub><mi>q</mi><mn>2</mn></msub></math>.<span class=\"fin\"><small>Forma vectorial</small><code>F₁₂ = k · q₁q₂ / r² · r̂₁₂</code></span></li>\n<li><strong>Signos:</strong> las cargas <math display=\"inline\"><msub><mi>q</mi><mn>1</mn></msub></math> y <math display=\"inline\"><msub><mi>q</mi><mn>2</mn></msub></math> se usan con su signo algebraico.</li>\n<li><strong>Producto q₁q₂:</strong> si es positivo, las cargas se repelen; si es negativo, se atraen.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>El signo del producto <math display=\"inline\"><msub><mi>q</mi><mn>1</mn></msub></math><math display=\"inline\"><msub><mi>q</mi><mn>2</mn></msub></math> basta para saber si hay atracción o repulsión.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Vector unitario",
      "p": "vector de magnitud 1 que indica solo una dirección y sentido."
-    }
-   ]
-  },
-  "u3t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>Cuando hay más de dos cargas, la fuerza total sobre una de ellas es la suma vectorial de las fuerzas que ejercen todas las demás: es el principio de superposición.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Principio de superposición:</strong> las fuerzas individuales se suman como vectores.<span class=\"fin\"><small>Fuerza neta</small><code>F_total = F₁ + F₂ + F₃ + …</code></span></li>\n<li><strong>Cómo sumar:</strong> misma dirección: se suman; direcciones opuestas: se restan; si forman un ángulo, se usan componentes rectangulares.</li>\n<li><strong>Error común:</strong> no basta con sumar los valores numéricos de las fuerzas, porque tienen dirección.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Si las fuerzas forman un ángulo, se descomponen en componentes <math display=\"inline\"><mi>x</mi></math> e <math display=\"inline\"><mi>y</mi></math> y luego se suman las componentes correspondientes.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Principio de superposición",
      "p": "la fuerza total sobre una carga es la suma vectorial de las fuerzas de todas las demás."
@@ -510,10 +284,10 @@
     }
    ]
   },
-  "u4t1": {
+  "u1t4": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 4.1 Definición de campo eléctrico",
      "html": "<p>El campo eléctrico describe la influencia que una carga ejerce en el espacio que la rodea. En un punto se define como la fuerza por unidad de carga positiva de prueba.</p>"
     },
     {
@@ -523,23 +297,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Una carga colocada en un campo eléctrico siente una fuerza proporcional a su propia carga.</p></div>"
-    }
-   ],
-   "glos": [
-    {
-     "t": "Campo eléctrico",
-     "p": "fuerza eléctrica por unidad de carga positiva de prueba en un punto del espacio."
     },
     {
-     "t": "Carga de prueba",
-     "p": "carga positiva pequeña usada para detectar un campo sin alterarlo."
-    }
-   ]
-  },
-  "u4t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 4.2 Campo eléctrico de una carga puntual",
      "html": "<p>Una carga puntual <math display=\"inline\"><mi>Q</mi></math> genera un campo eléctrico radial a su alrededor. Su magnitud disminuye con el cuadrado de la distancia.</p>"
     },
     {
@@ -549,26 +309,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Ejemplo: <math display=\"inline\"><mi>Q</mi></math> = +3,0 μC a 0,50 m produce un campo de 1,08 × 10⁵ N/C, dirigido hacia afuera.</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Campo eléctrico de una carga puntual</div><div class=\"fm\"><math display=\"block\"><mrow><mi>E</mi><mo>=</mo><mi>k</mi><mfrac><mrow><mo stretchy=\"true\" form=\"prefix\">|</mo><mi>Q</mi><mo stretchy=\"true\" form=\"postfix\">|</mo></mrow><msup><mi>r</mi><mn>2</mn></msup></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>E</mi></math></b><span>intensidad del campo eléctrico en el punto considerado, en N/C.</span></li><li><b><math display=\"inline\"><mi>k</mi></math></b><span>constante de Coulomb (9×10⁹ N·m²/C²).</span></li><li><b><math display=\"inline\"><mi>Q</mi></math></b><span>carga que genera el campo, en coulombs (C); su signo indica si el campo sale (+) o entra (−).</span></li><li><b><math display=\"inline\"><mi>r</mi></math></b><span>distancia desde la carga hasta el punto, en metros (m).</span></li></ul></div>"
-   ],
-   "glos": [
-    {
-     "t": "Carga fuente",
-     "p": "carga que genera el campo eléctrico."
     },
     {
-     "t": "Campo radial",
-     "p": "campo cuya dirección va a lo largo de la línea que une la carga con el punto."
-    }
-   ]
-  },
-  "u4t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 4.3 Líneas de campo eléctrico",
      "html": "<p>Las líneas de campo son una representación gráfica de la dirección y la intensidad relativa del campo. No son objetos físicos: son una herramienta de interpretación.</p>"
     },
     {
@@ -578,23 +321,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>La densidad de líneas indica la intensidad: donde las líneas se juntan, el campo es más fuerte.</p></div>"
-    }
-   ],
-   "glos": [
-    {
-     "t": "Línea de campo",
-     "p": "representación gráfica de la dirección del campo eléctrico."
     },
     {
-     "t": "Campo uniforme",
-     "p": "campo con la misma magnitud y dirección en todos los puntos de una región."
-    }
-   ]
-  },
-  "u4t4": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 4.4 Campo eléctrico debido a varias cargas",
      "html": "<p>El campo producido por varias cargas se obtiene con el principio de superposición: es la suma vectorial de los campos individuales.</p>"
     },
     {
@@ -606,17 +335,44 @@
      "html": "<div class=\"dutil\"><p>Es el mismo procedimiento de la superposición de fuerzas (tema 3.3), ahora con campos.</p></div>"
     }
    ],
+   "frm": [
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Campo eléctrico de una carga puntual</div><div class=\"fm\"><math display=\"block\"><mrow><mi>E</mi><mo>=</mo><mi>k</mi><mfrac><mrow><mo stretchy=\"true\" form=\"prefix\">|</mo><mi>Q</mi><mo stretchy=\"true\" form=\"postfix\">|</mo></mrow><msup><mi>r</mi><mn>2</mn></msup></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>E</mi></math></b><span>intensidad del campo eléctrico en el punto considerado, en N/C.</span></li><li><b><math display=\"inline\"><mi>k</mi></math></b><span>constante de Coulomb (9×10⁹ N·m²/C²).</span></li><li><b><math display=\"inline\"><mi>Q</mi></math></b><span>carga que genera el campo, en coulombs (C); su signo indica si el campo sale (+) o entra (−).</span></li><li><b><math display=\"inline\"><mi>r</mi></math></b><span>distancia desde la carga hasta el punto, en metros (m).</span></li></ul></div>"
+   ],
    "glos": [
+    {
+     "t": "Campo eléctrico",
+     "p": "fuerza eléctrica por unidad de carga positiva de prueba en un punto del espacio."
+    },
+    {
+     "t": "Carga de prueba",
+     "p": "carga positiva pequeña usada para detectar un campo sin alterarlo."
+    },
+    {
+     "t": "Carga fuente",
+     "p": "carga que genera el campo eléctrico."
+    },
+    {
+     "t": "Campo radial",
+     "p": "campo cuya dirección va a lo largo de la línea que une la carga con el punto."
+    },
+    {
+     "t": "Línea de campo",
+     "p": "representación gráfica de la dirección del campo eléctrico."
+    },
+    {
+     "t": "Campo uniforme",
+     "p": "campo con la misma magnitud y dirección en todos los puntos de una región."
+    },
     {
      "t": "Campo neto",
      "p": "campo total en un punto, suma vectorial de los campos de cada carga."
     }
    ]
   },
-  "u5t1": {
+  "u1t5": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 5.1 Energía potencial eléctrica",
      "html": "<p>Una carga dentro de un campo eléctrico tiene energía potencial eléctrica, que depende de su posición respecto a las cargas que generan el campo.</p>"
     },
     {
@@ -626,23 +382,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Es la base del potencial eléctrico: dividir esta energía entre la carga da el potencial (tema 5.2).</p></div>"
-    }
-   ],
-   "glos": [
-    {
-     "t": "Energía potencial eléctrica",
-     "p": "energía que tiene una carga por su posición dentro de un campo eléctrico."
     },
     {
-     "t": "Joule (J)",
-     "p": "unidad de energía y de trabajo."
-    }
-   ]
-  },
-  "u5t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 5.2 Potencial eléctrico",
      "html": "<p>El potencial eléctrico es la energía potencial eléctrica por unidad de carga. Mientras el campo describe la fuerza por unidad de carga, el potencial describe la energía por unidad de carga.</p>"
     },
     {
@@ -652,30 +394,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Como el potencial es escalar, se suma con signos y no hace falta trabajar con componentes.</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Potencial eléctrico de una carga puntual</div><div class=\"fm\"><math display=\"block\"><mrow><mi>V</mi><mo>=</mo><mi>k</mi><mfrac><mi>Q</mi><mi>r</mi></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>V</mi></math></b><span>potencial eléctrico en el punto, en volts (V). Es escalar.</span></li><li><b><math display=\"inline\"><mi>k</mi></math></b><span>constante de Coulomb (9×10⁹ N·m²/C²).</span></li><li><b><math display=\"inline\"><mi>Q</mi></math></b><span>carga que genera el potencial, en coulombs (C), con su signo.</span></li><li><b><math display=\"inline\"><mi>r</mi></math></b><span>distancia desde la carga hasta el punto, en metros (m).</span></li></ul></div>"
-   ],
-   "glos": [
-    {
-     "t": "Potencial eléctrico",
-     "p": "energía potencial eléctrica por unidad de carga."
     },
     {
-     "t": "Volt (V)",
-     "p": "unidad de potencial y de voltaje; 1 V = 1 J/C."
-    },
-    {
-     "t": "Magnitud escalar",
-     "p": "magnitud que solo tiene valor, sin dirección."
-    }
-   ]
-  },
-  "u5t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 5.3 Diferencia de potencial o voltaje",
      "html": "<p>La diferencia de potencial entre dos puntos, llamada comúnmente voltaje, es el trabajo por unidad de carga necesario para mover una carga entre ellos.</p>"
     },
     {
@@ -688,9 +409,30 @@
     }
    ],
    "frm": [
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Potencial eléctrico de una carga puntual</div><div class=\"fm\"><math display=\"block\"><mrow><mi>V</mi><mo>=</mo><mi>k</mi><mfrac><mi>Q</mi><mi>r</mi></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>V</mi></math></b><span>potencial eléctrico en el punto, en volts (V). Es escalar.</span></li><li><b><math display=\"inline\"><mi>k</mi></math></b><span>constante de Coulomb (9×10⁹ N·m²/C²).</span></li><li><b><math display=\"inline\"><mi>Q</mi></math></b><span>carga que genera el potencial, en coulombs (C), con su signo.</span></li><li><b><math display=\"inline\"><mi>r</mi></math></b><span>distancia desde la carga hasta el punto, en metros (m).</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Trabajo en un campo eléctrico</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>W</mi><mo>=</mo><mi>q</mi><mi>V</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>V</mi><mo>=</mo><mfrac><mi>W</mi><mi>q</mi></mfrac></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>W</mi></math></b><span>trabajo o energía transferida al mover la carga, en joules (J).</span></li><li><b><math display=\"inline\"><mi>q</mi></math></b><span>carga que se desplaza, en coulombs (C).</span></li><li><b><math display=\"inline\"><mi>V</mi></math></b><span>diferencia de potencial entre los dos puntos, en volts (V). 1 V = 1 J/C.</span></li></ul></div>"
    ],
    "glos": [
+    {
+     "t": "Energía potencial eléctrica",
+     "p": "energía que tiene una carga por su posición dentro de un campo eléctrico."
+    },
+    {
+     "t": "Joule (J)",
+     "p": "unidad de energía y de trabajo."
+    },
+    {
+     "t": "Potencial eléctrico",
+     "p": "energía potencial eléctrica por unidad de carga."
+    },
+    {
+     "t": "Volt (V)",
+     "p": "unidad de potencial y de voltaje; 1 V = 1 J/C."
+    },
+    {
+     "t": "Magnitud escalar",
+     "p": "magnitud que solo tiene valor, sin dirección."
+    },
     {
      "t": "Voltaje",
      "p": "diferencia de potencial eléctrico entre dos puntos, en volts."
@@ -701,10 +443,10 @@
     }
    ]
   },
-  "u6t1": {
+  "u1t6": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 6.1 Corriente eléctrica",
      "html": "<p>La mayoría de las aplicaciones de la electricidad depende de cargas en movimiento. La corriente eléctrica es la cantidad de carga que atraviesa una sección de un conductor por unidad de tiempo.</p>"
     },
     {
@@ -714,10 +456,36 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Ejemplo: 2,5 A durante 10 s hacen pasar 25 C de carga por una sección del conductor.</p></div>"
+    },
+    {
+     "h": "📖 6.2 Resistencia eléctrica",
+     "html": "<p>La resistencia eléctrica es la oposición que presenta un material o componente al paso de la corriente. Depende del material, de sus dimensiones, de la temperatura y de su estructura interna.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Resistencia de un conductor:</strong> <math display=\"inline\"><mi>L</mi></math> es la longitud (m), <math display=\"inline\"><mi>A</mi></math> el área de la sección transversal (m²) y ρ la resistividad (Ω·m).<span class=\"fin\"><small>Resistencia</small><code>R = ρ · L / A</code></span></li>\n<li><strong>Más largo, más resistencia:</strong> un conductor más largo ofrece mayor resistencia; con mayor área, menor resistencia.</li>\n<li><strong>Resistividad:</strong> propiedad del material: baja en el cobre y el aluminio; muy alta en los aislantes.</li>\n<li><strong>Conductividad:</strong> es el inverso de la resistividad y se mide en siemens por metro (S/m).<span class=\"fin\"><small>Conductividad</small><code>σ = 1 / ρ</code></span></li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Esta relación es fundamental al dimensionar cables en instalaciones eléctricas.</p></div>"
+    },
+    {
+     "h": "📖 6.3 Ley de Ohm",
+     "html": "<p>La ley de Ohm relaciona voltaje, corriente y resistencia. En un conductor metálico a temperatura constante, la corriente es proporcional al voltaje aplicado.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Ley de Ohm:</strong> de esta relación se despejan las otras dos formas.<span class=\"fin\"><small>Ley de Ohm</small><code>V = I · R</code></span></li>\n<li><strong>Corriente:</strong> <span class=\"fin\"><small>Corriente</small><code>I = V / R</code></span></li>\n<li><strong>Resistencia:</strong> <span class=\"fin\"><small>Resistencia</small><code>R = V / I</code></span></li>\n<li><strong>Resistencias óhmicas:</strong> componentes cuyo valor permanece casi constante en un rango de voltajes y corrientes; ahí la ley se cumple con más precisión.</li>\n<li><strong>Excepciones:</strong> lámparas incandescentes, diodos y motores no siguen estrictamente la ley en todas las condiciones.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Ejemplo: con 24 V y 0,50 A, la resistencia vale 48 Ω; es decir, cada ampere requiere 48 V.</p></div>"
     }
    ],
    "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Corriente eléctrica</div><div class=\"fm\"><math display=\"block\"><mrow><mi>I</mi><mo>=</mo><mfrac><mi>Q</mi><mi>t</mi></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>I</mi></math></b><span>corriente eléctrica, en amperes (A).</span></li><li><b><math display=\"inline\"><mi>Q</mi></math></b><span>carga que atraviesa la sección del conductor, en coulombs (C).</span></li><li><b><math display=\"inline\"><mi>t</mi></math></b><span>tiempo que dura el paso de la carga, en segundos (s). 1 A = 1 C/s.</span></li></ul></div>"
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Corriente eléctrica</div><div class=\"fm\"><math display=\"block\"><mrow><mi>I</mi><mo>=</mo><mfrac><mi>Q</mi><mi>t</mi></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>I</mi></math></b><span>corriente eléctrica, en amperes (A).</span></li><li><b><math display=\"inline\"><mi>Q</mi></math></b><span>carga que atraviesa la sección del conductor, en coulombs (C).</span></li><li><b><math display=\"inline\"><mi>t</mi></math></b><span>tiempo que dura el paso de la carga, en segundos (s). 1 A = 1 C/s.</span></li></ul></div>",
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Resistencia de un conductor</div><div class=\"fm\"><math display=\"block\"><mrow><mi>R</mi><mo>=</mo><mi>ρ</mi><mfrac><mi>L</mi><mi>A</mi></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>R</mi></math></b><span>resistencia eléctrica del conductor, en ohms (Ω).</span></li><li><b><math display=\"inline\"><mi>ρ</mi></math></b><span>resistividad del material, en Ω·m (baja en el cobre, muy alta en los aislantes).</span></li><li><b><math display=\"inline\"><mi>L</mi></math></b><span>longitud del conductor, en metros (m); más largo, más resistencia.</span></li><li><b><math display=\"inline\"><mi>A</mi></math></b><span>área de la sección transversal, en m²; más grueso, menos resistencia.</span></li></ul></div>",
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Ley de Ohm</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>V</mi><mo>=</mo><mi>I</mi><mi>R</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>I</mi><mo>=</mo><mfrac><mi>V</mi><mi>R</mi></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><mi>R</mi><mo>=</mo><mfrac><mi>V</mi><mi>I</mi></mfrac></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>V</mi></math></b><span>voltaje o diferencia de potencial aplicada, en volts (V).</span></li><li><b><math display=\"inline\"><mi>I</mi></math></b><span>corriente que circula, en amperes (A).</span></li><li><b><math display=\"inline\"><mi>R</mi></math></b><span>resistencia del componente, en ohms (Ω). Vale para componentes óhmicos.</span></li></ul></div>"
    ],
    "glos": [
     {
@@ -731,28 +499,7 @@
     {
      "t": "Corriente convencional",
      "p": "sentido de la corriente tomado como el del movimiento de cargas positivas."
-    }
-   ]
-  },
-  "u6t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>La resistencia eléctrica es la oposición que presenta un material o componente al paso de la corriente. Depende del material, de sus dimensiones, de la temperatura y de su estructura interna.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Resistencia de un conductor:</strong> <math display=\"inline\"><mi>L</mi></math> es la longitud (m), <math display=\"inline\"><mi>A</mi></math> el área de la sección transversal (m²) y ρ la resistividad (Ω·m).<span class=\"fin\"><small>Resistencia</small><code>R = ρ · L / A</code></span></li>\n<li><strong>Más largo, más resistencia:</strong> un conductor más largo ofrece mayor resistencia; con mayor área, menor resistencia.</li>\n<li><strong>Resistividad:</strong> propiedad del material: baja en el cobre y el aluminio; muy alta en los aislantes.</li>\n<li><strong>Conductividad:</strong> es el inverso de la resistividad y se mide en siemens por metro (S/m).<span class=\"fin\"><small>Conductividad</small><code>σ = 1 / ρ</code></span></li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Esta relación es fundamental al dimensionar cables en instalaciones eléctricas.</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Resistencia de un conductor</div><div class=\"fm\"><math display=\"block\"><mrow><mi>R</mi><mo>=</mo><mi>ρ</mi><mfrac><mi>L</mi><mi>A</mi></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>R</mi></math></b><span>resistencia eléctrica del conductor, en ohms (Ω).</span></li><li><b><math display=\"inline\"><mi>ρ</mi></math></b><span>resistividad del material, en Ω·m (baja en el cobre, muy alta en los aislantes).</span></li><li><b><math display=\"inline\"><mi>L</mi></math></b><span>longitud del conductor, en metros (m); más largo, más resistencia.</span></li><li><b><math display=\"inline\"><mi>A</mi></math></b><span>área de la sección transversal, en m²; más grueso, menos resistencia.</span></li></ul></div>"
-   ],
-   "glos": [
     {
      "t": "Resistencia eléctrica",
      "p": "oposición de un material o componente al paso de la corriente, en ohms (Ω)."
@@ -764,28 +511,7 @@
     {
      "t": "Conductividad",
      "p": "inverso de la resistividad (S/m)."
-    }
-   ]
-  },
-  "u6t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>La ley de Ohm relaciona voltaje, corriente y resistencia. En un conductor metálico a temperatura constante, la corriente es proporcional al voltaje aplicado.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Ley de Ohm:</strong> de esta relación se despejan las otras dos formas.<span class=\"fin\"><small>Ley de Ohm</small><code>V = I · R</code></span></li>\n<li><strong>Corriente:</strong> <span class=\"fin\"><small>Corriente</small><code>I = V / R</code></span></li>\n<li><strong>Resistencia:</strong> <span class=\"fin\"><small>Resistencia</small><code>R = V / I</code></span></li>\n<li><strong>Resistencias óhmicas:</strong> componentes cuyo valor permanece casi constante en un rango de voltajes y corrientes; ahí la ley se cumple con más precisión.</li>\n<li><strong>Excepciones:</strong> lámparas incandescentes, diodos y motores no siguen estrictamente la ley en todas las condiciones.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Ejemplo: con 24 V y 0,50 A, la resistencia vale 48 Ω; es decir, cada ampere requiere 48 V.</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Ley de Ohm</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>V</mi><mo>=</mo><mi>I</mi><mi>R</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>I</mi><mo>=</mo><mfrac><mi>V</mi><mi>R</mi></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><mi>R</mi><mo>=</mo><mfrac><mi>V</mi><mi>I</mi></mfrac></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>V</mi></math></b><span>voltaje o diferencia de potencial aplicada, en volts (V).</span></li><li><b><math display=\"inline\"><mi>I</mi></math></b><span>corriente que circula, en amperes (A).</span></li><li><b><math display=\"inline\"><mi>R</mi></math></b><span>resistencia del componente, en ohms (Ω). Vale para componentes óhmicos.</span></li></ul></div>"
-   ],
-   "glos": [
     {
      "t": "Ley de Ohm",
      "p": "relación V = I·R entre voltaje, corriente y resistencia."
@@ -800,10 +526,10 @@
     }
    ]
   },
-  "u7t1": {
+  "u1t7": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 7.1 Fuerza electromotriz",
      "html": "<p>Las baterías, generadores y fuentes de alimentación suministran la energía que mantiene una corriente en un circuito. Esa capacidad se describe con la fuerza electromotriz (fem).</p>"
     },
     {
@@ -813,23 +539,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>En todos los casos, la fuente establece una diferencia de potencial que impulsa el movimiento de las cargas.</p></div>"
-    }
-   ],
-   "glos": [
-    {
-     "t": "Fuerza electromotriz (fem)",
-     "p": "energía suministrada por unidad de carga por una fuente, en volts."
     },
     {
-     "t": "Batería",
-     "p": "dispositivo que convierte energía química en energía eléctrica."
-    }
-   ]
-  },
-  "u7t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 7.2 Potencia eléctrica",
      "html": "<p>La potencia eléctrica es la rapidez con que se transfiere o transforma energía eléctrica. En un elemento de circuito depende del voltaje y de la corriente.</p>"
     },
     {
@@ -839,31 +551,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Si conoces la corriente, usa <math display=\"inline\"><mi>P</mi></math> = <math display=\"inline\"><mi>I</mi></math>²<math display=\"inline\"><mi>R</mi></math>; si conoces el voltaje, usa <math display=\"inline\"><mi>P</mi></math> = <math display=\"inline\"><mi>V</mi></math>²/<math display=\"inline\"><mi>R</mi></math>.</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Potencia eléctrica</div><div class=\"fm\"><math display=\"block\"><mrow><mi>P</mi><mo>=</mo><mi>V</mi><mi>I</mi></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>P</mi></math></b><span>potencia, es decir, la energía transferida por segundo, en watts (W).</span></li><li><b><math display=\"inline\"><mi>V</mi></math></b><span>voltaje entre los extremos del elemento, en volts (V).</span></li><li><b><math display=\"inline\"><mi>I</mi></math></b><span>corriente que lo atraviesa, en amperes (A).</span></li></ul></div>",
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Potencia disipada (efecto Joule)</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>P</mi><mo>=</mo><msup><mi>I</mi><mn>2</mn></msup><mi>R</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>P</mi><mo>=</mo><mfrac><msup><mi>V</mi><mn>2</mn></msup><mi>R</mi></mfrac></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>P</mi></math></b><span>potencia convertida en calor en la resistencia, en watts (W).</span></li><li><b><math display=\"inline\"><mi>I</mi></math></b><span>corriente que circula por la resistencia, en amperes (A); se usa la primera forma si la conoces.</span></li><li><b><math display=\"inline\"><mi>V</mi></math></b><span>voltaje en la resistencia, en volts (V); se usa la segunda forma si lo conoces.</span></li><li><b><math display=\"inline\"><mi>R</mi></math></b><span>resistencia, en ohms (Ω).</span></li></ul></div>"
-   ],
-   "glos": [
-    {
-     "t": "Potencia eléctrica",
-     "p": "energía eléctrica transferida o transformada por unidad de tiempo, en watts."
     },
     {
-     "t": "Watt (W)",
-     "p": "unidad de potencia."
-    },
-    {
-     "t": "Efecto Joule",
-     "p": "calentamiento de una resistencia por el paso de la corriente."
-    }
-   ]
-  },
-  "u7t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 7.3 Energía eléctrica",
      "html": "<p>La energía eléctrica es el producto de la potencia por el tiempo durante el cual opera el dispositivo.</p>"
     },
     {
@@ -876,9 +566,31 @@
     }
    ],
    "frm": [
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Potencia eléctrica</div><div class=\"fm\"><math display=\"block\"><mrow><mi>P</mi><mo>=</mo><mi>V</mi><mi>I</mi></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>P</mi></math></b><span>potencia, es decir, la energía transferida por segundo, en watts (W).</span></li><li><b><math display=\"inline\"><mi>V</mi></math></b><span>voltaje entre los extremos del elemento, en volts (V).</span></li><li><b><math display=\"inline\"><mi>I</mi></math></b><span>corriente que lo atraviesa, en amperes (A).</span></li></ul></div>",
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Potencia disipada (efecto Joule)</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>P</mi><mo>=</mo><msup><mi>I</mi><mn>2</mn></msup><mi>R</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>P</mi><mo>=</mo><mfrac><msup><mi>V</mi><mn>2</mn></msup><mi>R</mi></mfrac></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>P</mi></math></b><span>potencia convertida en calor en la resistencia, en watts (W).</span></li><li><b><math display=\"inline\"><mi>I</mi></math></b><span>corriente que circula por la resistencia, en amperes (A); se usa la primera forma si la conoces.</span></li><li><b><math display=\"inline\"><mi>V</mi></math></b><span>voltaje en la resistencia, en volts (V); se usa la segunda forma si lo conoces.</span></li><li><b><math display=\"inline\"><mi>R</mi></math></b><span>resistencia, en ohms (Ω).</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Energía eléctrica consumida</div><div class=\"fm\"><math display=\"block\"><mrow><mi>E</mi><mo>=</mo><mi>P</mi><mi>t</mi></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>E</mi></math></b><span>energía consumida, en kWh (facturas) o en joules (J).</span></li><li><b><math display=\"inline\"><mi>P</mi></math></b><span>potencia del equipo, en kW o W.</span></li><li><b><math display=\"inline\"><mi>t</mi></math></b><span>tiempo de funcionamiento, en horas o segundos. 1 kWh = 3,6×10⁶ J.</span></li></ul></div>"
    ],
    "glos": [
+    {
+     "t": "Fuerza electromotriz (fem)",
+     "p": "energía suministrada por unidad de carga por una fuente, en volts."
+    },
+    {
+     "t": "Batería",
+     "p": "dispositivo que convierte energía química en energía eléctrica."
+    },
+    {
+     "t": "Potencia eléctrica",
+     "p": "energía eléctrica transferida o transformada por unidad de tiempo, en watts."
+    },
+    {
+     "t": "Watt (W)",
+     "p": "unidad de potencia."
+    },
+    {
+     "t": "Efecto Joule",
+     "p": "calentamiento de una resistencia por el paso de la corriente."
+    },
     {
      "t": "Kilovatio-hora (kWh)",
      "p": "unidad comercial de energía: la de un dispositivo de 1 kW durante una hora."
@@ -889,10 +601,10 @@
     }
    ]
   },
-  "u8t1": {
+  "u1t8": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 8.1 Elementos de un circuito",
      "html": "<p>Un circuito eléctrico es un conjunto de elementos conectados que permite el flujo de corriente. En corriente continua, la polaridad de la fuente permanece constante.</p>"
     },
     {
@@ -902,7 +614,36 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Un cortocircuito puede producir corrientes peligrosamente altas.</p></div>"
+    },
+    {
+     "h": "📖 8.2 Leyes de Kirchhoff",
+     "html": "<p>Los circuitos se analizan con dos leyes: la ley de corrientes de Kirchhoff (nodos) y la ley de voltajes de Kirchhoff (mallas).</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Corrientes (nodos):</strong> la suma de las corrientes que entran a un nodo es igual a la suma de las que salen; consecuencia de la conservación de la carga.<span class=\"fin\"><small>Ley de corrientes</small><code>ΣI_entrada = ΣI_salida</code></span></li>\n<li><strong>Voltajes (mallas):</strong> la suma algebraica de las diferencias de potencial en una malla cerrada es cero; se basa en la conservación de la energía.<span class=\"fin\"><small>Ley de voltajes</small><code>ΣV = 0</code></span></li>\n<li><strong>En una malla:</strong> las subidas de voltaje de las fuentes se compensan con las caídas en las resistencias.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Corrientes: conservan la carga. Voltajes: conservan la energía.</p></div>"
+    },
+    {
+     "h": "📖 8.3 Resistencias en serie",
+     "html": "<p>Varias resistencias están en serie cuando se conectan una tras otra, formando un único camino para la corriente.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Corriente:</strong> es la misma en todas las resistencias.</li>\n<li><strong>Voltaje:</strong> el voltaje total se reparte entre las resistencias.</li>\n<li><strong>Resistencia equivalente:</strong> es la suma de las resistencias individuales.<span class=\"fin\"><small>Serie</small><code>R_eq = R₁ + R₂ + R₃ + …</code></span></li>\n<li><strong>Caída en cada resistencia:</strong> se calcula con la ley de Ohm.<span class=\"fin\"><small>Voltaje en Rᵢ</small><code>Vᵢ = I · Rᵢ</code></span></li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Ejemplo: 10 Ω, 20 Ω y 30 Ω en serie a 24 V dan <math display=\"inline\"><msub><mi>R</mi><mi>eq</mi></msub></math> = 60 Ω, <math display=\"inline\"><mi>I</mi></math> = 0,40 A y 8 V en la resistencia de 20 Ω.</p></div>"
     }
+   ],
+   "frm": [
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Ley de corrientes de Kirchhoff (nodos)</div><div class=\"fm\"><math display=\"block\"><mrow><mo>∑</mo><msub><mi>I</mi><mtext mathvariant=\"normal\">entrada</mtext></msub><mo>=</mo><mo>∑</mo><msub><mi>I</mi><mtext mathvariant=\"normal\">salida</mtext></msub></mrow></math></div></div><ul class=\"dd\"><li><b>I_entrada</b><span>corrientes que llegan al nodo, en amperes (A).</span></li><li><b>I_salida</b><span>corrientes que salen del nodo, en amperes (A). Expresa la conservación de la carga.</span></li></ul></div>",
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Ley de voltajes de Kirchhoff (mallas)</div><div class=\"fm\"><math display=\"block\"><mrow><mo>∑</mo><mi>V</mi><mo>=</mo><mn>0</mn></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>V</mi></math></b><span>cada subida (fuentes) y caída (resistencias) de voltaje en una malla cerrada, en volts (V). Las subidas se compensan con las caídas; expresa la conservación de la energía.</span></li></ul></div>",
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Resistencias en serie</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>R</mi><mtext mathvariant=\"normal\">eq</mtext></msub><mo>=</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><msub><mi>R</mi><mn>3</mn></msub><mo>+</mo><mi>…</mi></mrow></math></div></div><ul class=\"dd\"><li><b>R_eq</b><span>resistencia equivalente del conjunto, en ohms (Ω).</span></li><li><b>R₁, R₂, R₃</b><span>resistencias individuales, en ohms (Ω).</span></li><li><b>Nota</b><span>la corriente es la misma en todas y el voltaje se reparte entre ellas.</span></li></ul></div>"
    ],
    "glos": [
     {
@@ -916,29 +657,7 @@
     {
      "t": "Cortocircuito",
      "p": "conexión de resistencia muy baja que puede producir corrientes peligrosamente altas."
-    }
-   ]
-  },
-  "u8t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>Los circuitos se analizan con dos leyes: la ley de corrientes de Kirchhoff (nodos) y la ley de voltajes de Kirchhoff (mallas).</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Corrientes (nodos):</strong> la suma de las corrientes que entran a un nodo es igual a la suma de las que salen; consecuencia de la conservación de la carga.<span class=\"fin\"><small>Ley de corrientes</small><code>ΣI_entrada = ΣI_salida</code></span></li>\n<li><strong>Voltajes (mallas):</strong> la suma algebraica de las diferencias de potencial en una malla cerrada es cero; se basa en la conservación de la energía.<span class=\"fin\"><small>Ley de voltajes</small><code>ΣV = 0</code></span></li>\n<li><strong>En una malla:</strong> las subidas de voltaje de las fuentes se compensan con las caídas en las resistencias.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Corrientes: conservan la carga. Voltajes: conservan la energía.</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Ley de corrientes de Kirchhoff (nodos)</div><div class=\"fm\"><math display=\"block\"><mrow><mo>∑</mo><msub><mi>I</mi><mtext mathvariant=\"normal\">entrada</mtext></msub><mo>=</mo><mo>∑</mo><msub><mi>I</mi><mtext mathvariant=\"normal\">salida</mtext></msub></mrow></math></div></div><ul class=\"dd\"><li><b>I_entrada</b><span>corrientes que llegan al nodo, en amperes (A).</span></li><li><b>I_salida</b><span>corrientes que salen del nodo, en amperes (A). Expresa la conservación de la carga.</span></li></ul></div>",
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Ley de voltajes de Kirchhoff (mallas)</div><div class=\"fm\"><math display=\"block\"><mrow><mo>∑</mo><mi>V</mi><mo>=</mo><mn>0</mn></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>V</mi></math></b><span>cada subida (fuentes) y caída (resistencias) de voltaje en una malla cerrada, en volts (V). Las subidas se compensan con las caídas; expresa la conservación de la energía.</span></li></ul></div>"
-   ],
-   "glos": [
     {
      "t": "Nodo",
      "p": "punto donde se unen varios conductores de un circuito."
@@ -946,28 +665,7 @@
     {
      "t": "Malla",
      "p": "camino cerrado dentro de un circuito."
-    }
-   ]
-  },
-  "u8t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>Varias resistencias están en serie cuando se conectan una tras otra, formando un único camino para la corriente.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Corriente:</strong> es la misma en todas las resistencias.</li>\n<li><strong>Voltaje:</strong> el voltaje total se reparte entre las resistencias.</li>\n<li><strong>Resistencia equivalente:</strong> es la suma de las resistencias individuales.<span class=\"fin\"><small>Serie</small><code>R_eq = R₁ + R₂ + R₃ + …</code></span></li>\n<li><strong>Caída en cada resistencia:</strong> se calcula con la ley de Ohm.<span class=\"fin\"><small>Voltaje en Rᵢ</small><code>Vᵢ = I · Rᵢ</code></span></li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Ejemplo: 10 Ω, 20 Ω y 30 Ω en serie a 24 V dan <math display=\"inline\"><msub><mi>R</mi><mi>eq</mi></msub></math> = 60 Ω, <math display=\"inline\"><mi>I</mi></math> = 0,40 A y 8 V en la resistencia de 20 Ω.</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Resistencias en serie</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>R</mi><mtext mathvariant=\"normal\">eq</mtext></msub><mo>=</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><msub><mi>R</mi><mn>3</mn></msub><mo>+</mo><mi>…</mi></mrow></math></div></div><ul class=\"dd\"><li><b>R_eq</b><span>resistencia equivalente del conjunto, en ohms (Ω).</span></li><li><b>R₁, R₂, R₃</b><span>resistencias individuales, en ohms (Ω).</span></li><li><b>Nota</b><span>la corriente es la misma en todas y el voltaje se reparte entre ellas.</span></li></ul></div>"
-   ],
-   "glos": [
     {
      "t": "Conexión en serie",
      "p": "resistencias unidas una tras otra, con un único camino para la corriente."
@@ -978,10 +676,10 @@
     }
    ]
   },
-  "u9t1": {
+  "u1t9": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 9.1 Resistencias en paralelo",
      "html": "<p>Varias resistencias están en paralelo cuando sus extremos se conectan a los mismos dos nodos. Cada una recibe el mismo voltaje.</p>"
     },
     {
@@ -1007,10 +705,10 @@
     }
    ]
   },
-  "u10t1": {
+  "u1t10": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 10.1 Forma de onda sinusoidal",
      "html": "<p>La forma más común de corriente alterna es la onda sinusoidal: el voltaje y la corriente varían periódicamente con el tiempo.</p>"
     },
     {
@@ -1020,11 +718,36 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Al calcular sen(ωt) con la calculadora, ponla en radianes.</p></div>"
+    },
+    {
+     "h": "📖 10.2 Valor eficaz",
+     "html": "<p>El valor eficaz (RMS) es el valor de una corriente o voltaje alterno que produce el mismo efecto térmico que una corriente continua.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Voltaje eficaz:</strong> para una onda sinusoidal.<span class=\"fin\"><small>Voltaje eficaz</small><code>V_rms = V_max / √2</code></span></li>\n<li><strong>Corriente eficaz:</strong> <span class=\"fin\"><small>Corriente eficaz</small><code>I_rms = I_max / √2</code></span></li>\n<li><strong>Instrumentos:</strong> los de corriente alterna normalmente indican valores eficaces.</li>\n<li><strong>Red eléctrica:</strong> un voltaje alterno de 120 V o 220 V se refiere, en general, al valor RMS.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>El valor máximo de la onda es mayor que el nominal: se obtiene multiplicando el valor RMS por √2.</p></div>"
+    },
+    {
+     "h": "📖 10.3 Diferencias entre corriente continua y corriente alterna",
+     "html": "<p>La corriente continua (CC) mantiene polaridad y dirección constantes; la corriente alterna (CA) cambia periódicamente de magnitud y de sentido. La CA predomina en la distribución de energía eléctrica.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Dirección:</strong> CC: constante · CA: cambia periódicamente.</li>\n<li><strong>Polaridad:</strong> CC: fija · CA: alterna periódicamente.</li>\n<li><strong>Forma de onda:</strong> CC: línea constante · CA: onda sinusoidal.</li>\n<li><strong>Frecuencia:</strong> CC: cero · CA: distinta de cero.</li>\n<li><strong>Uso principal:</strong> CC: baterías, electrónica y control · CA: red eléctrica, motores y distribución.</li>\n<li><strong>Ejemplo:</strong> CC: batería de 12 V · CA: red de 220 V a 50 o 60 Hz.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>La CA permite generar, transmitir y distribuir energía con mayor eficiencia, sobre todo mediante transformadores.</p></div>"
     }
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Voltaje alterno instantáneo</div><div class=\"fm\"><math display=\"block\"><mrow><mi>v</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>t</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>=</mo><msub><mi>V</mi><mo>max</mo></msub><mo>sen</mo><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>ω</mi><mi>t</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow></math></div></div><ul class=\"dd\"><li><b>v(t)</b><span>voltaje en el instante t, en volts (V).</span></li><li><b>V_max</b><span>valor máximo o amplitud de la onda, en volts (V).</span></li><li><b><math display=\"inline\"><mi>ω</mi></math></b><span>frecuencia angular, en rad/s.</span></li><li><b><math display=\"inline\"><mi>t</mi></math></b><span>tiempo, en segundos (s). La calculadora debe estar en radianes.</span></li></ul></div>",
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Frecuencia angular y periodo</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>ω</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>f</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>T</mi><mo>=</mo><mfrac><mn>1</mn><mi>f</mi></mfrac></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>ω</mi></math></b><span>frecuencia angular, en radianes por segundo (rad/s).</span></li><li><b><math display=\"inline\"><mi>f</mi></math></b><span>frecuencia, en hertz (Hz): ciclos por segundo.</span></li><li><b><math display=\"inline\"><mi>T</mi></math></b><span>periodo, en segundos (s): duración de un ciclo. A 60 Hz, T ≈ 16,7 ms.</span></li></ul></div>"
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Frecuencia angular y periodo</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>ω</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>f</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>T</mi><mo>=</mo><mfrac><mn>1</mn><mi>f</mi></mfrac></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>ω</mi></math></b><span>frecuencia angular, en radianes por segundo (rad/s).</span></li><li><b><math display=\"inline\"><mi>f</mi></math></b><span>frecuencia, en hertz (Hz): ciclos por segundo.</span></li><li><b><math display=\"inline\"><mi>T</mi></math></b><span>periodo, en segundos (s): duración de un ciclo. A 60 Hz, T ≈ 16,7 ms.</span></li></ul></div>",
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Valor eficaz (RMS)</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><msub><mi>V</mi><mtext mathvariant=\"normal\">rms</mtext></msub><mo>=</mo><mfrac><msub><mi>V</mi><mo>max</mo></msub><msqrt><mn>2</mn></msqrt></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>I</mi><mtext mathvariant=\"normal\">rms</mtext></msub><mo>=</mo><mfrac><msub><mi>I</mi><mo>max</mo></msub><msqrt><mn>2</mn></msqrt></mfrac></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b>V_rms, I_rms</b><span>voltaje y corriente eficaces; producen el mismo calor que una corriente continua. Son los valores de 120 V o 220 V de la red.</span></li><li><b>V_max, I_max</b><span>valores máximos de la onda alterna (V y A).</span></li></ul></div>"
    ],
    "glos": [
     {
@@ -1038,28 +761,7 @@
     {
      "t": "Periodo",
      "p": "tiempo que dura un ciclo completo."
-    }
-   ]
-  },
-  "u10t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>El valor eficaz (RMS) es el valor de una corriente o voltaje alterno que produce el mismo efecto térmico que una corriente continua.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Voltaje eficaz:</strong> para una onda sinusoidal.<span class=\"fin\"><small>Voltaje eficaz</small><code>V_rms = V_max / √2</code></span></li>\n<li><strong>Corriente eficaz:</strong> <span class=\"fin\"><small>Corriente eficaz</small><code>I_rms = I_max / √2</code></span></li>\n<li><strong>Instrumentos:</strong> los de corriente alterna normalmente indican valores eficaces.</li>\n<li><strong>Red eléctrica:</strong> un voltaje alterno de 120 V o 220 V se refiere, en general, al valor RMS.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>El valor máximo de la onda es mayor que el nominal: se obtiene multiplicando el valor RMS por √2.</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Valor eficaz (RMS)</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><msub><mi>V</mi><mtext mathvariant=\"normal\">rms</mtext></msub><mo>=</mo><mfrac><msub><mi>V</mi><mo>max</mo></msub><msqrt><mn>2</mn></msqrt></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>I</mi><mtext mathvariant=\"normal\">rms</mtext></msub><mo>=</mo><mfrac><msub><mi>I</mi><mo>max</mo></msub><msqrt><mn>2</mn></msqrt></mfrac></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b>V_rms, I_rms</b><span>voltaje y corriente eficaces; producen el mismo calor que una corriente continua. Son los valores de 120 V o 220 V de la red.</span></li><li><b>V_max, I_max</b><span>valores máximos de la onda alterna (V y A).</span></li></ul></div>"
-   ],
-   "glos": [
     {
      "t": "Valor eficaz (RMS)",
      "p": "valor alterno equivalente en efecto térmico a una corriente continua."
@@ -1067,25 +769,7 @@
     {
      "t": "Valor máximo",
      "p": "amplitud de la onda alterna."
-    }
-   ]
-  },
-  "u10t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>La corriente continua (CC) mantiene polaridad y dirección constantes; la corriente alterna (CA) cambia periódicamente de magnitud y de sentido. La CA predomina en la distribución de energía eléctrica.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Dirección:</strong> CC: constante · CA: cambia periódicamente.</li>\n<li><strong>Polaridad:</strong> CC: fija · CA: alterna periódicamente.</li>\n<li><strong>Forma de onda:</strong> CC: línea constante · CA: onda sinusoidal.</li>\n<li><strong>Frecuencia:</strong> CC: cero · CA: distinta de cero.</li>\n<li><strong>Uso principal:</strong> CC: baterías, electrónica y control · CA: red eléctrica, motores y distribución.</li>\n<li><strong>Ejemplo:</strong> CC: batería de 12 V · CA: red de 220 V a 50 o 60 Hz.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>La CA permite generar, transmitir y distribuir energía con mayor eficiencia, sobre todo mediante transformadores.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Corriente continua (CC)",
      "p": "corriente de polaridad y dirección constantes."
@@ -1096,10 +780,10 @@
     }
    ]
   },
-  "u11t1": {
+  "u1t11": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 11.1 Voltímetro",
      "html": "<p>El voltímetro mide la diferencia de potencial entre dos puntos de un circuito.</p>"
     },
     {
@@ -1109,19 +793,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Voltímetro: siempre en paralelo.</p></div>"
-    }
-   ],
-   "glos": [
+    },
     {
-     "t": "Voltímetro",
-     "p": "instrumento que mide la diferencia de potencial entre dos puntos."
-    }
-   ]
-  },
-  "u11t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 11.2 Amperímetro",
      "html": "<p>El amperímetro mide la corriente que circula por un elemento.</p>"
     },
     {
@@ -1131,19 +805,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Nunca conectes un amperímetro en paralelo con una fuente o una carga: su baja resistencia puede causar un cortocircuito y dañar el instrumento o el circuito.</p></div>"
-    }
-   ],
-   "glos": [
+    },
     {
-     "t": "Amperímetro",
-     "p": "instrumento que mide la corriente que circula por un elemento."
-    }
-   ]
-  },
-  "u11t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 11.3 Multímetro",
      "html": "<p>El multímetro es un instrumento versátil que mide voltaje, corriente, resistencia y continuidad; según el modelo, también capacitancia, frecuencia, temperatura o diodos.</p>"
     },
     {
@@ -1157,6 +821,14 @@
    ],
    "glos": [
     {
+     "t": "Voltímetro",
+     "p": "instrumento que mide la diferencia de potencial entre dos puntos."
+    },
+    {
+     "t": "Amperímetro",
+     "p": "instrumento que mide la corriente que circula por un elemento."
+    },
+    {
      "t": "Multímetro",
      "p": "instrumento que mide varias magnitudes eléctricas, como voltaje, corriente y resistencia."
     },
@@ -1166,10 +838,10 @@
     }
    ]
   },
-  "u12t1": {
+  "u1t12": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 12.1 Componentes básicos",
      "html": "<p>Los componentes más frecuentes de los circuitos básicos cumplen funciones distintas: limitar, almacenar, proteger o conectar.</p>"
     },
     {
@@ -1179,6 +851,18 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Capacitores e inductores cobran mayor importancia en corriente alterna, filtros, motores y sistemas de potencia.</p></div>"
+    },
+    {
+     "h": "📖 12.2 Seguridad eléctrica",
+     "html": "<p>La seguridad eléctrica se considera antes de manipular cualquier circuito: la corriente puede causar quemaduras, lesiones, fallas en equipos, incendios e incluso la muerte.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Antes de intervenir:</strong> desconecta la energía y verifica que no haya voltaje.</li>\n<li><strong>Entorno:</strong> no trabajes con manos húmedas ni sobre superficies conductoras; mantén los equipos lejos del agua, del polvo conductor y de ambientes corrosivos.</li>\n<li><strong>Herramientas y protección:</strong> usa herramientas con aislamiento adecuado y equipo de protección personal cuando el procedimiento lo requiera.</li>\n<li><strong>Protecciones:</strong> fusibles, interruptores termomagnéticos y protecciones diferenciales, según corresponda.</li>\n<li><strong>Capacidad:</strong> respeta la capacidad de corriente de cables y conectores; no sobrecargues tomacorrientes ni prolongadores.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>La energía eléctrica es útil cuando se controla; se vuelve un riesgo importante cuando se ignoran el aislamiento, la capacidad de los conductores o los procedimientos de bloqueo y etiquetado.</p></div>"
     }
    ],
    "glos": [
@@ -1193,25 +877,7 @@
     {
      "t": "Inductor",
      "p": "componente que almacena energía en un campo magnético."
-    }
-   ]
-  },
-  "u12t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>La seguridad eléctrica se considera antes de manipular cualquier circuito: la corriente puede causar quemaduras, lesiones, fallas en equipos, incendios e incluso la muerte.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Antes de intervenir:</strong> desconecta la energía y verifica que no haya voltaje.</li>\n<li><strong>Entorno:</strong> no trabajes con manos húmedas ni sobre superficies conductoras; mantén los equipos lejos del agua, del polvo conductor y de ambientes corrosivos.</li>\n<li><strong>Herramientas y protección:</strong> usa herramientas con aislamiento adecuado y equipo de protección personal cuando el procedimiento lo requiera.</li>\n<li><strong>Protecciones:</strong> fusibles, interruptores termomagnéticos y protecciones diferenciales, según corresponda.</li>\n<li><strong>Capacidad:</strong> respeta la capacidad de corriente de cables y conectores; no sobrecargues tomacorrientes ni prolongadores.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>La energía eléctrica es útil cuando se controla; se vuelve un riesgo importante cuando se ignoran el aislamiento, la capacidad de los conductores o los procedimientos de bloqueo y etiquetado.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Aislamiento",
      "p": "material que impide el paso indeseado de corriente y protege de contactos eléctricos."
@@ -1222,10 +888,10 @@
     }
    ]
   },
-  "u13t1": {
+  "u2t1": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 13.1 Origen del magnetismo",
      "html": "<p>El magnetismo es una interacción asociada al movimiento de cargas eléctricas y a las propiedades magnéticas de ciertos materiales. Está ligado a la electricidad: toda corriente eléctrica genera un campo magnético.</p>"
     },
     {
@@ -1235,6 +901,42 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>La relación entre electricidad y magnetismo es el electromagnetismo, base de generadores, motores, transformadores, relés, electroimanes y sensores inductivos.</p></div>"
+    },
+    {
+     "h": "📖 13.2 Imanes y polos magnéticos",
+     "html": "<p>Un imán es un cuerpo que produce un campo magnético y puede atraer materiales ferromagnéticos como el hierro, el níquel y el cobalto. Todo imán tiene un polo norte y un polo sur, donde el efecto es más intenso.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Polos iguales:</strong> se repelen.</li>\n<li><strong>Polos opuestos:</strong> se atraen.</li>\n<li><strong>Polos aislados:</strong> no pueden existir de forma aislada en un imán común.</li>\n<li><strong>Distancia:</strong> el efecto magnético disminuye al aumentar la distancia entre los imanes.</li>\n<li><strong>Brújula:</strong> su aguja es un imán pequeño que se orienta con el campo magnético terrestre; el extremo que apunta al norte geográfico es el polo norte de la aguja.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Igual que con las cargas: polos iguales se repelen y polos opuestos se atraen.</p></div>"
+    },
+    {
+     "h": "📖 13.3 Materiales magnéticos",
+     "html": "<p>Los materiales se clasifican según su respuesta ante un campo magnético externo.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Ferromagnético:</strong> se magnetiza fuertemente y conserva parte de la magnetización. Ejemplos: hierro, níquel, cobalto.</li>\n<li><strong>Paramagnético:</strong> se magnetiza débilmente en la misma dirección del campo externo. Ejemplos: aluminio, platino, oxígeno.</li>\n<li><strong>Diamagnético:</strong> se opone débilmente al campo externo. Ejemplos: cobre, bismuto, agua.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Los ferromagnéticos son los más importantes en ingeniería industrial: se usan en núcleos de electroimanes, transformadores, motores, generadores, relés y almacenamiento magnético.</p></div>"
+    },
+    {
+     "h": "📖 13.4 Magnetización y dominios magnéticos",
+     "html": "<p>En un material ferromagnético, la magnetización se explica por los dominios magnéticos: pequeñas regiones donde los momentos magnéticos atómicos están alineados.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Sin magnetizar:</strong> los dominios están orientados al azar y sus efectos se compensan.</li>\n<li><strong>Con campo externo:</strong> los dominios tienden a alinearse con el campo.</li>\n<li><strong>Imán permanente:</strong> si el material conserva parte de la alineación al retirar el campo.</li>\n<li><strong>Magnetización temporal:</strong> si vuelve rápidamente a su estado inicial.</li>\n<li><strong>Núcleo ferromagnético:</strong> concentra las líneas de campo y permite campos más intensos con la misma corriente.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Por eso los electroimanes y las máquinas eléctricas se diseñan con núcleos de hierro.</p></div>"
     }
    ],
    "glos": [
@@ -1249,25 +951,7 @@
     {
      "t": "Momento magnético atómico",
      "p": "efecto magnético asociado al movimiento de los electrones de un átomo."
-    }
-   ]
-  },
-  "u13t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>Un imán es un cuerpo que produce un campo magnético y puede atraer materiales ferromagnéticos como el hierro, el níquel y el cobalto. Todo imán tiene un polo norte y un polo sur, donde el efecto es más intenso.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Polos iguales:</strong> se repelen.</li>\n<li><strong>Polos opuestos:</strong> se atraen.</li>\n<li><strong>Polos aislados:</strong> no pueden existir de forma aislada en un imán común.</li>\n<li><strong>Distancia:</strong> el efecto magnético disminuye al aumentar la distancia entre los imanes.</li>\n<li><strong>Brújula:</strong> su aguja es un imán pequeño que se orienta con el campo magnético terrestre; el extremo que apunta al norte geográfico es el polo norte de la aguja.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Igual que con las cargas: polos iguales se repelen y polos opuestos se atraen.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Imán",
      "p": "cuerpo que produce un campo magnético y atrae materiales ferromagnéticos."
@@ -1279,25 +963,7 @@
     {
      "t": "Brújula",
      "p": "aguja imantada que se orienta con el campo magnético terrestre."
-    }
-   ]
-  },
-  "u13t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>Los materiales se clasifican según su respuesta ante un campo magnético externo.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Ferromagnético:</strong> se magnetiza fuertemente y conserva parte de la magnetización. Ejemplos: hierro, níquel, cobalto.</li>\n<li><strong>Paramagnético:</strong> se magnetiza débilmente en la misma dirección del campo externo. Ejemplos: aluminio, platino, oxígeno.</li>\n<li><strong>Diamagnético:</strong> se opone débilmente al campo externo. Ejemplos: cobre, bismuto, agua.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Los ferromagnéticos son los más importantes en ingeniería industrial: se usan en núcleos de electroimanes, transformadores, motores, generadores, relés y almacenamiento magnético.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Ferromagnético",
      "p": "material que se magnetiza fuertemente y conserva parte de la magnetización."
@@ -1309,25 +975,7 @@
     {
      "t": "Diamagnético",
      "p": "material que se opone débilmente al campo magnético externo."
-    }
-   ]
-  },
-  "u13t4": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>En un material ferromagnético, la magnetización se explica por los dominios magnéticos: pequeñas regiones donde los momentos magnéticos atómicos están alineados.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Sin magnetizar:</strong> los dominios están orientados al azar y sus efectos se compensan.</li>\n<li><strong>Con campo externo:</strong> los dominios tienden a alinearse con el campo.</li>\n<li><strong>Imán permanente:</strong> si el material conserva parte de la alineación al retirar el campo.</li>\n<li><strong>Magnetización temporal:</strong> si vuelve rápidamente a su estado inicial.</li>\n<li><strong>Núcleo ferromagnético:</strong> concentra las líneas de campo y permite campos más intensos con la misma corriente.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Por eso los electroimanes y las máquinas eléctricas se diseñan con núcleos de hierro.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Dominio magnético",
      "p": "región pequeña de un material con los momentos magnéticos atómicos alineados."
@@ -1338,10 +986,10 @@
     }
    ]
   },
-  "u14t1": {
+  "u2t2": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 14.1 Campo magnético",
      "html": "<p>El campo magnético es la región del espacio donde una carga en movimiento, un conductor con corriente o un imán experimentan una fuerza magnética. A diferencia del campo eléctrico, no actúa sobre cargas en reposo.</p>"
     },
     {
@@ -1351,6 +999,18 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>El campo magnético no actúa sobre cargas en reposo: hace falta movimiento.</p></div>"
+    },
+    {
+     "h": "📖 14.2 Líneas de campo magnético",
+     "html": "<p>Las líneas de campo magnético son una representación gráfica de la dirección y la intensidad relativa del campo.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Fuera del imán:</strong> salen del polo norte y entran al polo sur.</li>\n<li><strong>Dentro del imán:</strong> continúan del polo sur al polo norte, por eso forman trayectorias cerradas.</li>\n<li><strong>Cerradas:</strong> salen del polo norte, atraviesan el espacio y regresan al polo sur.</li>\n<li><strong>No se cruzan:</strong> nunca se cortan entre sí.</li>\n<li><strong>Intensidad:</strong> la densidad de líneas representa la intensidad del campo.</li>\n<li><strong>Dirección:</strong> en cada punto, el campo es tangente a la línea.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>A diferencia de las líneas del campo eléctrico, las magnéticas son cerradas.</p></div>"
     }
    ],
    "glos": [
@@ -1365,35 +1025,17 @@
     {
      "t": "Gauss",
      "p": "unidad de campo magnético fuera del SI; 1 T = 10⁴ gauss."
-    }
-   ]
-  },
-  "u14t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>Las líneas de campo magnético son una representación gráfica de la dirección y la intensidad relativa del campo.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Fuera del imán:</strong> salen del polo norte y entran al polo sur.</li>\n<li><strong>Dentro del imán:</strong> continúan del polo sur al polo norte, por eso forman trayectorias cerradas.</li>\n<li><strong>Cerradas:</strong> salen del polo norte, atraviesan el espacio y regresan al polo sur.</li>\n<li><strong>No se cruzan:</strong> nunca se cortan entre sí.</li>\n<li><strong>Intensidad:</strong> la densidad de líneas representa la intensidad del campo.</li>\n<li><strong>Dirección:</strong> en cada punto, el campo es tangente a la línea.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>A diferencia de las líneas del campo eléctrico, las magnéticas son cerradas.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Línea de campo magnético",
      "p": "representación gráfica cerrada de la dirección del campo magnético."
     }
    ]
   },
-  "u15t1": {
+  "u2t3": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 15.1 Fuerza sobre una carga en movimiento",
      "html": "<p>Una carga eléctrica en movimiento dentro de un campo magnético experimenta una fuerza magnética. Depende de la carga, de su velocidad, de la intensidad del campo y del ángulo entre la velocidad y el campo.</p>"
     },
     {
@@ -1403,10 +1045,23 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>La fuerza magnética desvía la carga, pero no la acelera ni le da energía.</p></div>"
+    },
+    {
+     "h": "📖 15.2 Fuerza sobre un conductor con corriente",
+     "html": "<p>Un conductor con corriente dentro de un campo magnético experimenta una fuerza. Es la base del funcionamiento de los motores eléctricos.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Magnitud:</strong> <math display=\"inline\"><mi>L</mi></math> es la longitud del conductor dentro del campo y θ el ángulo entre la corriente y el campo.<span class=\"fin\"><small>Fuerza sobre un conductor</small><code>F = B · I · L · sen θ</code></span></li>\n<li><strong>Máxima y nula:</strong> es máxima con el conductor perpendicular al campo y nula si es paralelo.</li>\n<li><strong>Forma vectorial:</strong> el vector de longitud apunta en la dirección de la corriente.<span class=\"fin\"><small>Forma vectorial</small><code>F = I · L × B</code></span></li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Ejemplo: un conductor de 0,40 m con 5,0 A, perpendicular a un campo de 0,25 T, recibe una fuerza de 0,50 N. Esta fuerza puede producir movimiento mecánico, como en un motor.</p></div>"
     }
    ],
    "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Fuerza magnética sobre una carga en movimiento</div><div class=\"fm\"><math display=\"block\"><mrow><mi>F</mi><mo>=</mo><mi>q</mi><mi>v</mi><mi>B</mi><mo>sen</mo><mi>θ</mi></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>F</mi></math></b><span>magnitud de la fuerza magnética, en newtons (N).</span></li><li><b><math display=\"inline\"><mi>q</mi></math></b><span>carga que se mueve, en coulombs (C).</span></li><li><b><math display=\"inline\"><mi>v</mi></math></b><span>velocidad de la carga, en m/s.</span></li><li><b><math display=\"inline\"><mi>B</mi></math></b><span>campo magnético, en teslas (T).</span></li><li><b><math display=\"inline\"><mi>θ</mi></math></b><span>ángulo entre la velocidad y el campo. Máxima a 90° y nula a 0°.</span></li></ul></div>"
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Fuerza magnética sobre una carga en movimiento</div><div class=\"fm\"><math display=\"block\"><mrow><mi>F</mi><mo>=</mo><mi>q</mi><mi>v</mi><mi>B</mi><mo>sen</mo><mi>θ</mi></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>F</mi></math></b><span>magnitud de la fuerza magnética, en newtons (N).</span></li><li><b><math display=\"inline\"><mi>q</mi></math></b><span>carga que se mueve, en coulombs (C).</span></li><li><b><math display=\"inline\"><mi>v</mi></math></b><span>velocidad de la carga, en m/s.</span></li><li><b><math display=\"inline\"><mi>B</mi></math></b><span>campo magnético, en teslas (T).</span></li><li><b><math display=\"inline\"><mi>θ</mi></math></b><span>ángulo entre la velocidad y el campo. Máxima a 90° y nula a 0°.</span></li></ul></div>",
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Fuerza magnética sobre un conductor</div><div class=\"fm\"><math display=\"block\"><mrow><mi>F</mi><mo>=</mo><mi>B</mi><mi>I</mi><mi>L</mi><mo>sen</mo><mi>θ</mi></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>F</mi></math></b><span>fuerza magnética sobre el conductor, en newtons (N).</span></li><li><b><math display=\"inline\"><mi>B</mi></math></b><span>campo magnético, en teslas (T).</span></li><li><b><math display=\"inline\"><mi>I</mi></math></b><span>corriente del conductor, en amperes (A).</span></li><li><b><math display=\"inline\"><mi>L</mi></math></b><span>longitud del conductor que está dentro del campo, en metros (m).</span></li><li><b><math display=\"inline\"><mi>θ</mi></math></b><span>ángulo entre la corriente y el campo.</span></li></ul></div>"
    ],
    "glos": [
     {
@@ -1420,38 +1075,17 @@
     {
      "t": "Producto vectorial",
      "p": "operación entre dos vectores cuyo resultado es un vector perpendicular a ambos."
-    }
-   ]
-  },
-  "u15t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>Un conductor con corriente dentro de un campo magnético experimenta una fuerza. Es la base del funcionamiento de los motores eléctricos.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Magnitud:</strong> <math display=\"inline\"><mi>L</mi></math> es la longitud del conductor dentro del campo y θ el ángulo entre la corriente y el campo.<span class=\"fin\"><small>Fuerza sobre un conductor</small><code>F = B · I · L · sen θ</code></span></li>\n<li><strong>Máxima y nula:</strong> es máxima con el conductor perpendicular al campo y nula si es paralelo.</li>\n<li><strong>Forma vectorial:</strong> el vector de longitud apunta en la dirección de la corriente.<span class=\"fin\"><small>Forma vectorial</small><code>F = I · L × B</code></span></li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Ejemplo: un conductor de 0,40 m con 5,0 A, perpendicular a un campo de 0,25 T, recibe una fuerza de 0,50 N. Esta fuerza puede producir movimiento mecánico, como en un motor.</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Fuerza magnética sobre un conductor</div><div class=\"fm\"><math display=\"block\"><mrow><mi>F</mi><mo>=</mo><mi>B</mi><mi>I</mi><mi>L</mi><mo>sen</mo><mi>θ</mi></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>F</mi></math></b><span>fuerza magnética sobre el conductor, en newtons (N).</span></li><li><b><math display=\"inline\"><mi>B</mi></math></b><span>campo magnético, en teslas (T).</span></li><li><b><math display=\"inline\"><mi>I</mi></math></b><span>corriente del conductor, en amperes (A).</span></li><li><b><math display=\"inline\"><mi>L</mi></math></b><span>longitud del conductor que está dentro del campo, en metros (m).</span></li><li><b><math display=\"inline\"><mi>θ</mi></math></b><span>ángulo entre la corriente y el campo.</span></li></ul></div>"
-   ],
-   "glos": [
     {
      "t": "Fuerza sobre un conductor",
      "p": "fuerza magnética sobre un conductor con corriente dentro de un campo magnético."
     }
    ]
   },
-  "u16t1": {
+  "u2t4": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 16.1 Campo magnético producido por una corriente",
      "html": "<p>Toda corriente eléctrica genera un campo magnético. Lo descubrió Hans Christian Ørsted al ver que una corriente desviaba la aguja de una brújula cercana.</p>"
     },
     {
@@ -1461,6 +1095,18 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>El campo disminuye al alejarte del cable, porque <math display=\"inline\"><mi>r</mi></math> está en el denominador.</p></div>"
+    },
+    {
+     "h": "📖 16.2 Ley de Ampère",
+     "html": "<p>La ley de Ampère relaciona el campo magnético con la corriente que lo genera: la circulación del campo a lo largo de una trayectoria cerrada es proporcional a la corriente neta que la atraviesa.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Ley de Ampère:</strong> <math display=\"inline\"><msub><mi>I</mi><mtext>enc</mtext></msub></math> es la corriente neta encerrada por la trayectoria y d<math display=\"inline\"><mi>l</mi></math> un elemento de longitud de la trayectoria.<span class=\"fin\"><small>Forma integral</small><code>∮ B · dl = μ₀ · I_enc</code></span></li>\n<li><strong>Cuándo es útil:</strong> cuando hay simetría: cable recto largo, solenoide largo o toroide.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Es la herramienta que permite deducir el campo de un cable largo y el de un solenoide largo.</p></div>"
     }
    ],
    "frm": [
@@ -1474,25 +1120,7 @@
     {
      "t": "Experimento de Ørsted",
      "p": "observación de que una corriente desvía la aguja de una brújula."
-    }
-   ]
-  },
-  "u16t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>La ley de Ampère relaciona el campo magnético con la corriente que lo genera: la circulación del campo a lo largo de una trayectoria cerrada es proporcional a la corriente neta que la atraviesa.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Ley de Ampère:</strong> <math display=\"inline\"><msub><mi>I</mi><mtext>enc</mtext></msub></math> es la corriente neta encerrada por la trayectoria y d<math display=\"inline\"><mi>l</mi></math> un elemento de longitud de la trayectoria.<span class=\"fin\"><small>Forma integral</small><code>∮ B · dl = μ₀ · I_enc</code></span></li>\n<li><strong>Cuándo es útil:</strong> cuando hay simetría: cable recto largo, solenoide largo o toroide.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Es la herramienta que permite deducir el campo de un cable largo y el de un solenoide largo.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Ley de Ampère",
      "p": "relaciona la circulación del campo magnético con la corriente encerrada."
@@ -1503,10 +1131,10 @@
     }
    ]
   },
-  "u17t1": {
+  "u2t5": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 17.1 Solenoide",
      "html": "<p>Un solenoide es un conductor enrollado en forma de hélice. Con corriente, genera un campo magnético concentrado en su interior.</p>"
     },
     {
@@ -1516,6 +1144,18 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Ejemplo: 500 vueltas, 0,25 m y 2,0 A dan unos 5,03 × 10⁻³ T (5,03 mT) en el interior, sin núcleo ferromagnético.</p></div>"
+    },
+    {
+     "h": "📖 17.2 Electroimán",
+     "html": "<p>Un electroimán es un solenoide con un núcleo ferromagnético, generalmente de hierro. El núcleo aumenta mucho la intensidad del campo porque se magnetiza con la corriente.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Campo aproximado:</strong> μ es la permeabilidad magnética del material del núcleo (T·m/A).<span class=\"fin\"><small>Campo de un electroimán</small><code>B = μ · n · I</code></span></li>\n<li><strong>Permeabilidad relativa:</strong> adimensional.<span class=\"fin\"><small>Permeabilidad relativa</small><code>μᵣ = μ / μ₀</code></span></li>\n<li><strong>Aplicaciones:</strong> grúas para levantar piezas metálicas, relés, contactores, válvulas solenoides, frenos electromagnéticos, sensores, separadores magnéticos y automatización industrial.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>A diferencia de un imán permanente, un electroimán se enciende y se apaga controlando la corriente: por eso es tan valioso en control industrial.</p></div>"
     }
    ],
    "frm": [
@@ -1529,25 +1169,7 @@
     {
      "t": "Vueltas por unidad de longitud",
      "p": "número de vueltas del solenoide dividido entre su longitud (vueltas/m)."
-    }
-   ]
-  },
-  "u17t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>Un electroimán es un solenoide con un núcleo ferromagnético, generalmente de hierro. El núcleo aumenta mucho la intensidad del campo porque se magnetiza con la corriente.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Campo aproximado:</strong> μ es la permeabilidad magnética del material del núcleo (T·m/A).<span class=\"fin\"><small>Campo de un electroimán</small><code>B = μ · n · I</code></span></li>\n<li><strong>Permeabilidad relativa:</strong> adimensional.<span class=\"fin\"><small>Permeabilidad relativa</small><code>μᵣ = μ / μ₀</code></span></li>\n<li><strong>Aplicaciones:</strong> grúas para levantar piezas metálicas, relés, contactores, válvulas solenoides, frenos electromagnéticos, sensores, separadores magnéticos y automatización industrial.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>A diferencia de un imán permanente, un electroimán se enciende y se apaga controlando la corriente: por eso es tan valioso en control industrial.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Electroimán",
      "p": "solenoide con núcleo ferromagnético que actúa como imán mientras circula corriente."
@@ -1558,10 +1180,10 @@
     }
    ]
   },
-  "u18t1": {
+  "u2t6": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 18.1 Conversión de energía",
      "html": "<p>La generación eléctrica consiste en transformar una forma de energía en energía eléctrica. Una central no crea energía: transforma la disponible.</p>"
     },
     {
@@ -1571,23 +1193,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>En la mayoría de los generadores comerciales, la energía mecánica se convierte en eléctrica por inducción electromagnética.</p></div>"
-    }
-   ],
-   "glos": [
-    {
-     "t": "Generación eléctrica",
-     "p": "transformación de otra forma de energía en energía eléctrica."
     },
     {
-     "t": "Rotor",
-     "p": "parte móvil de una máquina eléctrica."
-    }
-   ]
-  },
-  "u18t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 18.2 Principio de funcionamiento de un generador",
      "html": "<p>Un generador eléctrico se compone de rotor, estator, campo magnético, un sistema de accionamiento y un sistema para extraer la energía.</p>"
     },
     {
@@ -1597,23 +1205,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Cadena: energía mecánica → rotación del rotor → variación del flujo magnético → fem inducida → corriente eléctrica.</p></div>"
-    }
-   ],
-   "glos": [
-    {
-     "t": "Estator",
-     "p": "parte fija de una máquina eléctrica."
     },
     {
-     "t": "Fem inducida",
-     "p": "fuerza electromotriz generada por la variación del flujo magnético."
-    }
-   ]
-  },
-  "u18t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 18.3 Generadores de corriente alterna y continua",
      "html": "<p>Según cómo se extrae la energía de las bobinas, un generador produce corriente alterna o continua.</p>"
     },
     {
@@ -1627,6 +1221,22 @@
    ],
    "glos": [
     {
+     "t": "Generación eléctrica",
+     "p": "transformación de otra forma de energía en energía eléctrica."
+    },
+    {
+     "t": "Rotor",
+     "p": "parte móvil de una máquina eléctrica."
+    },
+    {
+     "t": "Estator",
+     "p": "parte fija de una máquina eléctrica."
+    },
+    {
+     "t": "Fem inducida",
+     "p": "fuerza electromotriz generada por la variación del flujo magnético."
+    },
+    {
      "t": "Conmutador",
      "p": "dispositivo que mantiene constante la dirección externa de la corriente en una máquina de CC."
     },
@@ -1636,10 +1246,10 @@
     }
    ]
   },
-  "u19t1": {
+  "u2t7": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 19.1 Fuerza electromotriz generada",
      "html": "<p>Cuando una bobina gira dentro de un campo magnético, el flujo que la atraviesa varía con el tiempo y se induce una fem que depende de la rapidez de ese cambio.</p>"
     },
     {
@@ -1649,6 +1259,18 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Ejemplo: 100 vueltas, 0,020 m², 50 Hz y 0,30 T dan una fem máxima de unos 188,5 V. Como varía sinusoidalmente, corresponde a corriente alterna.</p></div>"
+    },
+    {
+     "h": "📖 19.2 Factores que aumentan la fuerza electromotriz",
+     "html": "<p>La fem inducida en un generador se puede aumentar actuando sobre varios factores.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Velocidad:</strong> aumentar la velocidad de rotación.</li>\n<li><strong>Campo:</strong> aumentar la intensidad del campo magnético.</li>\n<li><strong>Vueltas:</strong> aumentar el número de vueltas de la bobina.</li>\n<li><strong>Área:</strong> aumentar el área de la bobina.</li>\n<li><strong>Núcleos:</strong> mejorar el acoplamiento magnético con núcleos ferromagnéticos.</li>\n<li><strong>Pérdidas:</strong> reducir las pérdidas mecánicas, eléctricas y magnéticas.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Los generadores industriales usan bobinas con muchas vueltas, campos intensos y velocidades de rotación controladas para obtener voltajes y potencias elevados.</p></div>"
     }
    ],
    "frm": [
@@ -1662,35 +1284,17 @@
     {
      "t": "Fem máxima",
      "p": "valor más alto de la fem inducida durante un giro."
-    }
-   ]
-  },
-  "u19t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>La fem inducida en un generador se puede aumentar actuando sobre varios factores.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Velocidad:</strong> aumentar la velocidad de rotación.</li>\n<li><strong>Campo:</strong> aumentar la intensidad del campo magnético.</li>\n<li><strong>Vueltas:</strong> aumentar el número de vueltas de la bobina.</li>\n<li><strong>Área:</strong> aumentar el área de la bobina.</li>\n<li><strong>Núcleos:</strong> mejorar el acoplamiento magnético con núcleos ferromagnéticos.</li>\n<li><strong>Pérdidas:</strong> reducir las pérdidas mecánicas, eléctricas y magnéticas.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Los generadores industriales usan bobinas con muchas vueltas, campos intensos y velocidades de rotación controladas para obtener voltajes y potencias elevados.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Acoplamiento magnético",
      "p": "grado en que el flujo magnético atraviesa las bobinas de una máquina."
     }
    ]
   },
-  "u20t1": {
+  "u3t1": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 20.1 Condición para que exista inducción",
      "html": "<p>La inducción electromagnética es el fenómeno por el cual la variación del campo magnético en una región genera una fem en un conductor cercano. Si el circuito está cerrado, esa fem induce una corriente. Lo descubrió Michael Faraday.</p>"
     },
     {
@@ -1713,10 +1317,10 @@
     }
    ]
   },
-  "u21t1": {
+  "u3t2": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 21.1 Flujo magnético",
      "html": "<p>El flujo magnético es la cantidad de campo magnético que atraviesa una superficie. Su variación en el tiempo es la causa de la fem inducida.</p>"
     },
     {
@@ -1726,10 +1330,35 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>El ángulo se mide entre el campo y la normal a la superficie, no entre el campo y la superficie.</p></div>"
+    },
+    {
+     "h": "📖 21.2 Flujo magnético en una bobina",
+     "html": "<p>En una bobina de <math display=\"inline\"><mi>N</mi></math> vueltas, el flujo total es la suma de los flujos de cada vuelta, siempre que tengan aproximadamente la misma área y el mismo campo.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Flujo total:</strong> <math display=\"inline\"><msub><mi>Φ</mi><mi>B</mi></msub></math> es el flujo por vuelta.<span class=\"fin\"><small>Flujo de la bobina</small><code>Φ_total = N · Φ_B</code></span></li>\n<li><strong>Forma desarrollada:</strong> <math display=\"inline\"><mi>A</mi></math> es el área de cada vuelta.<span class=\"fin\"><small>Con B y A</small><code>Φ_total = N · B · A · cos θ</code></span></li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Más vueltas significan más flujo total, y por eso las bobinas inducen fems mayores que una sola espira.</p></div>"
+    },
+    {
+     "h": "📖 21.3 Ley de Faraday",
+     "html": "<p>La ley de Faraday dice que la fem inducida en un circuito es igual a la rapidez con que cambia el flujo magnético que lo atraviesa, con signo negativo para indicar oposición al cambio.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Una espira:</strong> dΦ y dt son variaciones infinitesimales del flujo y del tiempo.<span class=\"fin\"><small>Una vuelta</small><code>ℰ = −dΦ_B / dt</code></span></li>\n<li><strong>Bobina de N vueltas:</strong> la fem se multiplica por N.<span class=\"fin\"><small>Bobina</small><code>ℰ = −N · dΦ_B / dt</code></span></li>\n<li><strong>Cambio uniforme:</strong> fem inducida promedio en un intervalo Δt.<span class=\"fin\"><small>Fem promedio</small><code>ℰ = −N · ΔΦ_B / Δt</code></span></li>\n<li><strong>Variación de flujo:</strong> despejando.<span class=\"fin\"><small>Variación del flujo</small><code>ΔΦ_B = −ℰ · Δt / N</code></span></li>\n<li><strong>Signo negativo:</strong> expresa la ley de Lenz: la corriente inducida se opone al cambio de flujo que la originó.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Ejemplo: 200 vueltas con ΔΦ = 0,0040 Wb en 0,020 s inducen una fem de 40 V (en magnitud).</p></div>"
     }
    ],
    "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Flujo magnético</div><div class=\"fm\"><math display=\"block\"><mrow><mi>Φ</mi><mo>=</mo><mi>B</mi><mi>A</mi><mo>cos</mo><mi>θ</mi></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>Φ</mi></math></b><span>flujo magnético a través de la superficie, en webers (Wb).</span></li><li><b><math display=\"inline\"><mi>B</mi></math></b><span>campo magnético, en teslas (T).</span></li><li><b><math display=\"inline\"><mi>A</mi></math></b><span>área de la superficie, en m².</span></li><li><b><math display=\"inline\"><mi>θ</mi></math></b><span>ángulo entre B y la normal a la superficie: 0° da flujo máximo y 90° da flujo cero.</span></li></ul></div>"
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Flujo magnético</div><div class=\"fm\"><math display=\"block\"><mrow><mi>Φ</mi><mo>=</mo><mi>B</mi><mi>A</mi><mo>cos</mo><mi>θ</mi></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>Φ</mi></math></b><span>flujo magnético a través de la superficie, en webers (Wb).</span></li><li><b><math display=\"inline\"><mi>B</mi></math></b><span>campo magnético, en teslas (T).</span></li><li><b><math display=\"inline\"><mi>A</mi></math></b><span>área de la superficie, en m².</span></li><li><b><math display=\"inline\"><mi>θ</mi></math></b><span>ángulo entre B y la normal a la superficie: 0° da flujo máximo y 90° da flujo cero.</span></li></ul></div>",
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Ley de Faraday</div><div class=\"fm\"><math display=\"block\"><mrow><mi>ℰ</mi><mo>=</mo><mo>−</mo><mi>N</mi><mfrac><mrow><mi>Δ</mi><mi>Φ</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>ℰ</mi></math></b><span>fuerza electromotriz inducida, en volts (V).</span></li><li><b><math display=\"inline\"><mi>N</mi></math></b><span>número de vueltas de la bobina.</span></li><li><b>ΔΦ</b><span>cambio del flujo magnético, en webers (Wb).</span></li><li><b>Δt</b><span>tiempo en que ocurre ese cambio, en segundos (s). El signo negativo es la ley de Lenz: la corriente inducida se opone al cambio de flujo.</span></li></ul></div>"
    ],
    "glos": [
     {
@@ -1743,25 +1372,7 @@
     {
      "t": "Normal a la superficie",
      "p": "dirección perpendicular a la superficie."
-    }
-   ]
-  },
-  "u21t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>En una bobina de <math display=\"inline\"><mi>N</mi></math> vueltas, el flujo total es la suma de los flujos de cada vuelta, siempre que tengan aproximadamente la misma área y el mismo campo.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Flujo total:</strong> <math display=\"inline\"><msub><mi>Φ</mi><mi>B</mi></msub></math> es el flujo por vuelta.<span class=\"fin\"><small>Flujo de la bobina</small><code>Φ_total = N · Φ_B</code></span></li>\n<li><strong>Forma desarrollada:</strong> <math display=\"inline\"><mi>A</mi></math> es el área de cada vuelta.<span class=\"fin\"><small>Con B y A</small><code>Φ_total = N · B · A · cos θ</code></span></li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Más vueltas significan más flujo total, y por eso las bobinas inducen fems mayores que una sola espira.</p></div>"
-    }
-   ],
-   "glos": [
     {
      "t": "Bobina",
      "p": "conjunto de vueltas de conductor enrolladas."
@@ -1769,28 +1380,7 @@
     {
      "t": "Flujo total",
      "p": "flujo magnético de todas las vueltas de una bobina."
-    }
-   ]
-  },
-  "u21t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>La ley de Faraday dice que la fem inducida en un circuito es igual a la rapidez con que cambia el flujo magnético que lo atraviesa, con signo negativo para indicar oposición al cambio.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Una espira:</strong> dΦ y dt son variaciones infinitesimales del flujo y del tiempo.<span class=\"fin\"><small>Una vuelta</small><code>ℰ = −dΦ_B / dt</code></span></li>\n<li><strong>Bobina de N vueltas:</strong> la fem se multiplica por N.<span class=\"fin\"><small>Bobina</small><code>ℰ = −N · dΦ_B / dt</code></span></li>\n<li><strong>Cambio uniforme:</strong> fem inducida promedio en un intervalo Δt.<span class=\"fin\"><small>Fem promedio</small><code>ℰ = −N · ΔΦ_B / Δt</code></span></li>\n<li><strong>Variación de flujo:</strong> despejando.<span class=\"fin\"><small>Variación del flujo</small><code>ΔΦ_B = −ℰ · Δt / N</code></span></li>\n<li><strong>Signo negativo:</strong> expresa la ley de Lenz: la corriente inducida se opone al cambio de flujo que la originó.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Ejemplo: 200 vueltas con ΔΦ = 0,0040 Wb en 0,020 s inducen una fem de 40 V (en magnitud).</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Ley de Faraday</div><div class=\"fm\"><math display=\"block\"><mrow><mi>ℰ</mi><mo>=</mo><mo>−</mo><mi>N</mi><mfrac><mrow><mi>Δ</mi><mi>Φ</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>ℰ</mi></math></b><span>fuerza electromotriz inducida, en volts (V).</span></li><li><b><math display=\"inline\"><mi>N</mi></math></b><span>número de vueltas de la bobina.</span></li><li><b>ΔΦ</b><span>cambio del flujo magnético, en webers (Wb).</span></li><li><b>Δt</b><span>tiempo en que ocurre ese cambio, en segundos (s). El signo negativo es la ley de Lenz: la corriente inducida se opone al cambio de flujo.</span></li></ul></div>"
-   ],
-   "glos": [
     {
      "t": "Ley de Faraday",
      "p": "la fem inducida es igual a la rapidez de cambio del flujo magnético, con signo negativo."
@@ -1801,10 +1391,10 @@
     }
    ]
   },
-  "u22t1": {
+  "u3t3": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 22.1 Enunciado de la ley de Lenz",
      "html": "<p>La ley de Lenz determina la dirección de la corriente inducida: circula en un sentido tal que su campo magnético se opone al cambio de flujo que la originó.</p>"
     },
     {
@@ -1814,19 +1404,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>La ley de Lenz no dice que la corriente se oponga siempre al campo: se opone al cambio del flujo.</p></div>"
-    }
-   ],
-   "glos": [
+    },
     {
-     "t": "Ley de Lenz",
-     "p": "la corriente inducida se opone al cambio de flujo magnético que la produce."
-    }
-   ]
-  },
-  "u22t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 22.2 Aplicación de la ley de Lenz",
      "html": "<p>Para aplicar la ley de Lenz se mira si el flujo aumenta o disminuye.</p>"
     },
     {
@@ -1836,19 +1416,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>En ambos casos, el campo inducido trata de mantener el flujo como estaba.</p></div>"
-    }
-   ],
-   "glos": [
+    },
     {
-     "t": "Campo inducido",
-     "p": "campo magnético generado por la corriente inducida."
-    }
-   ]
-  },
-  "u22t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 22.3 Relación con la conservación de la energía",
      "html": "<p>La ley de Lenz es una consecuencia de la conservación de la energía.</p>"
     },
     {
@@ -1862,15 +1432,23 @@
    ],
    "glos": [
     {
+     "t": "Ley de Lenz",
+     "p": "la corriente inducida se opone al cambio de flujo magnético que la produce."
+    },
+    {
+     "t": "Campo inducido",
+     "p": "campo magnético generado por la corriente inducida."
+    },
+    {
      "t": "Corriente inducida",
      "p": "corriente que aparece en un circuito cerrado por la variación del flujo magnético."
     }
    ]
   },
-  "u23t1": {
+  "u3t4": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 23.1 Fuerza electromotriz de movimiento",
      "html": "<p>La fem inducida es el voltaje generado por una variación del flujo magnético. Un conductor que se mueve en un campo magnético desarrolla una fem entre sus extremos.</p>"
     },
     {
@@ -1880,22 +1458,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Si v, B y el conductor son mutuamente perpendiculares, sen θ = 1 y se usa ℰ = B·L·v.</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Fem y corriente por movimiento</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>ℰ</mi><mo>=</mo><mi>B</mi><mi>L</mi><mi>v</mi><mo>sen</mo><mi>θ</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>I</mi><mo>=</mo><mfrac><mi>ℰ</mi><mi>R</mi></mfrac></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>ℰ</mi></math></b><span>fem inducida entre los extremos del conductor, en volts (V).</span></li><li><b><math display=\"inline\"><mi>B</mi></math></b><span>campo magnético, en teslas (T).</span></li><li><b><math display=\"inline\"><mi>L</mi></math></b><span>longitud del conductor dentro del campo, en metros (m).</span></li><li><b><math display=\"inline\"><mi>v</mi></math></b><span>velocidad del conductor, en m/s.</span></li><li><b><math display=\"inline\"><mi>θ</mi></math></b><span>ángulo entre v y B (si son perpendiculares, sen θ = 1).</span></li><li><b>I, R</b><span>corriente inducida (A) y resistencia total del circuito (Ω).</span></li></ul></div>"
-   ],
-   "glos": [
+    },
     {
-     "t": "Fem de movimiento",
-     "p": "fem inducida en un conductor que se mueve dentro de un campo magnético."
-    }
-   ]
-  },
-  "u23t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 23.2 Corriente inducida",
      "html": "<p>Si el circuito tiene una resistencia total <math display=\"inline\"><mi>R</mi></math>, la corriente inducida se obtiene con la ley de Ohm.</p>"
     },
     {
@@ -1912,15 +1477,19 @@
    ],
    "glos": [
     {
+     "t": "Fem de movimiento",
+     "p": "fem inducida en un conductor que se mueve dentro de un campo magnético."
+    },
+    {
      "t": "Resistencia total del circuito",
      "p": "resistencia equivalente de todo el circuito por el que circula la corriente inducida."
     }
    ]
   },
-  "u24t1": {
+  "u3t5": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 24.1 Estructura de un transformador",
      "html": "<p>Un transformador es una máquina eléctrica estática que transfiere energía entre dos o más circuitos por inducción electromagnética. No genera energía: modifica voltaje y corriente.</p>"
     },
     {
@@ -1930,7 +1499,48 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Permiten elevar el voltaje para transmitir a largas distancias y reducirlo para usarlo con seguridad en industrias, edificios y equipos.</p></div>"
+    },
+    {
+     "h": "📖 24.2 Relación de transformación",
+     "html": "<p>En un transformador ideal, la relación entre los voltajes del primario y del secundario es igual a la relación entre sus vueltas.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Relación de transformación:</strong> <math display=\"inline\"><msub><mi>V</mi><mn>1</mn></msub></math>, <math display=\"inline\"><msub><mi>V</mi><mn>2</mn></msub></math> son los voltajes y <math display=\"inline\"><msub><mi>N</mi><mn>1</mn></msub></math>, <math display=\"inline\"><msub><mi>N</mi><mn>2</mn></msub></math> las vueltas del primario y del secundario.<span class=\"fin\"><small>Voltajes y vueltas</small><code>V₁ / V₂ = N₁ / N₂</code></span></li>\n<li><strong>Voltaje secundario:</strong> despejando.<span class=\"fin\"><small>Secundario</small><code>V₂ = V₁ · N₂ / N₁</code></span></li>\n<li><strong>Elevador:</strong> si N₂ > N₁, el transformador eleva el voltaje.</li>\n<li><strong>Reductor:</strong> si N₂ < N₁, el transformador reduce el voltaje.</li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Solo funciona con corriente alterna: necesita un campo magnético variable.</p></div>"
+    },
+    {
+     "h": "📖 24.3 Relación entre corrientes",
+     "html": "<p>En un transformador ideal, la potencia de entrada es igual a la de salida: si el voltaje sube, la corriente baja, y viceversa.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Relación de corrientes:</strong> <math display=\"inline\"><msub><mi>I</mi><mn>1</mn></msub></math> e <math display=\"inline\"><msub><mi>I</mi><mn>2</mn></msub></math> son las corrientes del primario y del secundario.<span class=\"fin\"><small>Corrientes y vueltas</small><code>I₁ / I₂ = N₂ / N₁</code></span></li>\n<li><strong>Corriente secundaria:</strong> despejando.<span class=\"fin\"><small>Secundario</small><code>I₂ = I₁ · N₁ / N₂</code></span></li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Observa que la relación de corrientes está invertida respecto a la de voltajes.</p></div>"
+    },
+    {
+     "h": "📖 24.4 Potencia en un transformador",
+     "html": "<p>En un transformador ideal, P₁ = P₂. En uno real, la potencia de salida es menor que la de entrada por las pérdidas.</p>"
+    },
+    {
+     "h": "🔑 Conceptos clave",
+     "html": "<ul>\n<li><strong>Potencia ideal:</strong> las potencias del primario y del secundario son iguales.<span class=\"fin\"><small>Potencia ideal</small><code>P₁ = P₂</code></span></li>\n<li><strong>Con P = V·I:</strong> <span class=\"fin\"><small>Voltaje por corriente</small><code>V₁ · I₁ = V₂ · I₂</code></span></li>\n<li><strong>Pérdidas reales:</strong> en el cobre de los devanados, en el núcleo, por corrientes parásitas y mecánicas o acústicas.</li>\n<li><strong>Eficiencia:</strong> en porcentaje.<span class=\"fin\"><small>Eficiencia</small><code>η = P_salida / P_entrada × 100</code></span></li>\n</ul>"
+    },
+    {
+     "h": "💡 Dato útil",
+     "html": "<div class=\"dutil\"><p>Ejemplo: 100 y 500 vueltas, 120 V y 5,0 A en el primario dan 600 V y 1,0 A en el secundario; la potencia es 600 W en ambos lados (ideal, 100 %).</p></div>"
     }
+   ],
+   "frm": [
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Transformador: voltajes y vueltas</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mfrac><msub><mi>V</mi><mn>1</mn></msub><msub><mi>V</mi><mn>2</mn></msub></mfrac><mo>=</mo><mfrac><msub><mi>N</mi><mn>1</mn></msub><msub><mi>N</mi><mn>2</mn></msub></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>V</mi><mn>2</mn></msub><mo>=</mo><msub><mi>V</mi><mn>1</mn></msub><mfrac><msub><mi>N</mi><mn>2</mn></msub><msub><mi>N</mi><mn>1</mn></msub></mfrac></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b>V₁, V₂</b><span>voltajes del primario y del secundario, en volts (V).</span></li><li><b>N₁, N₂</b><span>número de vueltas de cada devanado.</span></li><li><b>Nota</b><span>si N₂ &gt; N₁ el transformador eleva el voltaje; si N₂ &lt; N₁ lo reduce. Solo funciona con corriente alterna.</span></li></ul></div>",
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Transformador: corrientes y potencia</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mfrac><msub><mi>I</mi><mn>1</mn></msub><msub><mi>I</mi><mn>2</mn></msub></mfrac><mo>=</mo><mfrac><msub><mi>N</mi><mn>2</mn></msub><msub><mi>N</mi><mn>1</mn></msub></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>V</mi><mn>1</mn></msub><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><msub><mi>V</mi><mn>2</mn></msub><msub><mi>I</mi><mn>2</mn></msub></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b>I₁, I₂</b><span>corrientes del primario y del secundario, en amperes (A).</span></li><li><b>N₁, N₂</b><span>vueltas del primario y del secundario.</span></li><li><b>V₁I₁ = V₂I₂</b><span>potencia de entrada igual a la de salida (transformador ideal): si el voltaje sube, la corriente baja.</span></li></ul></div>",
+    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Eficiencia</div><div class=\"fm\"><math display=\"block\"><mrow><mi>η</mi><mo>=</mo><mfrac><msub><mi>P</mi><mtext mathvariant=\"normal\">salida</mtext></msub><msub><mi>P</mi><mtext mathvariant=\"normal\">entrada</mtext></msub></mfrac><mo>×</mo><mn>100</mn></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>η</mi></math></b><span>eficiencia, en porcentaje (%).</span></li><li><b>P_salida</b><span>potencia útil que entrega la máquina, en watts (W).</span></li><li><b>P_entrada</b><span>potencia que recibe, en watts (W). En máquinas reales η &lt; 100 % por las pérdidas.</span></li></ul></div>"
    ],
    "glos": [
     {
@@ -1944,28 +1554,7 @@
     {
      "t": "Devanado secundario",
      "p": "bobina del transformador conectada a la carga."
-    }
-   ]
-  },
-  "u24t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>En un transformador ideal, la relación entre los voltajes del primario y del secundario es igual a la relación entre sus vueltas.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Relación de transformación:</strong> <math display=\"inline\"><msub><mi>V</mi><mn>1</mn></msub></math>, <math display=\"inline\"><msub><mi>V</mi><mn>2</mn></msub></math> son los voltajes y <math display=\"inline\"><msub><mi>N</mi><mn>1</mn></msub></math>, <math display=\"inline\"><msub><mi>N</mi><mn>2</mn></msub></math> las vueltas del primario y del secundario.<span class=\"fin\"><small>Voltajes y vueltas</small><code>V₁ / V₂ = N₁ / N₂</code></span></li>\n<li><strong>Voltaje secundario:</strong> despejando.<span class=\"fin\"><small>Secundario</small><code>V₂ = V₁ · N₂ / N₁</code></span></li>\n<li><strong>Elevador:</strong> si N₂ > N₁, el transformador eleva el voltaje.</li>\n<li><strong>Reductor:</strong> si N₂ < N₁, el transformador reduce el voltaje.</li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Solo funciona con corriente alterna: necesita un campo magnético variable.</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Transformador: voltajes y vueltas</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mfrac><msub><mi>V</mi><mn>1</mn></msub><msub><mi>V</mi><mn>2</mn></msub></mfrac><mo>=</mo><mfrac><msub><mi>N</mi><mn>1</mn></msub><msub><mi>N</mi><mn>2</mn></msub></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>V</mi><mn>2</mn></msub><mo>=</mo><msub><mi>V</mi><mn>1</mn></msub><mfrac><msub><mi>N</mi><mn>2</mn></msub><msub><mi>N</mi><mn>1</mn></msub></mfrac></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b>V₁, V₂</b><span>voltajes del primario y del secundario, en volts (V).</span></li><li><b>N₁, N₂</b><span>número de vueltas de cada devanado.</span></li><li><b>Nota</b><span>si N₂ &gt; N₁ el transformador eleva el voltaje; si N₂ &lt; N₁ lo reduce. Solo funciona con corriente alterna.</span></li></ul></div>"
-   ],
-   "glos": [
     {
      "t": "Transformador elevador",
      "p": "transformador con más vueltas en el secundario: aumenta el voltaje."
@@ -1973,54 +1562,11 @@
     {
      "t": "Transformador reductor",
      "p": "transformador con menos vueltas en el secundario: reduce el voltaje."
-    }
-   ]
-  },
-  "u24t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>En un transformador ideal, la potencia de entrada es igual a la de salida: si el voltaje sube, la corriente baja, y viceversa.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Relación de corrientes:</strong> <math display=\"inline\"><msub><mi>I</mi><mn>1</mn></msub></math> e <math display=\"inline\"><msub><mi>I</mi><mn>2</mn></msub></math> son las corrientes del primario y del secundario.<span class=\"fin\"><small>Corrientes y vueltas</small><code>I₁ / I₂ = N₂ / N₁</code></span></li>\n<li><strong>Corriente secundaria:</strong> despejando.<span class=\"fin\"><small>Secundario</small><code>I₂ = I₁ · N₁ / N₂</code></span></li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Observa que la relación de corrientes está invertida respecto a la de voltajes.</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Transformador: corrientes y potencia</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mfrac><msub><mi>I</mi><mn>1</mn></msub><msub><mi>I</mi><mn>2</mn></msub></mfrac><mo>=</mo><mfrac><msub><mi>N</mi><mn>2</mn></msub><msub><mi>N</mi><mn>1</mn></msub></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>V</mi><mn>1</mn></msub><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><msub><mi>V</mi><mn>2</mn></msub><msub><mi>I</mi><mn>2</mn></msub></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b>I₁, I₂</b><span>corrientes del primario y del secundario, en amperes (A).</span></li><li><b>N₁, N₂</b><span>vueltas del primario y del secundario.</span></li><li><b>V₁I₁ = V₂I₂</b><span>potencia de entrada igual a la de salida (transformador ideal): si el voltaje sube, la corriente baja.</span></li></ul></div>"
-   ],
-   "glos": [
     {
      "t": "Transformador ideal",
      "p": "transformador sin pérdidas, con potencia de entrada igual a la de salida."
-    }
-   ]
-  },
-  "u24t4": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
-     "html": "<p>En un transformador ideal, P₁ = P₂. En uno real, la potencia de salida es menor que la de entrada por las pérdidas.</p>"
     },
-    {
-     "h": "🔑 Conceptos clave",
-     "html": "<ul>\n<li><strong>Potencia ideal:</strong> las potencias del primario y del secundario son iguales.<span class=\"fin\"><small>Potencia ideal</small><code>P₁ = P₂</code></span></li>\n<li><strong>Con P = V·I:</strong> <span class=\"fin\"><small>Voltaje por corriente</small><code>V₁ · I₁ = V₂ · I₂</code></span></li>\n<li><strong>Pérdidas reales:</strong> en el cobre de los devanados, en el núcleo, por corrientes parásitas y mecánicas o acústicas.</li>\n<li><strong>Eficiencia:</strong> en porcentaje.<span class=\"fin\"><small>Eficiencia</small><code>η = P_salida / P_entrada × 100</code></span></li>\n</ul>"
-    },
-    {
-     "h": "💡 Dato útil",
-     "html": "<div class=\"dutil\"><p>Ejemplo: 100 y 500 vueltas, 120 V y 5,0 A en el primario dan 600 V y 1,0 A en el secundario; la potencia es 600 W en ambos lados (ideal, 100 %).</p></div>"
-    }
-   ],
-   "frm": [
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Transformador: corrientes y potencia</div><div class=\"fm\"><math display=\"block\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mfrac><msub><mi>I</mi><mn>1</mn></msub><msub><mi>I</mi><mn>2</mn></msub></mfrac><mo>=</mo><mfrac><msub><mi>N</mi><mn>2</mn></msub><msub><mi>N</mi><mn>1</mn></msub></mfrac></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>V</mi><mn>1</mn></msub><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><msub><mi>V</mi><mn>2</mn></msub><msub><mi>I</mi><mn>2</mn></msub></mrow></mtd></mtr></mtable></math></div></div><ul class=\"dd\"><li><b>I₁, I₂</b><span>corrientes del primario y del secundario, en amperes (A).</span></li><li><b>N₁, N₂</b><span>vueltas del primario y del secundario.</span></li><li><b>V₁I₁ = V₂I₂</b><span>potencia de entrada igual a la de salida (transformador ideal): si el voltaje sube, la corriente baja.</span></li></ul></div>",
-    "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Eficiencia</div><div class=\"fm\"><math display=\"block\"><mrow><mi>η</mi><mo>=</mo><mfrac><msub><mi>P</mi><mtext mathvariant=\"normal\">salida</mtext></msub><msub><mi>P</mi><mtext mathvariant=\"normal\">entrada</mtext></msub></mfrac><mo>×</mo><mn>100</mn></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>η</mi></math></b><span>eficiencia, en porcentaje (%).</span></li><li><b>P_salida</b><span>potencia útil que entrega la máquina, en watts (W).</span></li><li><b>P_entrada</b><span>potencia que recibe, en watts (W). En máquinas reales η &lt; 100 % por las pérdidas.</span></li></ul></div>"
-   ],
-   "glos": [
     {
      "t": "Eficiencia",
      "p": "cociente entre la potencia útil de salida y la de entrada, en porcentaje."
@@ -2031,10 +1577,10 @@
     }
    ]
   },
-  "u25t1": {
+  "u3t6": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 25.1 Principio de funcionamiento",
      "html": "<p>Un motor eléctrico convierte energía eléctrica en mecánica. Su funcionamiento se basa en la interacción entre corrientes y campos magnéticos.</p>"
     },
     {
@@ -2044,23 +1590,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>El par motor es la tendencia de una fuerza a producir rotación.</p></div>"
-    }
-   ],
-   "glos": [
-    {
-     "t": "Par motor",
-     "p": "tendencia de una fuerza a producir rotación, en N·m."
     },
     {
-     "t": "Potencia mecánica",
-     "p": "producto del par motor por la velocidad angular."
-    }
-   ]
-  },
-  "u25t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 25.2 Componentes de un motor eléctrico",
      "html": "<p>Un motor eléctrico se compone de varias partes con funciones distintas.</p>"
     },
     {
@@ -2070,23 +1602,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>El estator es fijo y el rotor es móvil: lo mismo que en un generador.</p></div>"
-    }
-   ],
-   "glos": [
-    {
-     "t": "Eje",
-     "p": "pieza que transmite el movimiento mecánico a la carga."
     },
     {
-     "t": "Rodamientos",
-     "p": "piezas que permiten el giro del rotor con baja fricción."
-    }
-   ]
-  },
-  "u25t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 25.3 Fuerza contraelectromotriz",
      "html": "<p>Cuando el rotor de un motor gira dentro de un campo magnético, también actúa como generador: se induce una fem que se opone al voltaje de alimentación.</p>"
     },
     {
@@ -2096,27 +1614,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Por la corriente de arranque, los motores grandes requieren sistemas de arranque, arranque suave o variadores de frecuencia.</p></div>"
-    }
-   ],
-   "glos": [
-    {
-     "t": "Fuerza contraelectromotriz",
-     "p": "fem inducida en el rotor que se opone al voltaje de alimentación."
     },
     {
-     "t": "Corriente de arranque",
-     "p": "corriente alta que circula cuando el motor está detenido."
-    },
-    {
-     "t": "Inducido",
-     "p": "parte del motor de CC donde se induce la fem y circula la corriente de carga."
-    }
-   ]
-  },
-  "u25t4": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 25.4 Tipos de motores eléctricos",
      "html": "<p>Hay varios tipos de motores eléctricos, según su alimentación, su característica principal y su aplicación.</p>"
     },
     {
@@ -2129,6 +1629,34 @@
     }
    ],
    "glos": [
+    {
+     "t": "Par motor",
+     "p": "tendencia de una fuerza a producir rotación, en N·m."
+    },
+    {
+     "t": "Potencia mecánica",
+     "p": "producto del par motor por la velocidad angular."
+    },
+    {
+     "t": "Eje",
+     "p": "pieza que transmite el movimiento mecánico a la carga."
+    },
+    {
+     "t": "Rodamientos",
+     "p": "piezas que permiten el giro del rotor con baja fricción."
+    },
+    {
+     "t": "Fuerza contraelectromotriz",
+     "p": "fem inducida en el rotor que se opone al voltaje de alimentación."
+    },
+    {
+     "t": "Corriente de arranque",
+     "p": "corriente alta que circula cuando el motor está detenido."
+    },
+    {
+     "t": "Inducido",
+     "p": "parte del motor de CC donde se induce la fem y circula la corriente de carga."
+    },
     {
      "t": "Motor de inducción",
      "p": "motor de CA cuyo rotor gira un poco más lento que el campo rotatorio."
@@ -2143,10 +1671,10 @@
     }
    ]
   },
-  "u26t1": {
+  "u3t7": {
    "sections": [
     {
-     "h": "📖 De qué trata",
+     "h": "📖 26.1 Clasificación general",
      "html": "<p>Las máquinas eléctricas realizan conversiones entre energía eléctrica y mecánica, o modifican las características de la energía eléctrica. Las categorías principales son motores, generadores y transformadores.</p>"
     },
     {
@@ -2156,23 +1684,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Motor: eléctrica → mecánica. Generador: mecánica → eléctrica.</p></div>"
-    }
-   ],
-   "glos": [
-    {
-     "t": "Máquina eléctrica",
-     "p": "dispositivo que convierte energía eléctrica en mecánica, o modifica las características de la energía eléctrica."
     },
     {
-     "t": "Convertidor estático",
-     "p": "máquina que cambia la forma, la frecuencia o el nivel de tensión de la energía eléctrica."
-    }
-   ]
-  },
-  "u26t2": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 26.2 Motores de corriente continua",
      "html": "<p>Los motores de corriente continua se clasifican según la conexión de su devanado de campo.</p>"
     },
     {
@@ -2182,23 +1696,9 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p>Serie: mucho par al arrancar. Derivación: velocidad estable.</p></div>"
-    }
-   ],
-   "glos": [
-    {
-     "t": "Devanado de campo",
-     "p": "bobina que produce el campo magnético en un motor de corriente continua."
     },
     {
-     "t": "Motor shunt",
-     "p": "motor de CC con el devanado de campo en derivación."
-    }
-   ]
-  },
-  "u26t3": {
-   "sections": [
-    {
-     "h": "📖 De qué trata",
+     "h": "📖 26.3 Motores de corriente alterna",
      "html": "<p>Los motores de corriente alterna son principalmente síncronos y asíncronos (de inducción).</p>"
     },
     {
@@ -2215,6 +1715,22 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Deslizamiento de un motor de inducción</div><div class=\"fm\"><math display=\"block\"><mrow><mi>s</mi><mo>=</mo><mfrac><mrow><msub><mi>n</mi><mi>s</mi></msub><mo>−</mo><mi>n</mi></mrow><msub><mi>n</mi><mi>s</mi></msub></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b><math display=\"inline\"><mi>s</mi></math></b><span>deslizamiento, adimensional (se puede expresar en %).</span></li><li><b>nₛ</b><span>velocidad sincrónica, en rpm.</span></li><li><b><math display=\"inline\"><mi>n</mi></math></b><span>velocidad real del rotor, en rpm. Siempre es menor que nₛ en un motor de inducción.</span></li></ul></div>"
    ],
    "glos": [
+    {
+     "t": "Máquina eléctrica",
+     "p": "dispositivo que convierte energía eléctrica en mecánica, o modifica las características de la energía eléctrica."
+    },
+    {
+     "t": "Convertidor estático",
+     "p": "máquina que cambia la forma, la frecuencia o el nivel de tensión de la energía eléctrica."
+    },
+    {
+     "t": "Devanado de campo",
+     "p": "bobina que produce el campo magnético en un motor de corriente continua."
+    },
+    {
+     "t": "Motor shunt",
+     "p": "motor de CC con el devanado de campo en derivación."
+    },
     {
      "t": "Velocidad sincrónica",
      "p": "velocidad del campo magnético giratorio, en rpm."
