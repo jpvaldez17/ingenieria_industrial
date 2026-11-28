@@ -118,6 +118,24 @@
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p><strong>Ingeniería Industrial:</strong> se aplica en el\ndimensionamiento de transportadores y montacargas, el cálculo de cargas\ny potencia de motores, la seguridad en el manejo de materiales y el\ndiseño de procesos con fluidos.</p><p><strong>Error frecuente:</strong> creer que un modelo ideal\ndescribe exactamente un caso real; los resultados con modelos ideales\nson una primera aproximación.</p><p><strong>Medición:</strong> toda medida tiene incertidumbre; un\nresultado sin unidades ni precisión razonable no es un resultado físico\ncompleto.</p></div>"
     }
+   ],
+   "glos": [
+    {
+     "t": "Método científico",
+     "p": "observación → planteamiento de una hipótesis → experimentación y medición → análisis de resultados → formulación de una ley o teoría, siempre sujeta a nuevas pruebas."
+    },
+    {
+     "t": "Ley",
+     "p": "enunciado, generalmente matemático, que describe cómo se comporta un fenómeno bajo ciertas condiciones (por ejemplo, la segunda ley de Newton)."
+    },
+    {
+     "t": "Teoría",
+     "p": "conjunto de principios que explica un amplio grupo de fenómenos y ha sido verificado repetidamente; no equivale a una simple suposición."
+    },
+    {
+     "t": "Ramas principales",
+     "p": "mecánica clásica, termodinámica, ondas y acústica, electromagnetismo, óptica y física moderna (relatividad y mecánica cuántica)."
+    }
    ]
   },
   "u1t2": {
@@ -138,6 +156,16 @@
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Velocidad media (ejemplo de magnitud derivada)</div><div class=\"fm\"><math display=\"block\"><mrow><mi>v</mi><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>x</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b>v</b><span>velocidad media, en m/s.</span></li><li><b>Δx</b><span>cambio de posición, en m.</span></li><li><b>Δt</b><span>intervalo de tiempo, en s.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Densidad (ejemplo de magnitud derivada)</div><div class=\"fm\"><math display=\"block\"><mrow><mi>ρ</mi><mo>=</mo><mfrac><mi>m</mi><mi>V</mi></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b>ρ</b><span>densidad, en kg/m³.</span></li><li><b>m</b><span>masa, en kg.</span></li><li><b>V</b><span>volumen, en m³.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Magnitudes fundamentales del SI",
+     "p": "son siete: longitud, masa, tiempo, corriente eléctrica, temperatura termodinámica, cantidad de sustancia e intensidad luminosa."
+    },
+    {
+     "t": "Magnitudes adimensionales",
+     "p": "son cocientes de magnitudes iguales (ángulo en radianes, deformación unitaria, coeficiente de fricción); no tienen unidades."
+    }
    ]
   },
   "u1t3": {
@@ -153,6 +181,24 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p><strong>Caso real:</strong> en 1999 la sonda Mars Climate Orbiter\nse perdió en parte por mezclar unidades inglesas y métricas entre\nequipos de trabajo.</p><p><strong>Ingeniería Industrial:</strong> unificar unidades en\nfichas técnicas, planos y reportes evita errores de pedido, de\ndosificación y de capacidad de equipos.</p><p><strong>Error frecuente:</strong> escribir Kg o KG en lugar de\nkg, o usar «mts» en lugar de m.</p></div>"
+    }
+   ],
+   "glos": [
+    {
+     "t": "Segundo (s)",
+     "p": "se define fijando la frecuencia de la transición hiperfina del cesio-133 en 9 192 631 770 Hz."
+    },
+    {
+     "t": "Metro (m)",
+     "p": "se define fijando la velocidad de la luz en el vacío c = 299 792 458 m/s (exacta); el metro es la distancia recorrida por la luz en 1/299 792 458 s."
+    },
+    {
+     "t": "Kilogramo (kg)",
+     "p": "se define fijando la constante de Planck h = 6,626 070 15 × 10⁻³⁴ J·s."
+    },
+    {
+     "t": "Otras constantes fijadas",
+     "p": "e = 1,602 176 634 × 10⁻¹⁹ C; k_B = 1,380 649 × 10⁻²³ J/K; N_A = 6,022 140 76 × 10²³ mol⁻¹."
     }
    ]
   },
@@ -175,6 +221,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Conversión con factor</div><div class=\"fm\"><math display=\"block\"><mrow><mi>v</mi><mi>a</mi><mi>l</mi><mi>o</mi><mi>r</mi><mi>f</mi><mi>i</mi><mi>n</mi><mi>a</mi><mi>l</mi><mo>=</mo><mi>v</mi><mi>a</mi><mi>l</mi><mi>o</mi><mi>r</mi><mi>i</mi><mi>n</mi><mi>i</mi><mi>c</mi><mi>i</mi><mi>a</mi><mi>l</mi><mo>×</mo><mfrac><mrow><mi>u</mi><mi>n</mi><mi>i</mi><mi>d</mi><mi>a</mi><mi>d</mi><mi>d</mi><mi>e</mi><mi>s</mi><mi>e</mi><mi>a</mi><mi>d</mi><mi>a</mi></mrow><mrow><mi>u</mi><mi>n</mi><mi>i</mi><mi>d</mi><mi>a</mi><mi>d</mi><mi>o</mi><mi>r</mi><mi>i</mi><mi>g</mi><mi>i</mi><mi>n</mi><mi>a</mi><mi>l</mi></mrow></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b>Factor</b><span>fracción igual a 1; la unidad original va en el denominador para cancelarse.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Velocidad: km/h a m/s</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>v</mi><mrow><mi>m</mi><mi>/</mi><mi>s</mi></mrow></msub><mo>=</mo><mfrac><msub><mi>v</mi><mrow><mi>k</mi><mi>m</mi><mi>/</mi><mi>h</mi></mrow></msub><mrow><mn>3</mn><mo>,</mo><mn>6</mn></mrow></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b>v</b><span>velocidad en la unidad indicada por el subíndice.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Temperatura: °C a °F</div><div class=\"fm\"><math display=\"block\"><mrow><msup><mi></mi><mo>∘</mo></msup><mi>F</mi><mo>=</mo><mfrac><mn>9</mn><mn>5</mn></mfrac><msup><mi></mi><mo>∘</mo></msup><mi>C</mi><mo>+</mo><mn>32</mn></mrow></math></div></div><ul class=\"dd\"><li><b>°C</b><span>temperatura en grados Celsius.</span></li><li><b>°F</b><span>temperatura en grados Fahrenheit.</span></li><li><span>K = °C + 273,15: relación entre Celsius y kelvin.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Método",
+     "p": "escribir la cantidad inicial, multiplicar por los factores necesarios colocando la unidad que se quiere eliminar en el denominador, cancelar y operar."
+    },
+    {
+     "t": "Equivalencias exactas",
+     "p": "1 in = 2,54 cm; 1 ft = 0,3048 m; 1 mi = 1609,344 m; 1 lb = 0,453 592 37 kg; 1 gal US = 3,785 411 784 L."
+    },
+    {
+     "t": "Equivalencias frecuentes",
+     "p": "1 h = 3600 s; 1 km = 1000 m; 1 t = 1000 kg; 1 L = 10⁻³ m³ = 1000 cm³; 1 km/h = 1/3,6 m/s."
+    },
+    {
+     "t": "Unidades al cuadrado o al cubo",
+     "p": "el factor también se eleva: 1 m² = (100 cm)² = 10⁴ cm²; 1 m³ = 10⁶ cm³."
+    }
    ]
   },
   "u1t5": {
@@ -194,6 +258,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Comprobación: periodo del péndulo simple</div><div class=\"fm\"><math display=\"block\"><mrow><mi>T</mi><mo>=</mo><mn>2</mn><mi>π</mi><msqrt><mfrac><mi>L</mi><mi>g</mi></mfrac></msqrt></mrow></math></div></div><ul class=\"dd\"><li><b>T</b><span>periodo, dimensión T. L: longitud del hilo, dimensión L. g: aceleración de la gravedad, dimensión LT⁻².</span></li><li><b>Verificación</b><span>la raíz de L / (LT⁻²) da T, por lo que la ecuación es homogénea.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Principio de homogeneidad dimensional",
+     "p": "en toda ecuación físicamente correcta, todos los términos tienen las mismas dimensiones."
+    },
+    {
+     "t": "Notación",
+     "p": "la dimensión de una magnitud X se escribe [X]."
+    },
+    {
+     "t": "Reglas",
+     "p": "los números puros y los ángulos son adimensionales; los argumentos de funciones trigonométricas, exponenciales y logarítmicas deben ser adimensionales."
+    },
+    {
+     "t": "Usos",
+     "p": "verificar fórmulas, hallar las unidades de una constante y deducir la forma de una relación entre magnitudes, salvo una constante numérica."
+    }
    ]
   },
   "u1t6": {
@@ -213,6 +295,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Vector unitario</div><div class=\"fm\"><math display=\"block\"><mrow><mi>û</mi><mo>=</mo><mfrac><mi>A</mi><mrow><mo form=\"prefix\" stretchy=\"true\">|</mo><mi>A</mi><mo form=\"postfix\" stretchy=\"true\">|</mo></mrow></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b>û</b><span>vector unitario en la dirección y sentido de A (adimensional).</span></li><li><b>A</b><span>vector dado.</span></li><li><b>|A|</b><span>módulo del vector A.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Escalares",
+     "p": "masa, tiempo, temperatura, distancia, rapidez, energía, trabajo, potencia, densidad y presión."
+    },
+    {
+     "t": "Vectoriales",
+     "p": "desplazamiento, velocidad, aceleración, fuerza, peso, cantidad de movimiento, impulso y torque."
+    },
+    {
+     "t": "Elementos de un vector",
+     "p": "módulo (valor y unidad), dirección (recta sobre la que actúa) y sentido (hacia dónde apunta). Se dibuja como una flecha."
+    },
+    {
+     "t": "Notación",
+     "p": "se escribe con una flecha sobre la letra o en negrita (A); su módulo es |A| o A."
+    }
    ]
   },
   "u1t7": {
@@ -235,6 +335,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Producto escalar</div><div class=\"fm\"><math display=\"block\"><mrow><mi>A</mi><mo>⋅</mo><mi>B</mi><mo>=</mo><mi>A</mi><mi>B</mi><mi mathvariant=\"normal\">cos</mi><mi>θ</mi></mrow></math></div></div><ul class=\"dd\"><li><b>A · B</b><span>escalar resultante.</span></li><li><b>θ</b><span>ángulo entre los vectores.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Ángulo entre dos vectores</div><div class=\"fm\"><math display=\"block\"><mrow><mi mathvariant=\"normal\">cos</mi><mi>θ</mi><mo>=</mo><mfrac><mrow><mi>A</mi><mo>⋅</mo><mi>B</mi></mrow><mrow><mi>A</mi><mi>B</mi></mrow></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b>A · B</b><span>producto escalar, calculado con componentes.</span></li><li><b>A, B</b><span>módulos de los vectores.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Módulo del producto vectorial</div><div class=\"fm\"><math display=\"block\"><mrow><mrow><mo form=\"prefix\" stretchy=\"true\">|</mo><mi>A</mi><mo>×</mo><mi>B</mi><mo form=\"postfix\" stretchy=\"true\">|</mo></mrow><mo>=</mo><mi>A</mi><mi>B</mi><mi mathvariant=\"normal\">sen</mi><mi>θ</mi></mrow></math></div></div><ul class=\"dd\"><li><b>|A × B|</b><span>módulo del vector resultante; es el área del paralelogramo formado por A y B. θ: ángulo entre A y B.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Suma gráfica",
+     "p": "método del polígono (se coloca la cola de cada vector en la punta del anterior; la resultante va del inicio al final) y método del paralelogramo (vectores con origen común)."
+    },
+    {
+     "t": "Propiedades de la suma",
+     "p": "conmutativa (A + B = B + A) y asociativa."
+    },
+    {
+     "t": "Resta",
+     "p": "A − B = A + (−B); el vector −B tiene el mismo módulo y sentido contrario."
+    },
+    {
+     "t": "Producto por un escalar",
+     "p": "k·A cambia el módulo por |k| veces; si k es negativo invierte el sentido."
+    }
    ]
   },
   "u1t8": {
@@ -256,6 +374,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Componentes rectangulares</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>A</mi><mi>x</mi></msub><mo>=</mo><mi>A</mi><mi mathvariant=\"normal\">cos</mi><mi>θ</mi><msub><mi>A</mi><mi>y</mi></msub><mo>=</mo><mi>A</mi><mi mathvariant=\"normal\">sen</mi><mi>θ</mi></mrow></math></div></div><ul class=\"dd\"><li><b>A</b><span>módulo del vector.</span></li><li><b>θ</b><span>ángulo respecto al eje x positivo.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Módulo a partir de las componentes</div><div class=\"fm\"><math display=\"block\"><mrow><mi>A</mi><mo>=</mo><msqrt><mrow><msup><msub><mi>A</mi><mi>x</mi></msub><mn>2</mn></msup><mo>+</mo><msup><msub><mi>A</mi><mi>y</mi></msub><mn>2</mn></msup></mrow></msqrt></mrow></math></div></div><ul class=\"dd\"><li><b>Ax, Ay</b><span>componentes rectangulares del vector.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Dirección del vector</div><div class=\"fm\"><math display=\"block\"><mrow><mi>θ</mi><mo>=</mo><mi mathvariant=\"normal\">arctan</mi><mfrac><msub><mi>A</mi><mi>y</mi></msub><msub><mi>A</mi><mi>x</mi></msub></mfrac></mrow></math></div></div><ul class=\"dd\"><li><b>θ</b><span>ángulo respecto al eje x positivo; ajustar según el cuadrante.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Componentes",
+     "p": "si A forma un ángulo θ con el eje x positivo: Ax = A cosθ y Ay = A senθ."
+    },
+    {
+     "t": "Forma cartesiana",
+     "p": "A = Ax i + Ay j (en 3D se añade Az k)."
+    },
+    {
+     "t": "Módulo",
+     "p": "A = √(Ax² + Ay²); en 3D, A = √(Ax² + Ay² + Az²)."
+    },
+    {
+     "t": "Signos",
+     "p": "las componentes son positivas o negativas según el cuadrante."
+    }
    ]
   },
   "u2t1": {
@@ -271,6 +407,24 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p><strong>Ejemplo:</strong> un objeto sobre una cinta\ntransportadora está en reposo respecto a la cinta y en movimiento\nrespecto al piso de la planta.</p><p><strong>Error frecuente:</strong> decir que algo está «quieto»\nsin indicar respecto a qué.</p><p><strong>Ingeniería Industrial:</strong> al estudiar líneas de\nproducción conviene elegir un sistema de referencia fijo a la\nplanta.</p></div>"
+    }
+   ],
+   "glos": [
+    {
+     "t": "Sistema de referencia",
+     "p": "cuerpo o conjunto de ejes (origen y ejes coordenados) más un reloj respecto al cual se mide posición y tiempo."
+    },
+    {
+     "t": "Móvil o partícula",
+     "p": "cuerpo cuyas dimensiones se desprecian frente a las distancias que recorre; permite tratarlo como un punto."
+    },
+    {
+     "t": "Trayectoria",
+     "p": "línea que describe el móvil al moverse; puede ser rectilínea, circular, parabólica o curvilínea en general."
+    },
+    {
+     "t": "Relatividad del movimiento",
+     "p": "un pasajero está en reposo respecto al tren y en movimiento respecto al andén."
     }
    ]
   },
@@ -291,6 +445,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Desplazamiento en una recta</div><div class=\"fm\"><math display=\"block\"><mrow><mi>Δ</mi><mi>x</mi><mo>=</mo><msub><mi>x</mi><mi>f</mi></msub><mo>−</mo><msub><mi>x</mi><mi>i</mi></msub></mrow></math></div></div><ul class=\"dd\"><li><span>xf es la posición final y xi la inicial, en m.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Posición",
+     "p": "vector (o coordenada x en una recta) medido desde el origen; unidad: m."
+    },
+    {
+     "t": "Desplazamiento",
+     "p": "vector que une la posición inicial con la final; solo depende de los puntos extremos, no del camino."
+    },
+    {
+     "t": "Distancia recorrida",
+     "p": "escalar siempre positivo o nulo; mide la longitud del camino."
+    },
+    {
+     "t": "Signo",
+     "p": "en una recta, el signo de Δx indica el sentido: positivo hacia el sentido positivo del eje."
+    }
    ]
   },
   "u2t3": {
@@ -311,6 +483,24 @@
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Velocidad media</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>v</mi><mi>m</mi></msub><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>x</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow></math></div></div><ul class=\"dd\"><li><span>Δx es el desplazamiento y Δt el intervalo de tiempo.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Rapidez media</div><div class=\"fm\"><math display=\"block\"><mrow><mi>r</mi><mi>a</mi><mi>p</mi><mi>i</mi><mi>d</mi><mi>e</mi><mi>z</mi><mi>m</mi><mi>e</mi><mi>d</mi><mi>i</mi><mi>a</mi><mo>=</mo><mfrac><mrow><mi>d</mi><mi>i</mi><mi>s</mi><mi mathvariant=\"normal\">tan</mi><mi>c</mi><mi>i</mi><mi>a</mi><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi></mrow><mrow><mi>t</mi><mi>i</mi><mi>e</mi><mi>m</mi><mi>p</mi><mi>o</mi><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi></mrow></mfrac></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Rapidez media",
+     "p": "distancia total recorrida entre el tiempo empleado; escalar."
+    },
+    {
+     "t": "Velocidad media",
+     "p": "desplazamiento entre el intervalo de tiempo; vector con el sentido del desplazamiento."
+    },
+    {
+     "t": "Velocidad instantánea",
+     "p": "valor al que tiende la velocidad media cuando el intervalo de tiempo tiende a cero; en un gráfico x–t es la pendiente de la tangente."
+    },
+    {
+     "t": "Unidades",
+     "p": "m/s en el SI; 1 m/s = 3,6 km/h."
+    }
    ]
   },
   "u2t4": {
@@ -330,6 +520,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Aceleración media</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>a</mi><mi>m</mi></msub><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>v</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow></math></div></div><ul class=\"dd\"><li><span>Δv es el cambio de velocidad y Δt el intervalo de tiempo.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Aceleración media",
+     "p": "cambio de velocidad entre el intervalo de tiempo; unidad m/s²."
+    },
+    {
+     "t": "Aceleración instantánea",
+     "p": "límite de la aceleración media cuando Δt tiende a cero; en un gráfico v–t es la pendiente."
+    },
+    {
+     "t": "Signo",
+     "p": "en una recta, si la aceleración y la velocidad tienen el mismo sentido el cuerpo aumenta su rapidez; si son opuestas, la disminuye (frena)."
+    },
+    {
+     "t": "Aceleración centrípeta",
+     "p": "aparece en una trayectoria curva aunque la rapidez sea constante, porque cambia la dirección de la velocidad."
+    }
    ]
   },
   "u2t5": {
@@ -349,6 +557,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Posición en MRU</div><div class=\"fm\"><math display=\"block\"><mrow><mi>x</mi><mo>=</mo><msub><mi>x</mi><mn>0</mn></msub><mo>+</mo><mi>v</mi><mi>t</mi></mrow></math></div></div><ul class=\"dd\"><li><span>x0 es la posición inicial, v la velocidad constante y t el tiempo.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Características",
+     "p": "trayectoria recta, velocidad constante en módulo y dirección, aceleración nula."
+    },
+    {
+     "t": "Ecuación de posición",
+     "p": "la posición varía linealmente con el tiempo."
+    },
+    {
+     "t": "Gráfico x–t",
+     "p": "recta; su pendiente es la velocidad."
+    },
+    {
+     "t": "Gráfico v–t",
+     "p": "recta horizontal; el área bajo la curva es el desplazamiento."
+    }
    ]
   },
   "u2t6": {
@@ -371,6 +597,20 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Posición</div><div class=\"fm\"><math display=\"block\"><mrow><mi>x</mi><mo>=</mo><msub><mi>x</mi><mn>0</mn></msub><mo>+</mo><msub><mi>v</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>a</mi><msup><mi>t</mi><mn>2</mn></msup></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Sin tiempo</div><div class=\"fm\"><math display=\"block\"><mrow><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><msup><msub><mi>v</mi><mn>0</mn></msub><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>Δ</mi><mi>x</mi></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Distancia de frenado (hasta detenerse)</div><div class=\"fm\"><math display=\"block\"><mrow><mi>Δ</mi><mi>x</mi><mo>=</mo><mfrac><msup><msub><mi>v</mi><mn>0</mn></msub><mn>2</mn></msup><mrow><mn>2</mn><mrow><mo form=\"prefix\" stretchy=\"true\">|</mo><mi>a</mi><mo form=\"postfix\" stretchy=\"true\">|</mo></mrow></mrow></mfrac></mrow></math></div></div><ul class=\"dd\"><li><span>v0 es la velocidad inicial y |a| el módulo de la desaceleración.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Gráfico v–t",
+     "p": "recta con pendiente igual a la aceleración; el área bajo ella es el desplazamiento."
+    },
+    {
+     "t": "Gráfico x–t",
+     "p": "parábola."
+    },
+    {
+     "t": "Convención de signos",
+     "p": "fijar un sentido positivo y respetarlo para v, a y Δx."
+    }
    ]
   },
   "u2t7": {
@@ -390,6 +630,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Caída desde el reposo</div><div class=\"fm\"><math display=\"block\"><mrow><mi>v</mi><mo>=</mo><mi>g</mi><mi>t</mi><mo>;</mo><mi>h</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>g</mi><msup><mi>t</mi><mn>2</mn></msup><mo>;</mo><mi>v</mi><mo>=</mo><msqrt><mrow><mn>2</mn><mi>g</mi><mi>h</mi></mrow></msqrt></mrow></math></div></div><ul class=\"dd\"><li><span>h es la altura caída y t el tiempo.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Aceleración de la gravedad",
+     "p": "g ≈ 9,8 m/s² cerca de la superficie terrestre; el valor estándar convencional es 9,806 65 m/s²."
+    },
+    {
+     "t": "Independencia de la masa",
+     "p": "en ausencia de aire todos los cuerpos caen con la misma aceleración."
+    },
+    {
+     "t": "Variación de g",
+     "p": "cambia ligeramente con la latitud y la altitud: es algo menor en el ecuador que en los polos y disminuye al subir."
+    },
+    {
+     "t": "Desde el reposo",
+     "p": "la velocidad aumenta uniformemente y la altura recorrida crece con el cuadrado del tiempo."
+    }
    ]
   },
   "u2t8": {
@@ -411,6 +669,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Velocidad y posición</div><div class=\"fm\"><math display=\"block\"><mrow><mi>v</mi><mo>=</mo><msub><mi>v</mi><mn>0</mn></msub><mo>−</mo><mi>g</mi><mi>t</mi><mo>;</mo><mi>y</mi><mo>=</mo><msub><mi>y</mi><mn>0</mn></msub><mo>+</mo><msub><mi>v</mi><mn>0</mn></msub><mi>t</mi><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>g</mi><msup><mi>t</mi><mn>2</mn></msup></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Altura máxima</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>h</mi><mo>max</mo></msub><mo>=</mo><mfrac><msup><msub><mi>v</mi><mn>0</mn></msub><mn>2</mn></msup><mrow><mn>2</mn><mi>g</mi></mrow></mfrac></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Tiempo de subida</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>t</mi><mrow><mi>s</mi><mi>u</mi><mi>b</mi></mrow></msub><mo>=</mo><mfrac><msub><mi>v</mi><mn>0</mn></msub><mi>g</mi></mfrac></mrow></math></div></div><ul class=\"dd\"><li><span>El tiempo total de vuelo al mismo nivel es el doble.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Subida",
+     "p": "el cuerpo se frena a razón de g hasta detenerse un instante en el punto más alto."
+    },
+    {
+     "t": "Punto más alto",
+     "p": "la velocidad es cero, pero la aceleración sigue siendo g hacia abajo."
+    },
+    {
+     "t": "Simetría",
+     "p": "sin aire y regresando al nivel de lanzamiento, el tiempo de subida es igual al de bajada y el cuerpo llega con la misma rapidez con que salió."
+    },
+    {
+     "t": "Signos",
+     "p": "tomando positivo hacia arriba, a = −g."
+    }
    ]
   },
   "u2t9": {
@@ -433,6 +709,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Tiempo de vuelo</div><div class=\"fm\"><math display=\"block\"><mrow><mi>T</mi><mo>=</mo><mfrac><mrow><mn>2</mn><msub><mi>v</mi><mn>0</mn></msub><mi mathvariant=\"normal\">sen</mi><mi>θ</mi></mrow><mi>g</mi></mfrac></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Altura máxima</div><div class=\"fm\"><math display=\"block\"><mrow><mi>H</mi><mo>=</mo><mfrac><mrow><msup><msub><mi>v</mi><mn>0</mn></msub><mn>2</mn></msup><msup><mrow><mi mathvariant=\"normal\">sen</mi></mrow><mn>2</mn></msup><mi>θ</mi></mrow><mrow><mn>2</mn><mi>g</mi></mrow></mfrac></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Alcance horizontal</div><div class=\"fm\"><math display=\"block\"><mrow><mi>R</mi><mo>=</mo><mfrac><mrow><msup><msub><mi>v</mi><mn>0</mn></msub><mn>2</mn></msup><mi mathvariant=\"normal\">sen</mi><mn>2</mn><mi>θ</mi></mrow><mi>g</mi></mfrac></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Principio de independencia",
+     "p": "el movimiento se descompone en uno horizontal (MRU) y otro vertical (MRUV con a = −g), que ocurren al mismo tiempo sin influirse."
+    },
+    {
+     "t": "Componentes de la velocidad inicial",
+     "p": "v0x = v0 cosθ y v0y = v0 senθ."
+    },
+    {
+     "t": "Punto más alto",
+     "p": "vy = 0 y la velocidad es solo horizontal; vx es constante durante todo el vuelo."
+    },
+    {
+     "t": "Alcance máximo",
+     "p": "con la misma rapidez y sin aire, ocurre a 45°; ángulos complementarios (por ejemplo 30° y 60°) dan el mismo alcance."
+    }
    ]
   },
   "u2t10": {
@@ -454,6 +748,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Velocidad angular</div><div class=\"fm\"><math display=\"block\"><mrow><mi>ω</mi><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>θ</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mi>T</mi></mfrac><mo>=</mo><mn>2</mn><mi>π</mi><mi>f</mi></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Relación lineal–angular</div><div class=\"fm\"><math display=\"block\"><mrow><mi>v</mi><mo>=</mo><mi>ω</mi><mi>r</mi></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Aceleración centrípeta</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>a</mi><mi>c</mi></msub><mo>=</mo><mfrac><msup><mi>v</mi><mn>2</mn></msup><mi>r</mi></mfrac><mo>=</mo><msup><mi>ω</mi><mn>2</mn></msup><mi>r</mi></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Periodo (T)",
+     "p": "tiempo de una vuelta; unidad s."
+    },
+    {
+     "t": "Frecuencia (f)",
+     "p": "vueltas por unidad de tiempo; unidad hertz (Hz = 1/s); f = 1/T."
+    },
+    {
+     "t": "Velocidad angular (ω)",
+     "p": "ángulo barrido por unidad de tiempo; en rad/s."
+    },
+    {
+     "t": "Radián",
+     "p": "1 vuelta = 2π rad; 1 rpm = 2π/60 rad/s."
+    }
    ]
   },
   "u2t11": {
@@ -475,6 +787,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Ecuaciones del MCUV</div><div class=\"fm\"><math display=\"block\"><mrow><mi>ω</mi><mo>=</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>+</mo><mi>α</mi><mi>t</mi><mo>;</mo><mi>θ</mi><mo>=</mo><msub><mi>θ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>α</mi><msup><mi>t</mi><mn>2</mn></msup></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Sin tiempo</div><div class=\"fm\"><math display=\"block\"><mrow><msup><mi>ω</mi><mn>2</mn></msup><mo>=</mo><msup><msub><mi>ω</mi><mn>0</mn></msub><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>α</mi><mi>Δ</mi><mi>θ</mi></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Aceleración total</div><div class=\"fm\"><math display=\"block\"><mrow><mi>a</mi><mo>=</mo><msqrt><mrow><msup><msub><mi>a</mi><mi>t</mi></msub><mn>2</mn></msup><mo>+</mo><msup><msub><mi>a</mi><mi>c</mi></msub><mn>2</mn></msup></mrow></msqrt></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Aceleración angular (α)",
+     "p": "cambio de la velocidad angular por unidad de tiempo; unidad rad/s²."
+    },
+    {
+     "t": "Aceleración tangencial",
+     "p": "a_t = α r; cambia el módulo de la velocidad."
+    },
+    {
+     "t": "Aceleración centrípeta",
+     "p": "a_c = ω² r; cambia la dirección y no es constante porque ω varía."
+    },
+    {
+     "t": "Aceleración total",
+     "p": "suma vectorial de las dos componentes, perpendiculares entre sí."
+    }
    ]
   },
   "u3t1": {
@@ -494,6 +824,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Peso</div><div class=\"fm\"><math display=\"block\"><mrow><mi>W</mi><mo>=</mo><mi>m</mi><mi>g</mi></mrow></math></div></div><ul class=\"dd\"><li><span>m es la masa en kg y g la gravedad en m/s².</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Naturaleza",
+     "p": "magnitud vectorial: tiene módulo, dirección, sentido y punto de aplicación."
+    },
+    {
+     "t": "Unidad",
+     "p": "newton (N): fuerza que da 1 m/s² a una masa de 1 kg; 1 N = 1 kg·m/s²."
+    },
+    {
+     "t": "Fuerzas de contacto",
+     "p": "normal, fricción, tensión, fuerza elástica y fuerzas aplicadas."
+    },
+    {
+     "t": "Fuerzas a distancia",
+     "p": "gravitatoria, eléctrica y magnética."
+    }
    ]
   },
   "u3t2": {
@@ -510,6 +858,16 @@
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p><strong>Importancia:</strong> permiten diseñar desde un\ntransportador hasta una grúa a partir de las fuerzas\ninvolucradas.</p><p><strong>Observación:</strong> cada ley se desarrolla a\ncontinuación en su propio subtema.</p></div>"
     }
+   ],
+   "glos": [
+    {
+     "t": "Condición de validez",
+     "p": "se cumplen en sistemas de referencia inerciales."
+    },
+    {
+     "t": "Límites",
+     "p": "fallan para velocidades cercanas a la de la luz y a escala atómica."
+    }
    ]
   },
   "u3t3": {
@@ -525,6 +883,20 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p><strong>Ejemplo:</strong> al frenar un vehículo, los pasajeros\nsiguen hacia adelante por inercia; el cinturón de seguridad aplica la\nfuerza que los detiene.</p><p><strong>Error frecuente:</strong> creer que un objeto necesita\nfuerza continua para seguir moviéndose; en la Tierra se detiene por la\nfricción.</p></div>"
+    }
+   ],
+   "glos": [
+    {
+     "t": "Inercia",
+     "p": "propiedad de la materia de oponerse a los cambios de velocidad; su medida es la masa."
+    },
+    {
+     "t": "Equilibrio",
+     "p": "fuerza neta cero no significa ausencia de fuerzas, sino que se compensan."
+    },
+    {
+     "t": "Aplicación de la ley",
+     "p": "un cuerpo en reposo o con velocidad constante tiene aceleración cero."
     }
    ]
   },
@@ -545,6 +917,20 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Segunda ley</div><div class=\"fm\"><math display=\"block\"><mrow><mi>a</mi><mo>=</mo><mfrac><mrow><mi>Σ</mi><mi>F</mi></mrow><mi>m</mi></mfrac></mrow></math></div></div><ul class=\"dd\"><li><span>ΣF es la fuerza neta en N, m la masa en kg y a la aceleración en m/s².</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Forma vectorial",
+     "p": "ΣF = m a; se aplica por componentes: ΣFx = m ax y ΣFy = m ay."
+    },
+    {
+     "t": "Masa inercial",
+     "p": "mide la resistencia a ser acelerado."
+    },
+    {
+     "t": "Forma general",
+     "p": "la fuerza neta es la rapidez de cambio de la cantidad de movimiento; para masa constante equivale a m a."
+    }
    ]
   },
   "u3t5": {
@@ -561,6 +947,20 @@
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p><strong>Error frecuente:</strong> creer que la normal es la\nreacción del peso. La reacción del peso (Tierra atrae al cuerpo) es la\natracción del cuerpo sobre la Tierra.</p><p><strong>Observación:</strong> fuerzas iguales no implican\naceleraciones iguales: dependen de cada masa.</p></div>"
     }
+   ],
+   "glos": [
+    {
+     "t": "Pares de fuerzas",
+     "p": "actúan sobre cuerpos distintos; por eso no se anulan entre sí."
+    },
+    {
+     "t": "Naturaleza",
+     "p": "ambas son del mismo tipo (las dos gravitatorias, las dos de contacto, etc.)."
+    },
+    {
+     "t": "Simultaneidad",
+     "p": "aparecen y desaparecen al mismo tiempo."
+    }
    ]
   },
   "u3t6": {
@@ -576,6 +976,24 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p><strong>Error frecuente:</strong> dibujar fuerzas que el cuerpo\nejerce sobre otros, o fuerzas que no existen.</p><p><strong>Recomendación:</strong> dibujar un DCL por cada cuerpo en\nsistemas con varios cuerpos.</p></div>"
+    }
+   ],
+   "glos": [
+    {
+     "t": "Pasos",
+     "p": "1) aislar el cuerpo; 2) dibujar todas las fuerzas que actúan sobre él; 3) elegir ejes convenientes; 4) descomponer las fuerzas inclinadas; 5) aplicar ΣF = m a en cada eje."
+    },
+    {
+     "t": "Fuerzas típicas",
+     "p": "peso, normal, tensión, fricción, fuerza elástica y fuerzas aplicadas."
+    },
+    {
+     "t": "Elección de ejes",
+     "p": "uno paralelo al movimiento o al plano facilita el cálculo."
+    },
+    {
+     "t": "Sentido incorrecto",
+     "p": "si el resultado de una fuerza sale negativo, su sentido real es opuesto al supuesto."
     }
    ]
   },
@@ -596,6 +1014,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Máquina de Atwood (poleas ideales, m2 &gt; m1)</div><div class=\"fm\"><math display=\"block\"><mrow><mi>a</mi><mo>=</mo><mfrac><mrow><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><msub><mi>m</mi><mn>2</mn></msub><mo>−</mo><msub><mi>m</mi><mn>1</mn></msub><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mi>g</mi></mrow><mrow><msub><mi>m</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub></mrow></mfrac></mrow></math></div></div><ul class=\"dd\"><li><span>a es la aceleración de ambos bloques; la tensión es T = 2 m1 m2 g / (m1 + m2).</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Normal",
+     "p": "su valor se calcula con la segunda ley; no siempre es igual al peso."
+    },
+    {
+     "t": "Normal en horizontal",
+     "p": "N = mg solo si no hay otras fuerzas verticales ni aceleración vertical."
+    },
+    {
+     "t": "Normal en plano inclinado",
+     "p": "N = mg cosθ, con θ el ángulo del plano."
+    },
+    {
+     "t": "Ascensor",
+     "p": "si sube acelerando, N = m(g + a); si baja acelerando, N = m(g − a)."
+    }
    ]
   },
   "u3t8": {
@@ -617,6 +1053,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Fricción estática máxima</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>f</mi><mrow><mi>s</mi><mo>,</mo><mi mathvariant=\"normal\">máx</mi></mrow></msub><mo>=</mo><msub><mi>μ</mi><mi>s</mi></msub><mi>N</mi></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Fricción cinética</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>f</mi><mi>k</mi></msub><mo>=</mo><msub><mi>μ</mi><mi>k</mi></msub><mi>N</mi></mrow></math></div></div><ul class=\"dd\"><li><span>N es la fuerza normal.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Inicio de deslizamiento en un plano inclinado</div><div class=\"fm\"><math display=\"block\"><mrow><mi mathvariant=\"normal\">tan</mi><mi>θ</mi><mo>=</mo><msub><mi>μ</mi><mi>s</mi></msub></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Fricción estática",
+     "p": "actúa sin movimiento; su valor se ajusta a la fuerza aplicada hasta un máximo."
+    },
+    {
+     "t": "Fricción cinética",
+     "p": "actúa con deslizamiento; su valor es aproximadamente constante."
+    },
+    {
+     "t": "Coeficientes",
+     "p": "μs y μk son adimensionales; normalmente μs > μk."
+    },
+    {
+     "t": "Fricción de rodadura",
+     "p": "mucho menor que la de deslizamiento; por eso se usan ruedas y rodamientos."
+    }
    ]
   },
   "u3t9": {
@@ -636,6 +1090,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Ley de Hooke</div><div class=\"fm\"><math display=\"block\"><mrow><mi>F</mi><mo>=</mo><mo>−</mo><mi>k</mi><mi>x</mi></mrow></math></div></div><ul class=\"dd\"><li><span>x es la deformación respecto a la longitud natural, en m.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Fuerza restauradora",
+     "p": "siempre se opone a la deformación (por eso el signo menos)."
+    },
+    {
+     "t": "Constante elástica k",
+     "p": "mide la rigidez del resorte; unidad N/m."
+    },
+    {
+     "t": "Límite elástico",
+     "p": "la ley solo vale dentro del rango elástico; más allá hay deformación permanente."
+    },
+    {
+     "t": "Resortes en paralelo",
+     "p": "k equivalente = k1 + k2."
+    }
    ]
   },
   "u3t10": {
@@ -658,6 +1130,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Bloques unidos que se jalan con fuerza F</div><div class=\"fm\"><math display=\"block\"><mrow><mi>a</mi><mo>=</mo><mfrac><mi>F</mi><mrow><msub><mi>m</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub></mrow></mfrac></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Fuerza centrípeta</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>F</mi><mi>c</mi></msub><mo>=</mo><mfrac><mrow><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><mi>r</mi></mfrac></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Velocidad máxima en curva plana</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>v</mi><mrow><mi mathvariant=\"normal\">máx</mi></mrow></msub><mo>=</mo><msqrt><mrow><msub><mi>μ</mi><mi>s</mi></msub><mi>g</mi><mi>r</mi></mrow></msqrt></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Cuerpos conectados",
+     "p": "si se mueven juntos comparten la aceleración; se puede tratar el conjunto como un solo cuerpo para hallarla."
+    },
+    {
+     "t": "Plano inclinado",
+     "p": "con eje paralelo al plano, el peso aporta mg senθ al movimiento."
+    },
+    {
+     "t": "Fuerza centrípeta",
+     "p": "no es una fuerza nueva: es la fuerza neta dirigida al centro en un movimiento circular (tensión, fricción, normal, etc.)."
+    },
+    {
+     "t": "Curva plana",
+     "p": "la fricción estática aporta la fuerza centrípeta; define una velocidad máxima sin derrapar."
+    }
    ]
   },
   "u4t1": {
@@ -673,6 +1163,24 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p><strong>Ejemplo:</strong> una estantería cargada está en\nequilibrio estático; una carga sobre una cinta a velocidad constante, en\nequilibrio dinámico.</p><p><strong>Error frecuente:</strong> creer que equilibrio significa\nsiempre reposo.</p></div>"
+    }
+   ],
+   "glos": [
+    {
+     "t": "Equilibrio estático",
+     "p": "el cuerpo está en reposo."
+    },
+    {
+     "t": "Equilibrio dinámico",
+     "p": "el cuerpo se mueve con velocidad constante (MRU) y sin cambio en su rotación."
+    },
+    {
+     "t": "Condiciones generales",
+     "p": "fuerza neta cero (traslación) y torque neto cero (rotación)."
+    },
+    {
+     "t": "Estabilidad",
+     "p": "estable si regresa a su posición al ser perturbado; inestable si se aleja; indiferente si queda en la nueva posición."
     }
    ]
   },
@@ -693,6 +1201,20 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Teorema de Lamy</div><div class=\"fm\"><math display=\"block\"><mrow><mfrac><msub><mi>F</mi><mn>1</mn></msub><mrow><mi mathvariant=\"normal\">sen</mi><mi>α</mi></mrow></mfrac><mo>=</mo><mfrac><msub><mi>F</mi><mn>2</mn></msub><mrow><mi mathvariant=\"normal\">sen</mi><mi>β</mi></mrow></mfrac><mo>=</mo><mfrac><msub><mi>F</mi><mn>3</mn></msub><mrow><mi mathvariant=\"normal\">sen</mi><mi>γ</mi></mrow></mfrac></mrow></math></div></div><ul class=\"dd\"><li><span>α es el ángulo entre F2 y F3, β entre F1 y F3, y γ entre F1 y F2.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Fuerzas concurrentes",
+     "p": "si todas pasan por un mismo punto, esta condición basta para el equilibrio."
+    },
+    {
+     "t": "Polígono de fuerzas",
+     "p": "al sumar gráficamente las fuerzas en equilibrio, el polígono se cierra."
+    },
+    {
+     "t": "Teorema de Lamy",
+     "p": "para tres fuerzas concurrentes y coplanares en equilibrio, cada fuerza es proporcional al seno del ángulo opuesto a ella (el ángulo entre las otras dos)."
+    }
    ]
   },
   "u4t3": {
@@ -708,6 +1230,20 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p><strong>Ejemplo:</strong> una balanza de brazos iguales está en\nequilibrio cuando los torques de ambos lados coinciden.</p><p><strong>Error frecuente:</strong> calcular torques respecto a\npuntos distintos en una misma ecuación.</p></div>"
+    }
+   ],
+   "glos": [
+    {
+     "t": "Sentido del torque",
+     "p": "convención habitual: antihorario positivo y horario negativo."
+    },
+    {
+     "t": "Par de fuerzas",
+     "p": "dos fuerzas iguales, opuestas y no colineales: su fuerza neta es cero pero producen torque; el cuerpo gira."
+    },
+    {
+     "t": "Elección del pivote",
+     "p": "conviene tomar el punto por donde pasan fuerzas desconocidas para eliminarlas de la ecuación."
     }
    ]
   },
@@ -728,6 +1264,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Módulo del torque</div><div class=\"fm\"><math display=\"block\"><mrow><mi>τ</mi><mo>=</mo><mi>F</mi><msub><mi>d</mi><mi>⊥</mi></msub><mo>=</mo><mi>r</mi><mi>F</mi><mi mathvariant=\"normal\">sen</mi><mi>θ</mi></mrow></math></div></div><ul class=\"dd\"><li><span>d⊥ es el brazo de palanca y θ el ángulo entre r y F.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Definición vectorial",
+     "p": "τ = r × F; su dirección es perpendicular al plano de r y F (regla de la mano derecha)."
+    },
+    {
+     "t": "Brazo de palanca",
+     "p": "distancia perpendicular desde el eje hasta la línea de acción de la fuerza."
+    },
+    {
+     "t": "Unidad",
+     "p": "N·m (no se debe confundir con el joule, aunque tengan la misma dimensión)."
+    },
+    {
+     "t": "Fuerza sin efecto",
+     "p": "una fuerza cuya línea de acción pasa por el eje no produce torque."
+    }
    ]
   },
   "u4t5": {
@@ -747,6 +1301,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Centro de gravedad de un sistema de masas</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>x</mi><mrow><mi>c</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>Σ</mi><msub><mi>m</mi><mi>i</mi></msub><msub><mi>x</mi><mi>i</mi></msub></mrow><mrow><mi>Σ</mi><msub><mi>m</mi><mi>i</mi></msub></mrow></mfrac></mrow></math></div></div><ul class=\"dd\"><li><span>mi son las masas y xi sus posiciones; igual para y.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Cálculo",
+     "p": "es un promedio ponderado de las posiciones de las partes según su masa."
+    },
+    {
+     "t": "Cuerpos homogéneos y simétricos",
+     "p": "coincide con el centro geométrico."
+    },
+    {
+     "t": "Puede estar fuera del cuerpo",
+     "p": "por ejemplo en un aro o en una L."
+    },
+    {
+     "t": "Estabilidad",
+     "p": "un cuerpo es más estable con el centro de gravedad bajo y la base de apoyo amplia."
+    }
    ]
   },
   "u4t6": {
@@ -762,6 +1334,24 @@
     {
      "h": "💡 Dato útil",
      "html": "<div class=\"dutil\"><p><strong>Ejemplo:</strong> en una viga apoyada con una carga\npuntual, las reacciones se reparten según la distancia de la carga a\ncada apoyo.</p><p><strong>Error frecuente:</strong> omitir el peso propio del\nelemento o colocarlo en el extremo.</p></div>"
+    }
+   ],
+   "glos": [
+    {
+     "t": "Ecuaciones en el plano",
+     "p": "ΣFx = 0, ΣFy = 0 y Στ = 0."
+    },
+    {
+     "t": "Incógnitas",
+     "p": "con tres ecuaciones se resuelven tres incógnitas; si hay más, el sistema es hiperestático."
+    },
+    {
+     "t": "Apoyos",
+     "p": "articulación fija: 2 reacciones; apoyo móvil o rodillo: 1 reacción perpendicular a la superficie; empotramiento: 2 reacciones y un momento."
+    },
+    {
+     "t": "Procedimiento",
+     "p": "1) DCL; 2) ejes; 3) tomar torques respecto a un punto que elimine incógnitas; 4) resolver el sistema."
     }
    ]
   },
@@ -783,6 +1373,24 @@
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Equilibrio de una palanca</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>F</mi><mi>e</mi></msub><msub><mi>d</mi><mi>e</mi></msub><mo>=</mo><msub><mi>F</mi><mi>r</mi></msub><msub><mi>d</mi><mi>r</mi></msub></mrow></math></div></div><ul class=\"dd\"><li><b>Fe</b><span>fuerza aplicada; de: su brazo; Fr: resistencia; dr: su brazo.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Factor de seguridad</div><div class=\"fm\"><math display=\"block\"><mrow><mi>F</mi><mi>S</mi><mo>=</mo><mfrac><mrow><mi>c</mi><mi>a</mi><mi>r</mi><mi>g</mi><mi>a</mi><mi>d</mi><mi>e</mi><mi>f</mi><mi>a</mi><mi>l</mi><mi>l</mi><mi>a</mi></mrow><mrow><mi>c</mi><mi>a</mi><mi>r</mi><mi>g</mi><mi>a</mi><mi>a</mi><mi>d</mi><mi>m</mi><mi>i</mi><mi>s</mi><mi>i</mi><mi>b</mi><mi>l</mi><mi>e</mi></mrow></mfrac></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Palanca",
+     "p": "máquina simple que gira sobre un punto de apoyo; reduce la fuerza necesaria al aumentar el brazo de la fuerza aplicada."
+    },
+    {
+     "t": "Ventaja mecánica",
+     "p": "cociente entre la fuerza que se obtiene y la que se aplica."
+    },
+    {
+     "t": "Poleas",
+     "p": "una polea fija cambia la dirección de la fuerza; una polea móvil ideal reduce a la mitad la fuerza necesaria, a costa de recorrer el doble de cuerda."
+    },
+    {
+     "t": "Cerchas y estructuras",
+     "p": "elementos que trabajan a tracción o compresión; se analiza el equilibrio de cada nudo."
+    }
    ]
   },
   "u5t1": {
@@ -802,6 +1410,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Trabajo de una fuerza constante</div><div class=\"fm\"><math display=\"block\"><mrow><mi>W</mi><mo>=</mo><mi>F</mi><mi>d</mi><mi mathvariant=\"normal\">cos</mi><mi>θ</mi></mrow></math></div></div><ul class=\"dd\"><li><span>F es el módulo de la fuerza, d el desplazamiento y θ el ángulo entre ambos.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Magnitud",
+     "p": "escalar; unidad joule (J): 1 J = 1 N·m."
+    },
+    {
+     "t": "Signo",
+     "p": "positivo si la fuerza favorece el desplazamiento (θ < 90°); negativo si se opone (θ > 90°); cero si es perpendicular (θ = 90°) o no hay desplazamiento."
+    },
+    {
+     "t": "Fuerzas que no trabajan",
+     "p": "la normal en una superficie horizontal y la fuerza centrípeta en un MCU, por ser perpendiculares al desplazamiento."
+    },
+    {
+     "t": "Fuerza variable",
+     "p": "el trabajo es el área bajo la gráfica de fuerza contra posición."
+    }
    ]
   },
   "u5t2": {
@@ -821,6 +1447,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Energía cinética</div><div class=\"fm\"><math display=\"block\"><mrow><mi>K</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></mrow></math></div></div><ul class=\"dd\"><li><span>m es la masa en kg y v la rapidez en m/s.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Magnitud",
+     "p": "escalar, nunca negativa; unidad joule."
+    },
+    {
+     "t": "Dependencia",
+     "p": "proporcional a la masa y al cuadrado de la rapidez."
+    },
+    {
+     "t": "Marco de referencia",
+     "p": "su valor depende del sistema de referencia."
+    },
+    {
+     "t": "Efecto de la velocidad",
+     "p": "al duplicar la rapidez, la energía cinética se cuadruplica."
+    }
    ]
   },
   "u5t3": {
@@ -841,6 +1485,20 @@
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Energía potencial gravitatoria</div><div class=\"fm\"><math display=\"block\"><mrow><mi>U</mi><mo>=</mo><mi>m</mi><mi>g</mi><mi>h</mi></mrow></math></div></div><ul class=\"dd\"><li><span>h es la altura sobre el nivel de referencia, en m.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Trabajo del peso</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>W</mi><mrow><mi>p</mi><mi>e</mi><mi>s</mi><mi>o</mi></mrow></msub><mo>=</mo><mo>−</mo><mi>Δ</mi><mi>U</mi><mo>=</mo><mo>−</mo><mi>m</mi><mi>g</mi><mi>Δ</mi><mi>h</mi></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Referencia",
+     "p": "el nivel cero se elige a conveniencia; solo importa la variación de energía potencial."
+    },
+    {
+     "t": "Fuerza conservativa",
+     "p": "el trabajo del peso no depende de la trayectoria, solo de la diferencia de alturas."
+    },
+    {
+     "t": "Relación con el trabajo",
+     "p": "el trabajo del peso es igual al negativo del cambio de energía potencial."
+    }
    ]
   },
   "u5t4": {
@@ -860,6 +1518,20 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Energía potencial elástica</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>U</mi><mi>e</mi></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>k</mi><msup><mi>x</mi><mn>2</mn></msup></mrow></math></div></div><ul class=\"dd\"><li><span>k es la constante del resorte en N/m y x la deformación en m.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Origen",
+     "p": "es el trabajo realizado para deformar el resorte, igual al área bajo la gráfica F–x."
+    },
+    {
+     "t": "Dependencia",
+     "p": "crece con el cuadrado de la deformación."
+    },
+    {
+     "t": "Unidad",
+     "p": "joule."
+    }
    ]
   },
   "u5t5": {
@@ -881,6 +1553,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Conservación de la energía mecánica</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>+</mo><msub><mi>U</mi><mn>1</mn></msub><mo>=</mo><msub><mi>K</mi><mn>2</mn></msub><mo>+</mo><msub><mi>U</mi><mn>2</mn></msub></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Con fricción</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>+</mo><msub><mi>U</mi><mn>1</mn></msub><mo>+</mo><msub><mi>W</mi><mrow><mi>n</mi><mi>c</mi></mrow></msub><mo>=</mo><msub><mi>K</mi><mn>2</mn></msub><mo>+</mo><msub><mi>U</mi><mn>2</mn></msub></mrow></math></div></div><ul class=\"dd\"><li><span>Wnc es el trabajo de las fuerzas no conservativas.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Rapidez al caer una altura h desde el reposo</div><div class=\"fm\"><math display=\"block\"><mrow><mi>v</mi><mo>=</mo><msqrt><mrow><mn>2</mn><mi>g</mi><mi>h</mi></mrow></msqrt></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Fuerzas conservativas",
+     "p": "peso y fuerza elástica: su trabajo es independiente de la trayectoria."
+    },
+    {
+     "t": "Fuerzas no conservativas",
+     "p": "fricción y resistencia del aire: transforman energía mecánica en calor."
+    },
+    {
+     "t": "Energía mecánica",
+     "p": "suma de las energías cinética y potencial."
+    },
+    {
+     "t": "Con fuerzas no conservativas",
+     "p": "la energía mecánica final es igual a la inicial más el trabajo de estas fuerzas (negativo si disipan)."
+    }
    ]
   },
   "u5t6": {
@@ -900,6 +1590,16 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Teorema del trabajo y la energía</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>W</mi><mrow><mi>n</mi><mi>e</mi><mi>t</mi><mi>o</mi></mrow></msub><mo>=</mo><mi>Δ</mi><mi>K</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msup><msub><mi>v</mi><mi>f</mi></msub><mn>2</mn></msup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msup><msub><mi>v</mi><mi>i</mi></msub><mn>2</mn></msup></mrow></math></div></div><ul class=\"dd\"><li><span>vi y vf son las rapideces inicial y final.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Enunciado",
+     "p": "trabajo neto positivo aumenta la rapidez; negativo la disminuye."
+    },
+    {
+     "t": "Cuándo usarlo",
+     "p": "cuando se conocen fuerzas y distancias y no importa el tiempo."
+    }
    ]
   },
   "u5t7": {
@@ -920,6 +1620,24 @@
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Potencia media</div><div class=\"fm\"><math display=\"block\"><mrow><mi>P</mi><mo>=</mo><mfrac><mi>W</mi><mi>t</mi></mfrac></mrow></math></div></div><ul class=\"dd\"><li><span>W es el trabajo en J y t el tiempo en s.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Potencia instantánea</div><div class=\"fm\"><math display=\"block\"><mrow><mi>P</mi><mo>=</mo><mi>F</mi><mi>v</mi><mi mathvariant=\"normal\">cos</mi><mi>θ</mi></mrow></math></div></div><ul class=\"dd\"><li><span>θ es el ángulo entre la fuerza y la velocidad.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Unidad",
+     "p": "watt (W) = J/s."
+    },
+    {
+     "t": "Otras unidades",
+     "p": "1 hp (mecánico) ≈ 745,7 W; 1 CV ≈ 735,5 W."
+    },
+    {
+     "t": "Energía eléctrica",
+     "p": "el kilovatio-hora (kWh) es unidad de energía: 1 kWh = 3,6 MJ."
+    },
+    {
+     "t": "Potencia instantánea",
+     "p": "producto de la fuerza por la velocidad en la dirección de la fuerza."
+    }
    ]
   },
   "u5t8": {
@@ -940,6 +1658,24 @@
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Rendimiento</div><div class=\"fm\"><math display=\"block\"><mrow><mi>η</mi><mo>=</mo><mfrac><msub><mi>P</mi><mrow><mi>ú</mi><mi>t</mi><mi>i</mi><mi>l</mi></mrow></msub><msub><mi>P</mi><mrow><mi>e</mi><mi>n</mi><mi>t</mi><mi>r</mi><mi>a</mi><mi>d</mi><mi>a</mi></mrow></msub></mfrac><mo>=</mo><mfrac><msub><mi>W</mi><mrow><mi>ú</mi><mi>t</mi><mi>i</mi><mi>l</mi></mrow></msub><msub><mi>W</mi><mrow><mi>e</mi><mi>n</mi><mi>t</mi><mi>r</mi><mi>a</mi><mi>d</mi><mi>a</mi></mrow></msub></mfrac></mrow></math></div></div><ul class=\"dd\"><li><span>η es adimensional; se expresa también en porcentaje.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Rendimiento global en serie</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>η</mi><mrow><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi></mrow></msub><mo>=</mo><msub><mi>η</mi><mn>1</mn></msub><mo>⋅</mo><msub><mi>η</mi><mn>2</mn></msub><mo>⋅</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo>⋅</mo><msub><mi>η</mi><mi>n</mi></msub></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Valor",
+     "p": "siempre menor que 1 (100 %) en máquinas reales."
+    },
+    {
+     "t": "Pérdidas",
+     "p": "fricción, calentamiento, vibración y fugas."
+    },
+    {
+     "t": "Sistemas en serie",
+     "p": "el rendimiento total es el producto de los rendimientos de cada etapa."
+    },
+    {
+     "t": "Conservación",
+     "p": "la energía perdida no desaparece, se transforma en calor y otras formas no aprovechadas."
+    }
    ]
   },
   "u6t1": {
@@ -961,6 +1697,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Cantidad de movimiento</div><div class=\"fm\"><math display=\"block\"><mrow><mi>p</mi><mo>=</mo><mi>m</mi><mi>v</mi></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Fuerza neta</div><div class=\"fm\"><math display=\"block\"><mrow><mi>Σ</mi><mi>F</mi><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>p</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Energía cinética en función de p</div><div class=\"fm\"><math display=\"block\"><mrow><mi>K</mi><mo>=</mo><mfrac><msup><mi>p</mi><mn>2</mn></msup><mrow><mn>2</mn><mi>m</mi></mrow></mfrac></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Magnitud",
+     "p": "vectorial; tiene la dirección de la velocidad."
+    },
+    {
+     "t": "Unidad",
+     "p": "kg·m/s."
+    },
+    {
+     "t": "Segunda ley en forma general",
+     "p": "la fuerza neta es la rapidez de cambio de la cantidad de movimiento."
+    },
+    {
+     "t": "Sistema de partículas",
+     "p": "la cantidad de movimiento total es la suma vectorial de las de cada partícula."
+    }
    ]
   },
   "u6t2": {
@@ -981,6 +1735,24 @@
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Teorema impulso–cantidad de movimiento</div><div class=\"fm\"><math display=\"block\"><mrow><mi>J</mi><mo>=</mo><mi>F</mi><mi>Δ</mi><mi>t</mi><mo>=</mo><mi>Δ</mi><mi>p</mi><mo>=</mo><mi>m</mi><msub><mi>v</mi><mi>f</mi></msub><mo>−</mo><mi>m</mi><msub><mi>v</mi><mi>i</mi></msub></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Fuerza media</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>F</mi><mi>m</mi></msub><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>p</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Unidad",
+     "p": "N·s, equivalente a kg·m/s."
+    },
+    {
+     "t": "Fuerza variable",
+     "p": "el impulso es el área bajo la gráfica de fuerza contra tiempo."
+    },
+    {
+     "t": "Fuerza media",
+     "p": "se define como el impulso dividido entre la duración."
+    },
+    {
+     "t": "Idea clave",
+     "p": "para el mismo cambio de cantidad de movimiento, aumentar el tiempo de contacto reduce la fuerza."
+    }
    ]
   },
   "u6t3": {
@@ -1000,6 +1772,20 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Conservación para dos cuerpos</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>m</mi><mn>1</mn></msub><msub><mi>v</mi><mrow><mn>1</mn><mi>i</mi></mrow></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub><msub><mi>v</mi><mrow><mn>2</mn><mi>i</mi></mrow></msub><mo>=</mo><msub><mi>m</mi><mn>1</mn></msub><msub><mi>v</mi><mrow><mn>1</mn><mi>f</mi></mrow></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub><msub><mi>v</mi><mrow><mn>2</mn><mi>f</mi></mrow></msub></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Carácter vectorial",
+     "p": "se cumple por separado en cada componente."
+    },
+    {
+     "t": "Fuerzas internas",
+     "p": "no cambian la cantidad de movimiento total, solo la redistribuyen."
+    },
+    {
+     "t": "Casos típicos",
+     "p": "retroceso de un arma, explosiones, propulsión de cohetes y choques."
+    }
    ]
   },
   "u6t4": {
@@ -1021,6 +1807,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Perfectamente inelástica</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>v</mi><mi>f</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>m</mi><mn>1</mn></msub><msub><mi>v</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub><msub><mi>v</mi><mn>2</mn></msub></mrow><mrow><msub><mi>m</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub></mrow></mfrac></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Elástica unidimensional (velocidades finales)</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>v</mi><mrow><mn>1</mn><mi>f</mi></mrow></msub><mo>=</mo><mfrac><mrow><msub><mi>m</mi><mn>1</mn></msub><mo>−</mo><msub><mi>m</mi><mn>2</mn></msub></mrow><mrow><msub><mi>m</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub></mrow></mfrac><msub><mi>v</mi><mn>1</mn></msub><mo>+</mo><mfrac><mrow><mn>2</mn><msub><mi>m</mi><mn>2</mn></msub></mrow><mrow><msub><mi>m</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub></mrow></mfrac><msub><mi>v</mi><mn>2</mn></msub></mrow></math></div></div><ul class=\"dd\"><li><span>La velocidad final del otro cuerpo se obtiene intercambiando los subíndices 1 y 2.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Coeficiente de restitución</div><div class=\"fm\"><math display=\"block\"><mrow><mi>e</mi><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mrow><mn>2</mn><mi>f</mi></mrow></msub><mo>−</mo><msub><mi>v</mi><mrow><mn>1</mn><mi>f</mi></mrow></msub></mrow><mrow><msub><mi>v</mi><mrow><mn>1</mn><mi>i</mi></mrow></msub><mo>−</mo><msub><mi>v</mi><mrow><mn>2</mn><mi>i</mi></mrow></msub></mrow></mfrac></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Elástica",
+     "p": "se conservan la cantidad de movimiento y la energía cinética."
+    },
+    {
+     "t": "Inelástica",
+     "p": "se conserva la cantidad de movimiento pero parte de la energía cinética se convierte en deformación, calor y sonido."
+    },
+    {
+     "t": "Perfectamente inelástica",
+     "p": "los cuerpos quedan unidos tras el choque; es la mayor pérdida de energía posible."
+    },
+    {
+     "t": "Coeficiente de restitución",
+     "p": "e = 1 en choque elástico, e = 0 en perfectamente inelástico y 0 < e < 1 en los intermedios."
+    }
    ]
   },
   "u6t5": {
@@ -1040,6 +1844,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Ecuaciones con α constante</div><div class=\"fm\"><math display=\"block\"><mrow><mi>ω</mi><mo>=</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>+</mo><mi>α</mi><mi>t</mi><mo>;</mo><mi>θ</mi><mo>=</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>α</mi><msup><mi>t</mi><mn>2</mn></msup></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Desplazamiento angular θ",
+     "p": "ángulo barrido, en radianes; positivo en sentido antihorario."
+    },
+    {
+     "t": "Arco",
+     "p": "s = θ r."
+    },
+    {
+     "t": "Analogía con la traslación",
+     "p": "x → θ, v → ω, a → α; las ecuaciones del MRUV tienen forma idéntica para aceleración angular constante."
+    },
+    {
+     "t": "Relaciones con las magnitudes lineales",
+     "p": "cada punto a distancia r del eje tiene v = ω r y a_t = α r."
+    }
    ]
   },
   "u6t6": {
@@ -1060,6 +1882,24 @@
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Velocidad angular media</div><div class=\"fm\"><math display=\"block\"><mrow><mi>ω</mi><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>θ</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Aceleración angular media</div><div class=\"fm\"><math display=\"block\"><mrow><mi>α</mi><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>ω</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Velocidad angular ω",
+     "p": "unidad rad/s; vector cuyo sentido sigue la regla de la mano derecha (los dedos siguen el giro y el pulgar da el sentido)."
+    },
+    {
+     "t": "Conversión",
+     "p": "1 rpm = 2π/60 rad/s ≈ 0,1047 rad/s."
+    },
+    {
+     "t": "Aceleración angular α",
+     "p": "unidad rad/s²; con el mismo sentido de ω aumenta el giro, con sentido opuesto lo frena."
+    },
+    {
+     "t": "Valores medio e instantáneo",
+     "p": "la instantánea es el límite de la media cuando Δt tiende a cero."
+    }
    ]
   },
   "u6t7": {
@@ -1081,6 +1921,20 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Momento de inercia de un sistema de partículas</div><div class=\"fm\"><math display=\"block\"><mrow><mi>I</mi><mo>=</mo><mi>Σ</mi><msub><mi>m</mi><mi>i</mi></msub><msup><msub><mi>r</mi><mi>i</mi></msub><mn>2</mn></msup></mrow></math></div></div><ul class=\"dd\"><li><span>ri es la distancia de cada masa al eje.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Teorema de los ejes paralelos</div><div class=\"fm\"><math display=\"block\"><mrow><mi>I</mi><mo>=</mo><msub><mi>I</mi><mrow><mi>c</mi><mi>m</mi></mrow></msub><mo>+</mo><mi>M</mi><msup><mi>d</mi><mn>2</mn></msup></mrow></math></div></div><ul class=\"dd\"><li><span>d es la distancia entre el eje paralelo y el eje por el centro de masa.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Energía cinética de rotación</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>K</mi><mrow><mi>r</mi><mi>o</mi><mi>t</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>I</mi><msup><mi>ω</mi><mn>2</mn></msup></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Dependencia",
+     "p": "de la masa y de cómo se distribuye respecto al eje; más masa lejos del eje implica mayor inercia rotacional."
+    },
+    {
+     "t": "Unidad",
+     "p": "kg·m²."
+    },
+    {
+     "t": "Energía cinética rotacional",
+     "p": "depende de I y de ω."
+    }
    ]
   },
   "u6t8": {
@@ -1102,6 +1956,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Segunda ley para la rotación</div><div class=\"fm\"><math display=\"block\"><mrow><mi>Σ</mi><mi>τ</mi><mo>=</mo><mi>I</mi><mi>α</mi><mo>;</mo><mi>α</mi><mo>=</mo><mfrac><mrow><mi>Σ</mi><mi>τ</mi></mrow><mi>I</mi></mfrac></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Conservación del momento angular</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>I</mi><mn>1</mn></msub><msub><mi>ω</mi><mn>1</mn></msub><mo>=</mo><msub><mi>I</mi><mn>2</mn></msub><msub><mi>ω</mi><mn>2</mn></msub></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Potencia en rotación</div><div class=\"fm\"><math display=\"block\"><mrow><mi>P</mi><mo>=</mo><mi>τ</mi><mi>ω</mi></mrow></math></div></div><ul class=\"dd\"><li><span>τ en N·m y ω en rad/s.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Segunda ley de rotación",
+     "p": "el torque neto es igual al momento de inercia por la aceleración angular."
+    },
+    {
+     "t": "Momento angular L",
+     "p": "cantidad de movimiento de rotación: I ω; unidad kg·m²/s."
+    },
+    {
+     "t": "Conservación del momento angular",
+     "p": "si el torque externo neto es cero, L permanece constante."
+    },
+    {
+     "t": "Trabajo y potencia rotacional",
+     "p": "análogos a F·d y F·v."
+    }
    ]
   },
   "u7t1": {
@@ -1123,6 +1995,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Densidad</div><div class=\"fm\"><math display=\"block\"><mrow><mi>ρ</mi><mo>=</mo><mfrac><mi>m</mi><mi>V</mi></mfrac></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Peso específico</div><div class=\"fm\"><math display=\"block\"><mrow><mi>γ</mi><mo>=</mo><mfrac><mi>W</mi><mi>V</mi></mfrac><mo>=</mo><mi>ρ</mi><mi>g</mi></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Densidad relativa</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>ρ</mi><mi>r</mi></msub><mo>=</mo><mfrac><mi>ρ</mi><msub><mi>ρ</mi><mrow><mi>a</mi><mi>g</mi><mi>u</mi><mi>a</mi></mrow></msub></mfrac></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Densidad",
+     "p": "unidad kg/m³; el agua es aproximadamente 1000 kg/m³ a 4 °C, el mercurio unos 13 600 kg/m³ y el aire unos 1,2 kg/m³ a 20 °C y 1 atm."
+    },
+    {
+     "t": "Peso específico",
+     "p": "unidad N/m³; el del agua es aproximadamente 9810 N/m³."
+    },
+    {
+     "t": "Densidad relativa",
+     "p": "cociente entre la densidad de la sustancia y la del agua; adimensional."
+    },
+    {
+     "t": "Dependencia",
+     "p": "la densidad varía con la temperatura y con la presión; en gases lo hace mucho más que en líquidos."
+    }
    ]
   },
   "u7t2": {
@@ -1143,6 +2033,24 @@
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Presión</div><div class=\"fm\"><math display=\"block\"><mrow><mi>P</mi><mo>=</mo><mfrac><mi>F</mi><mi>A</mi></mfrac></mrow></math></div></div><ul class=\"dd\"><li><span>F es la fuerza perpendicular a la superficie y A su área.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Presión absoluta</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>P</mi><mrow><mi>a</mi><mi>b</mi><mi>s</mi></mrow></msub><mo>=</mo><msub><mi>P</mi><mrow><mi>m</mi><mi>a</mi><mi>n</mi></mrow></msub><mo>+</mo><msub><mi>P</mi><mrow><mi>a</mi><mi>t</mi><mi>m</mi></mrow></msub></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Unidad SI",
+     "p": "pascal (Pa) = N/m²."
+    },
+    {
+     "t": "Otras unidades",
+     "p": "1 atm = 101 325 Pa; 1 bar = 10⁵ Pa; 1 psi ≈ 6895 Pa; 1 mmHg ≈ 133,3 Pa."
+    },
+    {
+     "t": "Presión atmosférica",
+     "p": "presión del aire sobre la superficie; disminuye con la altitud."
+    },
+    {
+     "t": "Presión absoluta y manométrica",
+     "p": "la manométrica se mide respecto a la atmosférica; la absoluta se mide respecto al vacío."
+    }
    ]
   },
   "u7t3": {
@@ -1162,6 +2070,24 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Presión a una profundidad h</div><div class=\"fm\"><math display=\"block\"><mrow><mi>P</mi><mo>=</mo><msub><mi>P</mi><mn>0</mn></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow></math></div></div><ul class=\"dd\"><li><span>P0 es la presión en la superficie del fluido.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Dependencia",
+     "p": "de la densidad del fluido, de la gravedad y de la profundidad; no depende de la forma del recipiente."
+    },
+    {
+     "t": "Igualdad de niveles",
+     "p": "en un fluido en reposo, todos los puntos a la misma profundidad tienen la misma presión."
+    },
+    {
+     "t": "Manómetro de tubo en U",
+     "p": "mide la presión por la diferencia de alturas de una columna de líquido."
+    },
+    {
+     "t": "Barómetro de mercurio",
+     "p": "a nivel del mar equilibra la presión atmosférica con una columna de unos 760 mm."
+    }
    ]
   },
   "u7t4": {
@@ -1181,6 +2107,20 @@
    ],
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Prensa hidráulica</div><div class=\"fm\"><math display=\"block\"><mrow><mfrac><msub><mi>F</mi><mn>1</mn></msub><msub><mi>A</mi><mn>1</mn></msub></mfrac><mo>=</mo><mfrac><msub><mi>F</mi><mn>2</mn></msub><msub><mi>A</mi><mn>2</mn></msub></mfrac></mrow></math></div></div><ul class=\"dd\"><li><span>F1 y A1: fuerza y área del émbolo pequeño; F2 y A2: del grande.</span></li></ul></div>"
+   ],
+   "glos": [
+    {
+     "t": "Prensa hidráulica",
+     "p": "dos émbolos de distinta área conectados: una fuerza pequeña sobre el émbolo pequeño produce una fuerza grande sobre el grande."
+    },
+    {
+     "t": "Ventaja mecánica",
+     "p": "igual al cociente de áreas."
+    },
+    {
+     "t": "Conservación del trabajo",
+     "p": "el émbolo pequeño recorre una distancia mayor; no se gana energía."
+    }
    ]
   },
   "u7t5": {
@@ -1201,6 +2141,24 @@
    "frm": [
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Empuje</div><div class=\"fm\"><math display=\"block\"><mrow><mi>E</mi><mo>=</mo><msub><mi>ρ</mi><mrow><mi>f</mi><mi>l</mi><mi>u</mi><mi>i</mi><mi>d</mi><mi>o</mi></mrow></msub><mi>g</mi><msub><mi>V</mi><mrow><mi>s</mi><mi>u</mi><mi>m</mi><mi>e</mi><mi>r</mi><mi>g</mi><mi>i</mi><mi>d</mi><mi>o</mi></mrow></msub></mrow></math></div></div><ul class=\"dd\"><li><span>Vsumergido es el volumen del cuerpo dentro del fluido.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Fracción sumergida de un cuerpo que flota</div><div class=\"fm\"><math display=\"block\"><mrow><mfrac><msub><mi>V</mi><mrow><mi>s</mi><mi>u</mi><mi>m</mi></mrow></msub><mi>V</mi></mfrac><mo>=</mo><mfrac><msub><mi>ρ</mi><mrow><mi>c</mi><mi>u</mi><mi>e</mi><mi>r</mi><mi>p</mi><mi>o</mi></mrow></msub><msub><mi>ρ</mi><mrow><mi>f</mi><mi>l</mi><mi>u</mi><mi>i</mi><mi>d</mi><mi>o</mi></mrow></msub></mfrac></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Empuje",
+     "p": "fuerza neta de las presiones del fluido sobre el cuerpo; actúa en el centro de gravedad del fluido desalojado."
+    },
+    {
+     "t": "Flotación",
+     "p": "un cuerpo flota si su densidad media es menor que la del fluido; si es mayor, se hunde."
+    },
+    {
+     "t": "Cuerpo flotando",
+     "p": "el empuje iguala al peso y la fracción sumergida es la relación de densidades."
+    },
+    {
+     "t": "Peso aparente",
+     "p": "peso real menos el empuje."
+    }
    ]
   },
   "u7t6": {
@@ -1222,6 +2180,24 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Caudal</div><div class=\"fm\"><math display=\"block\"><mrow><mi>Q</mi><mo>=</mo><mi>A</mi><mi>v</mi></mrow></math></div></div><ul class=\"dd\"><li><span>A es el área de la sección y v la velocidad media.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Continuidad (incompresible)</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>A</mi><mn>1</mn></msub><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><msub><mi>A</mi><mn>2</mn></msub><msub><mi>v</mi><mn>2</mn></msub></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Flujo másico</div><div class=\"fm\"><math display=\"block\"><mrow><mi>ṁ</mi><mo>=</mo><mi>ρ</mi><mi>A</mi><mi>v</mi></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Caudal Q",
+     "p": "volumen de fluido por unidad de tiempo; unidades m³/s, L/s o m³/h."
+    },
+    {
+     "t": "Fluido incompresible",
+     "p": "el caudal es el mismo en toda sección: donde la tubería se estrecha, la velocidad aumenta."
+    },
+    {
+     "t": "Flujo másico",
+     "p": "para fluidos compresibles se conserva la masa por unidad de tiempo."
+    },
+    {
+     "t": "Condiciones del modelo",
+     "p": "flujo estacionario y sin fugas ni aportes."
+    }
    ]
   },
   "u7t7": {
@@ -1243,6 +2219,20 @@
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Ecuación de Bernoulli</div><div class=\"fm\"><math display=\"block\"><mrow><mi>P</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><mi>ρ</mi><mi>g</mi><mi>h</mi><mo>=</mo><mi>c</mi><mi>o</mi><mi>n</mi><mi>s</mi><mi mathvariant=\"normal\">tan</mi><mi>t</mi><mi>e</mi></mrow></math></div></div><ul class=\"dd\"><li><span>P es la presión, v la velocidad, h la altura y ρ la densidad.</span></li></ul></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Entre dos puntos</div><div class=\"fm\"><math display=\"block\"><mrow><msub><mi>P</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msup><msub><mi>v</mi><mn>1</mn></msub><mn>2</mn></msup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>P</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msup><msub><mi>v</mi><mn>2</mn></msub><mn>2</mn></msup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub></mrow></math></div></div></div>",
     "<div class=\"fcard2\"><div class=\"fh\"><div class=\"fn\">Torricelli</div><div class=\"fm\"><math display=\"block\"><mrow><mi>v</mi><mo>=</mo><msqrt><mrow><mn>2</mn><mi>g</mi><mi>h</mi></mrow></msqrt></mrow></math></div></div></div>"
+   ],
+   "glos": [
+    {
+     "t": "Teorema de Torricelli",
+     "p": "rapidez de salida de un líquido por un orificio a profundidad h bajo la superficie libre."
+    },
+    {
+     "t": "Tubo de Venturi",
+     "p": "estrechamiento donde baja la presión; se usa para medir caudales."
+    },
+    {
+     "t": "Fluidos reales",
+     "p": "hay que incluir pérdidas por fricción y la energía aportada o extraída por bombas y turbinas."
+    }
    ]
   }
  },
