@@ -932,3 +932,18 @@ math .mo-f{color:#1f5fd1;font-size:.6em}
 .thead .r .icb[data-act="fav"] .ic{color:#ff3b3b}
 .sec h3{display:flex;align-items:center;gap:8px}
 .sec h3 .ic{flex:none;color:var(--tc,var(--tq))}
+
+/* v87: Volver de altura media (fácil de tocar); avance más fino; cabecera del tema en gris oscuro con unidad en rojo vino, guardar/volver blancos; secciones del contenido en tarjetas blancas con títulos turquesa */
+.thead.sh .r .vb{height:34px;box-sizing:border-box;padding-top:0;padding-bottom:0}
+.thead.sh small.pgt{color:#e3e7ea;font-weight:500;font-size:.85rem}
+.thead.tm{background:#23272b}
+.thead.tm .r .icb,.thead.tm .r a.vb{height:36px;box-sizing:border-box;padding-top:0;padding-bottom:0;align-items:center}
+.thead.tm .r .icb[data-act="fav"]{width:36px;padding:0;justify-content:center;background:#fff;border:2px solid #d92b3a;color:#000}
+.thead.tm .r .icb[data-act="fav"] .ic{color:#000}
+.thead.tm .r a.vb{background:#fff;color:#111;border:0}
+.thead.tm .r a.vb .bk{color:#111}
+.thead.tm .r a.vb .ic{color:#e11d2e}
+.thead.tm p.eyebrow.un{color:#c42a3b;text-shadow:none}
+.thead.tm h1{color:#fff}
+.sec{background:#fff;border-radius:16px;padding:12px 14px;margin:12px 0}
+.sec h3{color:var(--tq)}
