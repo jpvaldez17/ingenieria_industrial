@@ -890,3 +890,15 @@ math .mo-f{color:#1f5fd1;font-size:.6em}
 .dtec .dh>b.dgt{font-size:.84rem}
 .dtec .dnav button{background:#fff}
 .dtec .dnav .ic{color:#c8102e!important}
+
+/* v83: Instalar en turquesa del tema, puntos en los títulos, «Más información» junto al título y textos del Dato técnico */
+.search button{background:#000;color:var(--tq)}
+.search button .ic{color:var(--tq)}
+.dot{display:inline-block;flex:none;width:9px;height:9px;border-radius:50%;background:currentColor;margin-right:8px;position:relative;top:-1px}
+.curd strong{color:var(--tq)}
+.curt2{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.curt2 strong{flex:1;min-width:0}
+.curd .pillb{margin:0;flex:none;white-space:nowrap}
+.curd .pillb .ic{color:#e4491b}
+.curd p,.dato.dtec .db p{margin:6px 0 0;font-size:.92rem;font-weight:600;line-height:1.35;color:#000}
+.dato.dtec .db strong{font-size:.95rem}

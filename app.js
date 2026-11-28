@@ -107,7 +107,7 @@ function dtMove(dir){
 function dtInner(){
  const x=dtCur();
  if(!x)return`<div class="dh"><span class="bd w">${ic('clipcheck',22)}</span><b>DATO TÉCNICO</b></div><div class="db"><p>Cargando glosario…</p></div>`;
- return`<div class="dh"><span class="bd w">${ic('clipcheck',22)}</span><b class="dgt">${esc(x.g)}</b><span class="dnav"><button data-act="dtp" aria-label="Anterior"${DT.i>0?'':' disabled'}>${ic('chevL',18)}</button><button data-act="dtn" aria-label="Siguiente">${ic('chevR',18)}</button></span></div><div class="db"><strong>${esc(x.t)}</strong><p>${esc(x.p)}</p></div>`}
+ return`<div class="dh"><span class="bd w">${ic('clipcheck',22)}</span><b class="dgt">${esc(x.g)}</b><span class="dnav"><button data-act="dtp" aria-label="Anterior"${DT.i>0?'':' disabled'}>${ic('chevL',18)}</button><button data-act="dtn" aria-label="Siguiente">${ic('chevR',18)}</button></span></div><div class="db"><strong><i class=\"dot\"></i>${esc(x.t)}</strong><p>${esc(x.p)}</p></div>`}
 function dtFill(e){const x=dtCur();if(x)e.style.setProperty('--g',gcol(x.n));e.innerHTML=dtInner()}
 const dtHTML=()=>{
  if(!GL)loadGlos().then(()=>{const e=document.getElementById('dtec');if(e)dtFill(e)});
@@ -122,7 +122,7 @@ function home(){
  return `<div class="search"><a href="#/buscar">${ic('search')}<span>Buscar materia, tema, fórmula…</span></a>${stand?'':`<button data-act="inst">${ic('download',16)} Instalar</button>`}</div>
  <div class="card cur curm" style="--c:var(--tq)"><a class="curh" href="#/materia/${cur}"><div class="r"><span><b>${s.name}</b> <small>· ${semTxt(cur)}</small></span>${ic('chevR',18)}</div><div class="bar"><i style="width:${p}%"></i></div></a>
  <div class="curdv"><span>Datos de asignatura</span></div>
- <div class="curd"><strong>${dt.t}</strong><p>${dt.p}</p><a class="pillb" href="${dt.href}">Más información ${ic('arrow',14)}</a></div></div>
+ <div class="curd"><div class="curt2"><strong><i class="dot"></i>${dt.t}</strong><a class="pillb" href="${dt.href}">Más información ${ic('arrow',14)}</a></div><p>${dt.p}</p></div></div>
  ${dtHTML()}
  <h2 class="acch">${ic('grid',20)} ACCESOS DIRECTOS</h2>
  <div class="accs">${tl('#/materia/'+cur,'#1686c9','42,160,240',s.icon,s.short,D.sub[cur]?'Unidades y temas':'Próximamente')}${tl('#/formulario/'+cur,'#15965a','34,192,111','calc','Calculadoras','Fórmulas y cálculo')}${tl('#/biblioteca','#e67e00','255,122,0','lib','Biblioteca','PDF y apuntes')}${tl('#/carrera','#8b5e3c','185,28,40','cap','Mi carrera','Materias por semestre')}</div>
