@@ -847,3 +847,15 @@ math .mo-f{color:#1f5fd1;font-size:.6em}
 .curd strong{display:block;color:#fff;font-size:1.05rem}
 .curd p{margin:3px 0 0;font-size:.88rem;line-height:1.35;color:rgba(255,255,255,.92)}
 .curd .pillb{margin:10px 0 0 auto;background:#111;color:#fff}
+
+/* v79: tarjeta de materia sin recuadro gris, dato técnico con cerebro y grupo como título, nota del respaldo */
+.curl{margin:0 0 4px}
+.curd{background:none;color:#111;padding:0;margin-top:6px;border-radius:0}
+.curd strong{color:#1493d9}
+.curd p{color:#334155}
+.curd .pillb{margin:8px 0 0 auto}
+.dtec .dh .bd{width:38px;height:38px}
+.dtec .dh>b.dgt{flex:1;min-width:0;white-space:normal;font-size:.74rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;line-height:1.15;color:#111}
+.dtec .dnav button{width:46px;height:36px}
+.bkn{margin:8px 2px 0;font-size:.72rem;color:var(--mu);text-align:center}
+.bkd{margin-top:8px}
