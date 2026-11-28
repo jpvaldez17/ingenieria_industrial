@@ -48,7 +48,9 @@
    "color": "#7c3aed",
    "icon": "zap",
    "status": "aprobada",
-   "nota": 99
+   "nota": 99,
+   "desc": "Mecánica clásica aplicada a la ingeniería: vectores, movimiento, fuerzas, equilibrio, energía, cantidad de movimiento y fluidos.",
+   "data": "fisica1"
   },
   "algebra": {
    "name": "Álgebra Lineal",

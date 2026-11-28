@@ -1703,26 +1703,787 @@
   ]
  },
  {
-  "id": "velocidad",
+  "id": "f1-componentes-rectangulares-de",
   "subject": "fisica",
-  "cat": "Cinemática",
-  "name": "Velocidad media",
-  "tex": "v = d / t",
-  "short": "Distancia entre tiempo",
+  "cat": "Tema 1 · Fundamentos de",
+  "name": "Componentes rectangulares de un vector",
+  "short": "",
   "icon": "zap",
-  "expr": "d/t",
-  "unit": "m/s",
-  "vars": [
-   {
-    "id": "d",
-    "label": "Distancia d (m)",
-    "meaning": "Distancia recorrida, en metros"
-   },
-   {
-    "id": "t",
-    "label": "Tiempo t (s)",
-    "meaning": "Tiempo empleado, en segundos"
-   }
+  "plain": "Aₓ = A · cos θ ; A_y = A · sen θ",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><msub><mi>A</mi><mi>x</mi></msub><mo>=</mo><mi>A</mi><mo>⋅</mo><mi mathvariant=\"normal\">cos</mi><mi>θ</mi></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>A</mi><mi>y</mi></msub><mo>=</mo><mi>A</mi><mo>⋅</mo><mi mathvariant=\"normal\">sen</mi><mi>θ</mi></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "A",
+    "módulo del vector (en la unidad de la magnitud: m, N, m/s…)."
+   ],
+   [
+    "θ",
+    "ángulo medido desde el eje x positivo (° o rad)."
+   ],
+   [
+    "A<sub>x</sub>",
+    "componente horizontal del vector."
+   ],
+   [
+    "A<sub>y</sub>",
+    "componente vertical del vector."
+   ]
+  ]
+ },
+ {
+  "id": "f1-modulo-y-direccion-de-un-vec",
+  "subject": "fisica",
+  "cat": "Tema 1 · Fundamentos de",
+  "name": "Módulo y dirección de un vector",
+  "short": "",
+  "icon": "zap",
+  "plain": "A = √(Aₓ² + A_y²) ; θ = arctan(A_y/Aₓ)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>A</mi><mo>=</mo><msqrt><mrow><msup><msub><mi>A</mi><mi>x</mi></msub><mn>2</mn></msup><mo>+</mo><msup><msub><mi>A</mi><mi>y</mi></msub><mn>2</mn></msup></mrow></msqrt></mrow></mtd></mtr><mtr><mtd><mrow><mi>θ</mi><mo>=</mo><mi mathvariant=\"normal\">arctan</mi><mfrac><msub><mi>A</mi><mi>y</mi></msub><msub><mi>A</mi><mi>x</mi></msub></mfrac></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "A",
+    "módulo del vector."
+   ],
+   [
+    "A<sub>x</sub>, A<sub>y</sub>",
+    "componentes rectangulares."
+   ],
+   [
+    "θ",
+    "ángulo respecto al eje x positivo; en los cuadrantes II y III se suma 180° al resultado de la calculadora."
+   ]
+  ]
+ },
+ {
+  "id": "f1-resultante-de-dos-vectores-l",
+  "subject": "fisica",
+  "cat": "Tema 1 · Fundamentos de",
+  "name": "Resultante de dos vectores (ley de cosenos)",
+  "short": "",
+  "icon": "zap",
+  "plain": "R = √(A² + B² + 2 · A · B · cos θ)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>R</mi><mo>=</mo><msqrt><mrow><msup><mi>A</mi><mn>2</mn></msup><mo>+</mo><msup><mi>B</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mi>A</mi><mo>⋅</mo><mi>B</mi><mo>⋅</mo><mi mathvariant=\"normal\">cos</mi><mi>θ</mi></mrow></msqrt></mrow></math>",
+  "donde": [
+   [
+    "R",
+    "módulo del vector resultante."
+   ],
+   [
+    "A, B",
+    "módulos de los dos vectores."
+   ],
+   [
+    "θ",
+    "ángulo entre A y B cuando se colocan con el mismo origen."
+   ]
+  ]
+ },
+ {
+  "id": "f1-velocidad-media",
+  "subject": "fisica",
+  "cat": "Tema 2 · Cinemática",
+  "name": "Velocidad media",
+  "short": "",
+  "icon": "zap",
+  "plain": "v = Δx/Δt",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>v</mi><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>x</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "v",
+    "velocidad media, en m/s."
+   ],
+   [
+    "Δx",
+    "desplazamiento (posición final − posición inicial), en m."
+   ],
+   [
+    "Δt",
+    "intervalo de tiempo, en s."
+   ]
+  ]
+ },
+ {
+  "id": "f1-aceleracion-media",
+  "subject": "fisica",
+  "cat": "Tema 2 · Cinemática",
+  "name": "Aceleración media",
+  "short": "",
+  "icon": "zap",
+  "plain": "a = Δv/Δt = (v_f - vᵢ)/Δt",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>a</mi><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>v</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mi>f</mi></msub><mo>−</mo><msub><mi>v</mi><mi>i</mi></msub></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "a",
+    "aceleración media, en m/s²."
+   ],
+   [
+    "v<sub>f</sub>, v<sub>i</sub>",
+    "velocidades final e inicial, en m/s."
+   ],
+   [
+    "Δt",
+    "intervalo de tiempo, en s."
+   ]
+  ]
+ },
+ {
+  "id": "f1-mruv-velocidad-en-funcion-de",
+  "subject": "fisica",
+  "cat": "Tema 2 · Cinemática",
+  "name": "MRUV: velocidad en función del tiempo",
+  "short": "",
+  "icon": "zap",
+  "plain": "v = v₀ + a · t",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>v</mi><mo>=</mo><msub><mi>v</mi><mn>0</mn></msub><mo>+</mo><mi>a</mi><mo>⋅</mo><mi>t</mi></mrow></math>",
+  "donde": [
+   [
+    "v",
+    "velocidad en el instante t, en m/s."
+   ],
+   [
+    "v<sub>0</sub>",
+    "velocidad inicial, en m/s."
+   ],
+   [
+    "a",
+    "aceleración constante, en m/s². Si a = 0 el movimiento es MRU."
+   ],
+   [
+    "t",
+    "tiempo transcurrido, en s."
+   ]
+  ]
+ },
+ {
+  "id": "f1-mruv-posicion-en-funcion-del",
+  "subject": "fisica",
+  "cat": "Tema 2 · Cinemática",
+  "name": "MRUV: posición en función del tiempo",
+  "short": "",
+  "icon": "zap",
+  "plain": "x = x₀ + v₀ · t + 1/2 · a · t²",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>x</mi><mo>=</mo><msub><mi>x</mi><mn>0</mn></msub><mo>+</mo><msub><mi>v</mi><mn>0</mn></msub><mo>⋅</mo><mi>t</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>⋅</mo><mi>a</mi><mo>⋅</mo><msup><mi>t</mi><mn>2</mn></msup></mrow></math>",
+  "donde": [
+   [
+    "x",
+    "posición en el instante t, en m."
+   ],
+   [
+    "x<sub>0</sub>",
+    "posición inicial, en m."
+   ],
+   [
+    "v<sub>0</sub>",
+    "velocidad inicial, en m/s."
+   ],
+   [
+    "a",
+    "aceleración constante, en m/s²."
+   ],
+   [
+    "t",
+    "tiempo, en s."
+   ]
+  ]
+ },
+ {
+  "id": "f1-mruv-velocidad-sin-conocer-e",
+  "subject": "fisica",
+  "cat": "Tema 2 · Cinemática",
+  "name": "MRUV: velocidad sin conocer el tiempo",
+  "short": "",
+  "icon": "zap",
+  "plain": "v² = v₀² + 2 · a · Δx",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><msup><msub><mi>v</mi><mn>0</mn></msub><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mi>a</mi><mo>⋅</mo><mi>Δ</mi><mi>x</mi></mrow></math>",
+  "donde": [
+   [
+    "v, v<sub>0</sub>",
+    "velocidades final e inicial, en m/s."
+   ],
+   [
+    "a",
+    "aceleración constante, en m/s²."
+   ],
+   [
+    "Δx",
+    "desplazamiento, en m. En caída libre, a = g y Δx es la altura recorrida."
+   ]
+  ]
+ },
+ {
+  "id": "f1-alcance-en-movimiento-parabo",
+  "subject": "fisica",
+  "cat": "Tema 2 · Cinemática",
+  "name": "Alcance en movimiento parabólico",
+  "short": "",
+  "icon": "zap",
+  "plain": "R = (v₀² · sen(2θ))/g",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>R</mi><mo>=</mo><mfrac><mrow><msup><msub><mi>v</mi><mn>0</mn></msub><mn>2</mn></msup><mo>⋅</mo><mi mathvariant=\"normal\">sen</mi><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>θ</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow><mi>g</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "R",
+    "alcance horizontal, en m."
+   ],
+   [
+    "v<sub>0</sub>",
+    "rapidez de lanzamiento, en m/s."
+   ],
+   [
+    "θ",
+    "ángulo de lanzamiento sobre la horizontal."
+   ],
+   [
+    "g",
+    "gravedad, 9,8 m/s²."
+   ],
+   [
+    "Condición",
+    "válida si se lanza y cae al mismo nivel y sin resistencia del aire."
+   ]
+  ]
+ },
+ {
+  "id": "f1-aceleracion-centripeta-mcu",
+  "subject": "fisica",
+  "cat": "Tema 2 · Cinemática",
+  "name": "Aceleración centrípeta (MCU)",
+  "short": "",
+  "icon": "zap",
+  "plain": "a_c = (v²)/r",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>a</mi><mi>c</mi></msub><mo>=</mo><mfrac><msup><mi>v</mi><mn>2</mn></msup><mi>r</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "a<sub>c</sub>",
+    "aceleración dirigida hacia el centro, en m/s²."
+   ],
+   [
+    "v",
+    "rapidez tangencial, en m/s."
+   ],
+   [
+    "r",
+    "radio de la circunferencia, en m. También a_c = ω² · r."
+   ]
+  ]
+ },
+ {
+  "id": "f1-peso-de-un-cuerpo",
+  "subject": "fisica",
+  "cat": "Tema 3 · Dinámica",
+  "name": "Peso de un cuerpo",
+  "short": "",
+  "icon": "zap",
+  "plain": "W = m · g",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>W</mi><mo>=</mo><mi>m</mi><mo>⋅</mo><mi>g</mi></mrow></math>",
+  "donde": [
+   [
+    "W",
+    "peso, en N."
+   ],
+   [
+    "m",
+    "masa, en kg."
+   ],
+   [
+    "g",
+    "gravedad, 9,8 m/s² (valor estándar 9,80665)."
+   ]
+  ]
+ },
+ {
+  "id": "f1-segunda-ley-de-newton",
+  "subject": "fisica",
+  "cat": "Tema 3 · Dinámica",
+  "name": "Segunda ley de Newton",
+  "short": "",
+  "icon": "zap",
+  "plain": "a = (Σ F)/m",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>a</mi><mo>=</mo><mfrac><mrow><mi>Σ</mi><mi>F</mi></mrow><mi>m</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "a",
+    "aceleración, en m/s²."
+   ],
+   [
+    "ΣF",
+    "fuerza neta sobre el cuerpo, en N (suma vectorial)."
+   ],
+   [
+    "m",
+    "masa, en kg."
+   ]
+  ]
+ },
+ {
+  "id": "f1-fuerza-de-friccion",
+  "subject": "fisica",
+  "cat": "Tema 3 · Dinámica",
+  "name": "Fuerza de fricción",
+  "short": "",
+  "icon": "zap",
+  "plain": "f = μ · N",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>f</mi><mo>=</mo><mi>μ</mi><mo>⋅</mo><mi>N</mi></mrow></math>",
+  "donde": [
+   [
+    "f",
+    "fuerza de fricción, en N."
+   ],
+   [
+    "μ",
+    "coeficiente de fricción (adimensional): μs para la fricción estática máxima y μk para la cinética."
+   ],
+   [
+    "N",
+    "fuerza normal, en N."
+   ]
+  ]
+ },
+ {
+  "id": "f1-ley-de-hooke",
+  "subject": "fisica",
+  "cat": "Tema 3 · Dinámica",
+  "name": "Ley de Hooke",
+  "short": "",
+  "icon": "zap",
+  "plain": "F = - k · x",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>F</mi><mo>=</mo><mo>−</mo><mi>k</mi><mo>⋅</mo><mi>x</mi></mrow></math>",
+  "donde": [
+   [
+    "F",
+    "fuerza elástica restauradora, en N; el signo menos indica que se opone a la deformación."
+   ],
+   [
+    "k",
+    "constante elástica del resorte, en N/m."
+   ],
+   [
+    "x",
+    "deformación respecto a la longitud natural, en m."
+   ]
+  ]
+ },
+ {
+  "id": "f1-bloque-en-un-plano-inclinado",
+  "subject": "fisica",
+  "cat": "Tema 3 · Dinámica",
+  "name": "Bloque en un plano inclinado con fricción",
+  "short": "",
+  "icon": "zap",
+  "plain": "a = g · (sen θ - μₖ · cos θ)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>a</mi><mo>=</mo><mi>g</mi><mo>⋅</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi mathvariant=\"normal\">sen</mi><mi>θ</mi><mo>−</mo><msub><mi>μ</mi><mi>k</mi></msub><mo>⋅</mo><mi mathvariant=\"normal\">cos</mi><mi>θ</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow></math>",
+  "donde": [
+   [
+    "a",
+    "aceleración del bloque al deslizar hacia abajo, en m/s²."
+   ],
+   [
+    "g",
+    "gravedad, 9,8 m/s²."
+   ],
+   [
+    "θ",
+    "ángulo de inclinación del plano."
+   ],
+   [
+    "μ<sub>k</sub>",
+    "coeficiente de fricción cinética."
+   ]
+  ]
+ },
+ {
+  "id": "f1-momento-de-una-fuerza-torque",
+  "subject": "fisica",
+  "cat": "Tema 4 · Estática y",
+  "name": "Momento de una fuerza (torque)",
+  "short": "",
+  "icon": "zap",
+  "plain": "τ = F · d_⊥",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>τ</mi><mo>=</mo><mi>F</mi><mo>⋅</mo><msub><mi>d</mi><mi>⊥</mi></msub></mrow></math>",
+  "donde": [
+   [
+    "τ",
+    "torque o momento, en N·m."
+   ],
+   [
+    "F",
+    "fuerza aplicada, en N."
+   ],
+   [
+    "d⊥",
+    "brazo de palanca: distancia perpendicular del eje a la línea de acción de la fuerza, en m. Equilibrio de rotación: Στ = 0."
+   ]
+  ]
+ },
+ {
+  "id": "f1-centro-de-gravedad-de-un-sis",
+  "subject": "fisica",
+  "cat": "Tema 4 · Estática y",
+  "name": "Centro de gravedad de un sistema",
+  "short": "",
+  "icon": "zap",
+  "plain": "x_cg = (Σ(mᵢ · xᵢ))/(Σ mᵢ)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>x</mi><mrow><mi>c</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>Σ</mi><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><msub><mi>m</mi><mi>i</mi></msub><mo>⋅</mo><msub><mi>x</mi><mi>i</mi></msub><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow><mrow><mi>Σ</mi><msub><mi>m</mi><mi>i</mi></msub></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "x<sub>cg</sub>",
+    "posición del centro de gravedad, en m."
+   ],
+   [
+    "m<sub>i</sub>",
+    "masa de cada parte, en kg."
+   ],
+   [
+    "x<sub>i</sub>",
+    "posición de cada parte, en m. Igual para la coordenada y."
+   ]
+  ]
+ },
+ {
+  "id": "f1-trabajo-mecanico",
+  "subject": "fisica",
+  "cat": "Tema 5 · Trabajo, energía y",
+  "name": "Trabajo mecánico",
+  "short": "",
+  "icon": "zap",
+  "plain": "W = F · d · cos θ",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>W</mi><mo>=</mo><mi>F</mi><mo>⋅</mo><mi>d</mi><mo>⋅</mo><mi mathvariant=\"normal\">cos</mi><mi>θ</mi></mrow></math>",
+  "donde": [
+   [
+    "W",
+    "trabajo, en J (1 J = 1 N·m)."
+   ],
+   [
+    "F",
+    "fuerza constante, en N."
+   ],
+   [
+    "d",
+    "desplazamiento, en m."
+   ],
+   [
+    "θ",
+    "ángulo entre la fuerza y el desplazamiento."
+   ]
+  ]
+ },
+ {
+  "id": "f1-energia-cinetica",
+  "subject": "fisica",
+  "cat": "Tema 5 · Trabajo, energía y",
+  "name": "Energía cinética",
+  "short": "",
+  "icon": "zap",
+  "plain": "K = 1/2 · m · v²",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>K</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>⋅</mo><mi>m</mi><mo>⋅</mo><msup><mi>v</mi><mn>2</mn></msup></mrow></math>",
+  "donde": [
+   [
+    "K",
+    "energía cinética, en J."
+   ],
+   [
+    "m",
+    "masa, en kg."
+   ],
+   [
+    "v",
+    "rapidez, en m/s."
+   ]
+  ]
+ },
+ {
+  "id": "f1-energia-potencial-gravitator",
+  "subject": "fisica",
+  "cat": "Tema 5 · Trabajo, energía y",
+  "name": "Energía potencial gravitatoria",
+  "short": "",
+  "icon": "zap",
+  "plain": "U = m · g · h",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>U</mi><mo>=</mo><mi>m</mi><mo>⋅</mo><mi>g</mi><mo>⋅</mo><mi>h</mi></mrow></math>",
+  "donde": [
+   [
+    "U",
+    "energía potencial, en J."
+   ],
+   [
+    "m",
+    "masa, en kg."
+   ],
+   [
+    "g",
+    "gravedad, 9,8 m/s²."
+   ],
+   [
+    "h",
+    "altura sobre el nivel de referencia, en m."
+   ]
+  ]
+ },
+ {
+  "id": "f1-potencia-mecanica",
+  "subject": "fisica",
+  "cat": "Tema 5 · Trabajo, energía y",
+  "name": "Potencia mecánica",
+  "short": "",
+  "icon": "zap",
+  "plain": "P = W/t",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>P</mi><mo>=</mo><mfrac><mi>W</mi><mi>t</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "P",
+    "potencia, en W (1 W = 1 J/s)."
+   ],
+   [
+    "W",
+    "trabajo realizado, en J."
+   ],
+   [
+    "t",
+    "tiempo empleado, en s."
+   ]
+  ]
+ },
+ {
+  "id": "f1-rendimiento-o-eficiencia",
+  "subject": "fisica",
+  "cat": "Tema 5 · Trabajo, energía y",
+  "name": "Rendimiento o eficiencia",
+  "short": "",
+  "icon": "zap",
+  "plain": "η = (P_útil)/(P_entrada) · 100 %",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>η</mi><mo>=</mo><mfrac><msub><mi>P</mi><mrow><mi>ú</mi><mi>t</mi><mi>i</mi><mi>l</mi></mrow></msub><msub><mi>P</mi><mrow><mi>e</mi><mi>n</mi><mi>t</mi><mi>r</mi><mi>a</mi><mi>d</mi><mi>a</mi></mrow></msub></mfrac><mo>⋅</mo><mn>100</mn><mi>%</mi></mrow></math>",
+  "donde": [
+   [
+    "η",
+    "rendimiento, en %; siempre menor que 100 % en máquinas reales."
+   ],
+   [
+    "P<sub>útil</sub>",
+    "potencia aprovechada, en W."
+   ],
+   [
+    "P<sub>entrada</sub>",
+    "potencia suministrada, en W."
+   ]
+  ]
+ },
+ {
+  "id": "f1-impulso-y-cantidad-de-movimi",
+  "subject": "fisica",
+  "cat": "Tema 6 · Cantidad de",
+  "name": "Impulso y cantidad de movimiento (fuerza media)",
+  "short": "",
+  "icon": "zap",
+  "plain": "F = (m · (v_f - vᵢ))/Δt",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mi>m</mi><mo>⋅</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><msub><mi>v</mi><mi>f</mi></msub><mo>−</mo><msub><mi>v</mi><mi>i</mi></msub><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "F",
+    "fuerza media durante el choque o impacto, en N."
+   ],
+   [
+    "m",
+    "masa, en kg."
+   ],
+   [
+    "v<sub>f</sub>, v<sub>i</sub>",
+    "velocidades final e inicial, en m/s."
+   ],
+   [
+    "Δt",
+    "duración del contacto, en s. El impulso es J = F · Δt = Δp."
+   ]
+  ]
+ },
+ {
+  "id": "f1-choque-perfectamente-inelast",
+  "subject": "fisica",
+  "cat": "Tema 6 · Cantidad de",
+  "name": "Choque perfectamente inelástico",
+  "short": "",
+  "icon": "zap",
+  "plain": "v_f = (m₁ · v₁ + m₂ · v₂)/(m₁ + m₂)",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>v</mi><mi>f</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>m</mi><mn>1</mn></msub><mo>⋅</mo><msub><mi>v</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub><mo>⋅</mo><msub><mi>v</mi><mn>2</mn></msub></mrow><mrow><msub><mi>m</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub></mrow></mfrac></mrow></math>",
+  "donde": [
+   [
+    "v<sub>f</sub>",
+    "velocidad final de los dos cuerpos unidos, en m/s."
+   ],
+   [
+    "m<sub>1</sub>, m<sub>2</sub>",
+    "masas de los cuerpos, en kg."
+   ],
+   [
+    "v<sub>1</sub>, v<sub>2</sub>",
+    "velocidades antes del choque, en m/s (con su signo)."
+   ]
+  ]
+ },
+ {
+  "id": "f1-densidad",
+  "subject": "fisica",
+  "cat": "Tema 7 · Mecánica de fluidos",
+  "name": "Densidad",
+  "short": "",
+  "icon": "zap",
+  "plain": "ρ = m/V",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>ρ</mi><mo>=</mo><mfrac><mi>m</mi><mi>V</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "ρ",
+    "densidad, en kg/m³ (agua ≈ 1000 kg/m³)."
+   ],
+   [
+    "m",
+    "masa, en kg."
+   ],
+   [
+    "V",
+    "volumen, en m³."
+   ]
+  ]
+ },
+ {
+  "id": "f1-presion",
+  "subject": "fisica",
+  "cat": "Tema 7 · Mecánica de fluidos",
+  "name": "Presión",
+  "short": "",
+  "icon": "zap",
+  "plain": "P = F/A",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>P</mi><mo>=</mo><mfrac><mi>F</mi><mi>A</mi></mfrac></mrow></math>",
+  "donde": [
+   [
+    "P",
+    "presión, en Pa (1 Pa = 1 N/m²)."
+   ],
+   [
+    "F",
+    "fuerza perpendicular a la superficie, en N."
+   ],
+   [
+    "A",
+    "área de la superficie, en m²."
+   ]
+  ]
+ },
+ {
+  "id": "f1-presion-hidrostatica",
+  "subject": "fisica",
+  "cat": "Tema 7 · Mecánica de fluidos",
+  "name": "Presión hidrostática",
+  "short": "",
+  "icon": "zap",
+  "plain": "P = P₀ + ρ · g · h",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>P</mi><mo>=</mo><msub><mi>P</mi><mn>0</mn></msub><mo>+</mo><mi>ρ</mi><mo>⋅</mo><mi>g</mi><mo>⋅</mo><mi>h</mi></mrow></math>",
+  "donde": [
+   [
+    "P",
+    "presión a la profundidad h, en Pa."
+   ],
+   [
+    "P<sub>0</sub>",
+    "presión en la superficie del fluido (atmosférica si está abierto), en Pa."
+   ],
+   [
+    "ρ",
+    "densidad del fluido, en kg/m³."
+   ],
+   [
+    "g",
+    "gravedad, 9,8 m/s²."
+   ],
+   [
+    "h",
+    "profundidad, en m."
+   ]
+  ]
+ },
+ {
+  "id": "f1-principio-de-arquimedes-empu",
+  "subject": "fisica",
+  "cat": "Tema 7 · Mecánica de fluidos",
+  "name": "Principio de Arquímedes (empuje)",
+  "short": "",
+  "icon": "zap",
+  "plain": "E = ρ_fluido · g · V_sumergido",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>E</mi><mo>=</mo><msub><mi>ρ</mi><mrow><mi>f</mi><mi>l</mi><mi>u</mi><mi>i</mi><mi>d</mi><mi>o</mi></mrow></msub><mo>⋅</mo><mi>g</mi><mo>⋅</mo><msub><mi>V</mi><mrow><mi>s</mi><mi>u</mi><mi>m</mi><mi>e</mi><mi>r</mi><mi>g</mi><mi>i</mi><mi>d</mi><mi>o</mi></mrow></msub></mrow></math>",
+  "donde": [
+   [
+    "E",
+    "empuje, en N."
+   ],
+   [
+    "ρ<sub>fluido</sub>",
+    "densidad del fluido, en kg/m³."
+   ],
+   [
+    "g",
+    "gravedad, 9,8 m/s²."
+   ],
+   [
+    "V<sub>sumergido</sub>",
+    "volumen del cuerpo dentro del fluido, en m³."
+   ]
+  ]
+ },
+ {
+  "id": "f1-caudal-y-ecuacion-de-continu",
+  "subject": "fisica",
+  "cat": "Tema 7 · Mecánica de fluidos",
+  "name": "Caudal y ecuación de continuidad",
+  "short": "",
+  "icon": "zap",
+  "plain": "Q = A · v ; A₁ · v₁ = A₂ · v₂",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtable columnalign=\"left\"><mtr><mtd><mrow><mi>Q</mi><mo>=</mo><mi>A</mi><mo>⋅</mo><mi>v</mi></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>A</mi><mn>1</mn></msub><mo>⋅</mo><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><msub><mi>A</mi><mn>2</mn></msub><mo>⋅</mo><msub><mi>v</mi><mn>2</mn></msub></mrow></mtd></mtr></mtable></math>",
+  "donde": [
+   [
+    "Q",
+    "caudal, en m³/s (1 L/s = 0,001 m³/s)."
+   ],
+   [
+    "A",
+    "área de la sección de la tubería, en m²."
+   ],
+   [
+    "v",
+    "velocidad media del fluido, en m/s."
+   ],
+   [
+    "Condición",
+    "fluido incompresible y flujo estacionario."
+   ]
+  ]
+ },
+ {
+  "id": "f1-ecuacion-de-bernoulli",
+  "subject": "fisica",
+  "cat": "Tema 7 · Mecánica de fluidos",
+  "name": "Ecuación de Bernoulli",
+  "short": "",
+  "icon": "zap",
+  "plain": "P + 1/2 · ρ · v² + ρ · g · h = constan te",
+  "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>P</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>⋅</mo><mi>ρ</mi><mo>⋅</mo><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><mi>ρ</mi><mo>⋅</mo><mi>g</mi><mo>⋅</mo><mi>h</mi><mo>=</mo><mi>c</mi><mi>o</mi><mi>n</mi><mi>s</mi><mi mathvariant=\"normal\">tan</mi><mi>t</mi><mi>e</mi></mrow></math>",
+  "donde": [
+   [
+    "P",
+    "presión del fluido, en Pa."
+   ],
+   [
+    "ρ",
+    "densidad, en kg/m³."
+   ],
+   [
+    "v",
+    "velocidad del fluido, en m/s."
+   ],
+   [
+    "h",
+    "altura respecto a un nivel de referencia, en m."
+   ],
+   [
+    "Condición",
+    "fluido ideal (sin viscosidad), incompresible, flujo estacionario y sin bombas ni pérdidas."
+   ]
   ]
  },
  {
