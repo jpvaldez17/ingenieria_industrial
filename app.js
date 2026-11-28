@@ -30,8 +30,8 @@ const toggle=(a,k)=>{const i=a.indexOf(k);i<0?a.push(k):a.splice(i,1)};
 /* Fórmulas (MathML), uniformes en toda la app:
    - «entrada», «max», «rms», «eq»… pasan a letras normales (el CSS las hace subíndice chico)
    - el signo × se dibuja como punto · y todos los signos (+ − · ÷ = ± ≤ ≥ ≈ ≠) llevan la clase mo-r (rojo) */
-const normMath=h=>h.replace(/<mtext mathvariant="normal">([^<]*)<\/mtext>/g,'<mi mathvariant="normal">$1</mi>').replace(/<mo>([A-Za-zÁ-ÿ]{2,})<\/mo>(?=<\/msub>)/g,'<mi mathvariant="normal">$1</mi>');
-const tintMath=h=>h.replace(/<mo(\s[^>]*)?>([^<]*)<\/mo>/g,(m,at,t)=>{if(at&&/class=/.test(at))return m;const s=t.trim(),c=/^[=+−\-×÷·⋅*±\/≤≥≈≠]$/.test(s)?'mo-r':/^[()\[\]]$/.test(s)?'mo-b':'';return c?`<mo${at||''} class="${c}">${/^[×⋅*]$/.test(s)?'·':t}</mo>`:m});
+const normMath=h=>h.replace(/<mtext mathvariant="normal">([^<]*)<\/mtext>/g,'<mi mathvariant="normal">$1</mi>').replace(/<mo>([A-Za-zÁ-ÿ]{2,})<\/mo>(?=<\/msub>)/g,'<mi mathvariant="normal">$1</mi>').replace(/(<mo[^>]*form="prefix"[^>]*>[^<]*<\/mo>)?<mspace width="0\.167em"><\/mspace>(?!<mi>%<\/mi>)/g,(m,p)=>p?m:'<mo class="mo-r">·</mo>').replace(/<mi>(sin|cos|tan|log|ln|asin|acos|atan)<\/mi>/g,'<mi class="mo-b">$1</mi>');
+const tintMath=h=>h.replace(/<mo(\s[^>]*)?>([^<]*)<\/mo>/g,(m,at,t)=>{if(at&&/class=/.test(at))return m;const s=t.trim(),c=/^[=+−\-×÷·⋅*±\/≤≥≈≠]$/.test(s)?'mo-r':/^([()\[\]]|sen|sin|cos|tan|tg|cot|sec|csc|log|ln|arcsen|arccos|arctan|asin|acos|atan)$/.test(s)?'mo-b':'';return c?`<mo${at||''} class="${c}">${/^[×⋅*]$/.test(s)?'·':t}</mo>`:m});
 const fixM=h=>h.replace(/<math[\s\S]*?<\/math>/g,m=>tintMath(normMath(m))).replace(/([xy])\u0304/g,'<span class="xb">$1\u0304</span>');
 /* Materia actual (se elige en Mi carrera) */
 const curId=()=>S.cur&&SUBJ()[S.cur]?S.cur:D.career.current;
