@@ -828,4 +828,4 @@ math mfrac>mfrac{color:var(--rojo)}
 .fm2 math,.fm math,.af-pv math{color:#000;font-weight:700;font-family:var(--formula)}
 
 /* v61: funciones (sen, cos, tan, log…) en azul y más chicas */
-math .mo-f{color:#1f5fd1;font-size:.78em}
+math .mo-f{color:#1f5fd1;font-size:.6em}
