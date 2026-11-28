@@ -381,7 +381,7 @@ document.addEventListener('click',async e=>{
  else if(a=='setst'){S.est[d.k]=d.v;kvSet('est',S.est);[...b.parentNode.querySelectorAll('.stb')].forEach(x=>x.classList.toggle('on',x==b));b.closest('.srow').dataset.e=d.v;refreshAvg()}
  else if(a=='nsave')notaSave(d.k);
  else if(a=='ncancel')notaCancel(d.k);
- else if(a=='conv'){toast('Tabla de conversiones: próximamente')}
+ else if(a=='conv')convOpen();
  else if(a=='setsel'){if(e.target.closest('a,input,button'))return;const t=Date.now();if(TAP.k==d.k&&t-TAP.t<500){TAP={k:null,t:0};location.hash='#/materia/'+d.k}else{TAP={k:d.k,t};SEL=d.k;render()}}
  else if(a=='gpt'){toast(`${SUBJ()[d.k].name}: ${fp(+d.v)}`)}
  else if(a=='setcur'){S.cur=d.k;SEL=d.k;kvSet('cur',S.cur);S.curh=[d.k,...(S.curh||[]).filter(x=>x!==d.k)];kvSet('curh',S.curh);render()}
@@ -1028,3 +1028,93 @@ document.addEventListener('change',e=>{const t=e.target;if(!t)return;
   if(pv&&pi){if(f.length==1&&/^image\//.test(f[0].type||'')){PVU=URL.createObjectURL(f[0]);pi.src=PVU;pv.hidden=false}else pv.hidden=true}
   if(t.id=='fi'&&nm&&f.length!=1)nm.value=''}
  else if(t.id=='fs'){ensureSub(t.value).then(()=>{const l=document.getElementById('fus');if(l)l.innerHTML=unitOpts(t.value)})}});
+
+/* ===== Conversiones (v94): ventana grande con convertidor rápido y tablas. Los datos viven en conversiones.json (se carga solo al abrir) ===== */
+let CND=null,CNP=null;
+const CN={tab:'c',cat:'long',sel:{},val:'1',dk:false,dec:'.',cp:'',ld:false};
+const CNT={'°C>K':'K = °C + 273,15','K>°C':'°C = K − 273,15','°C>°F':'°F = (9/5)·°C + 32','°F>°C':'°C = (5/9)·(°F − 32)','°F>K':'K = (5/9)·(°F − 32) + 273,15','K>°F':'°F = (9/5)·(K − 273,15) + 32','°F>°R':'°R = °F + 459,67','°R>°F':'°F = °R − 459,67','K>°R':'°R = 1,8·K','°R>K':'K = °R / 1,8','°C>°R':'°R = 1,8·(°C + 273,15)','°R>°C':'°C = °R / 1,8 − 273,15'};
+const cnLoad=()=>CND?Promise.resolve(CND):(CNP||(CNP=fetch('conversiones.json').then(r=>{if(!r.ok)throw new Error('http');return r.json()}).then(j=>(CND=j)).catch(e=>{CNP=null;throw e})));
+const cnCat=()=>CND.cats.find(c=>c.id==CN.cat)||CND.cats[0];
+const cnSel=c=>{let s=CN.sel[c.id];if(!s||!c.u.some(u=>u[0]==s[0])||!c.u.some(u=>u[0]==s[1]))s=CN.sel[c.id]=[c.d[0],c.d[1]];return s};
+const cnU=(c,s)=>c.u.find(u=>u[0]==s)||c.u[0];
+const cnKv=k=>Promise.race([kvGet(k).catch(()=>undefined),new Promise(r=>setTimeout(()=>r(undefined),800))]);
+const cnSave=()=>{try{kvSet('conv',{cat:CN.cat,sel:CN.sel}).catch(()=>{})}catch(e){}};
+function cnRich(t){t=esc(t);let o='',i=0;
+ while(i<t.length){const c=t[i];
+  if(c=='^'){i++;let s='';if(t[i]=='('){let d=0,j=i;for(;j<t.length;j++){if(t[j]=='(')d++;else if(t[j]==')'){d--;if(!d)break}}s=t.slice(i+1,j);i=j+1}else{const m=/^[−-]?\d+/.exec(t.slice(i));if(m){s=m[0];i+=s.length}else{o+='^';continue}}o+='<sup>'+s+'</sup>'}
+  else if(c=='_'){i++;const m=/^[A-Za-z0-9]+/.exec(t.slice(i));if(m){o+='<sub>'+m[0]+'</sub>';i+=m[0].length}else o+='_'}
+  else{o+=c;i++}}
+ return o}
+function cnParse(t){t=String(t).trim().replace(/[\s\u2009\u202f]/g,'').replace(/−/g,'-');if(!t)return NaN;
+ if(t.includes(',')&&!t.includes('.'))t=t.replace(',','.');else t=t.replace(/,/g,'');
+ return /^[-+]?(\d+\.?\d*|\.\d+)(e[-+]?\d+)?$/i.test(t)?parseFloat(t):NaN}
+/* devuelve [html, texto para copiar] con 7 cifras significativas; notación científica si es muy grande o pequeño */
+function cnFmt(x){if(!isFinite(x))return['—','—'];if(x===0)return['0','0'];const d=CN.dec,a=Math.abs(x);
+ if(a>=1e9||a<1e-4){const[m,e]=x.toExponential(6).split('e'),mm=String(parseFloat(m)).replace('.',d),ex=parseInt(e,10);return[`${mm}×10<sup>${ex<0?'−'+(-ex):ex}</sup>`,`${mm}E${ex}`]}
+ const s=String(Number(x.toPrecision(7))),neg=s[0]=='-',p=s.replace('-','').split('.'),i=p[0],f=p[1],g=i.length>=5?i.replace(/\B(?=(\d{3})+(?!\d))/g,'\u2009'):i;
+ return[(neg?'−':'')+g+(f?d+f:''),(neg?'-':'')+i+(f?d+f:'')]}
+const cnK=(s,x)=>s=='K'?x:s=='°C'?x+273.15:s=='°F'?(x-32)*5/9+273.15:x/1.8;
+const cnFromK=(s,k)=>s=='K'?k:s=='°C'?k-273.15:s=='°F'?(k-273.15)*9/5+32:k*1.8;
+const cnConv=(c,fu,tu,x)=>c.tmp?cnFromK(tu[0],cnK(fu[0],x)):x*fu[2]/tu[2];
+function cnOp(c,fu,tu,x,y){if(fu[0]==tu[0])return 'Es la misma unidad.';
+ if(c.tmp)return esc(CNT[fu[0]+'>'+tu[0]]||'');
+ return `${cnFmt(x)[0]} ${esc(fu[0])} × ${cnFmt(fu[2]/tu[2])[0]} = ${cnFmt(y)[0]} ${esc(tu[0])}`}
+function cnRes(){const R=$('#cnR');if(!R||!CND)return;const c=cnCat(),s=cnSel(c),fu=cnU(c,s[0]),tu=cnU(c,s[1]),x=cnParse(CN.val);
+ if(isNaN(x)){R.innerHTML=`<p class="cn-err">${CN.val.trim()?'Escribe solo números (ej. 12 o 1,5).':'Escribe un valor para convertir.'}</p>`;CN.cp='';cnAll(c,fu,NaN);return}
+ if(c.tmp&&cnK(fu[0],x)<0){R.innerHTML='<p class="cn-err">Ese valor está por debajo del cero absoluto.</p>';CN.cp='';cnAll(c,fu,NaN);return}
+ const y=cnConv(c,fu,tu,x),f=cnFmt(y);CN.cp=f[1];
+ R.innerHTML=`<div class="cn-rt"><div class="cn-big"><span class="cn-n">${f[0]}</span><span class="cn-u">${esc(tu[0])}</span></div><button class="cn-cp" data-nk="copy" aria-label="Copiar resultado">Copiar</button></div><div class="cn-op">${cnOp(c,fu,tu,x,y)}</div>`;cnAll(c,fu,x)}
+function cnAll(c,fu,x){const A=$('#cnA');if(!A)return;const t=cnSel(c)[1];
+ A.innerHTML=c.u.filter(u=>u[0]!=fu[0]).map(u=>{const bad=isNaN(x)||(c.tmp&&cnK(fu[0],x)<0);return`<button data-nk="to:${esc(u[0])}" class="${u[0]==t?'on':''}"><span>${esc(u[1])}</span><b>${bad?'—':cnFmt(cnConv(c,fu,u,x))[0]} ${esc(u[0])}</b></button>`}).join('')}
+const cnOpts=(c,v)=>c.u.map(u=>`<option value="${esc(u[0])}"${u[0]==v?' selected':''}>${esc(u[0])} · ${esc(u[1])}</option>`).join('');
+function cnSecs(L,cp){return `<label class="cn-s"><input id="cnQ" type="search" placeholder="${cp?'Buscar: Avogadro, pH, Nernst…':'Buscar: pie, galón, psi…'}" autocomplete="off" aria-label="Buscar"></label><p class="cn-hint">${cp?'Toca una fila para copiar su valor.':'Toca una fila con borde marrón para abrirla en Convertir.'}</p><div id="cnT">${L.map((s,i)=>`<details class="cn-d"${i==0?' open':''}><summary>${esc(s.t)}<i>${s.rows.length}</i></summary>${s.rows.map(r=>{const q=esc(norm(r[0]+' '+r[1])),in_=`<b>${cnRich(r[0])}</b><span>${cnRich(r[1])}</span>`;
+  return cp?`<button class="cn-r cn-lk" data-q="${q}" data-nk="cp:" data-c="${esc(r[1])}">${in_}</button>`:r[2]?`<button class="cn-r cn-lk" data-q="${q}" data-nk="go:${esc(r[2])}" data-v="${esc(r[1])}">${in_}</button>`:`<div class="cn-r" data-q="${q}">${in_}</div>`}).join('')}</details>`).join('')}</div><p class="cn-hint" id="cnNo" hidden>Sin resultados. Prueba con otra palabra.</p>`}
+function cnFilter(v){const q=norm(String(v).trim()),T=$('#cnT');if(!T)return;let any=false;
+ T.querySelectorAll('details').forEach(d=>{let n=0;d.querySelectorAll('.cn-r').forEach(r=>{const ok=!q||r.dataset.q.includes(q);r.hidden=!ok;if(ok)n++});d.hidden=!n;if(q)d.open=!!n;if(n)any=true});
+ const no=$('#cnNo');if(no)no.hidden=any}
+function cnDraw(top){const B=$('#cnB');if(!B||!CND)return;
+ document.querySelectorAll('#cnw .cn-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.nk=='tab:'+CN.tab));
+ if(CN.tab=='c'){const c=cnCat(),s=cnSel(c);
+  B.innerHTML=`<div class="cn-chips">${CND.cats.map(x=>`<button data-nk="cat:${x.id}" class="${x.id==c.id?'on':''}">${esc(x.n)}</button>`).join('')}</div>
+<label class="cn-l" for="cnV">Valor</label><div class="cn-vr"><input id="cnV" inputmode="decimal" autocomplete="off" value="${esc(CN.val)}"><button class="cn-sg" data-nk="sign" aria-label="Cambiar signo">±</button></div>
+<div class="cn-pair"><label class="cn-l">De<select id="cnF">${cnOpts(c,s[0])}</select></label><button class="cn-sw" data-nk="swap" aria-label="Invertir unidades">⇄</button><label class="cn-l">A<select id="cnT2">${cnOpts(c,s[1])}</select></label></div>
+<div class="cn-res" id="cnR"></div><p class="cn-h">Equivale en las demás unidades</p><div class="cn-all" id="cnA"></div>`;cnRes()}
+ else B.innerHTML=cnSecs(CN.tab=='t'?CND.tablas:CND.const,CN.tab=='k');
+ if(top)B.scrollTop=0}
+function cnCopy(t){if(!t)return;const ok=()=>toast('Copiado'),no=()=>toast('No se pudo copiar');try{navigator.clipboard.writeText(t).then(ok,no)}catch(e){no()}}
+function cnGuess(c,from,txt){for(const p of String(txt||'').split('=')){const m=p.trim().match(/^[\d\s.,×^\-−]+\s*(.+)$/);if(m){const u=c.u.find(u=>u[0]==m[1].trim()&&u[0]!=from);if(u)return u[0]}}return null}
+function cnClick(e){const b=e.target.closest('[data-nk]');if(!b)return;const k=b.dataset.nk,i=k.indexOf(':'),a=i<0?k:k.slice(0,i),v=i<0?'':k.slice(i+1);
+ if(a=='close')convClose();
+ else if(a=='theme'){CN.dk=!CN.dk;try{kvSet('cndk',CN.dk).catch(()=>{})}catch(e){}cnTheme()}
+ else if(a=='tab'){CN.tab=v;cnDraw(true)}
+ else if(a=='cat'){CN.cat=v;cnSave();cnDraw(false)}
+ else if(a=='swap'){const s=cnSel(cnCat());s.reverse();cnSave();$('#cnF').value=s[0];$('#cnT2').value=s[1];cnRes()}
+ else if(a=='to'){const s=cnSel(cnCat());s[1]=v;cnSave();$('#cnT2').value=v;cnRes()}
+ else if(a=='sign'){const t=$('#cnV');let x=t.value.trim();x=x.startsWith('-')||x.startsWith('−')?x.slice(1):'-'+x;t.value=x;CN.val=x;cnRes()}
+ else if(a=='copy')cnCopy(CN.cp);
+ else if(a=='cp')cnCopy(b.dataset.c);
+ else if(a=='go'){const[cid,fs,ts]=v.split('|'),c=CND.cats.find(x=>x.id==cid);if(!c)return;
+  const to=ts&&c.u.some(u=>u[0]==ts)?ts:(cnGuess(c,fs,b.dataset.v)||(c.d[1]!=fs?c.d[1]:c.d[0]));
+  CN.cat=cid;CN.sel[cid]=[fs,to];CN.val='1';CN.tab='c';cnSave();cnDraw(true)}}
+function cnInput(e){const t=e.target;
+ if(t.id=='cnV'){CN.val=t.value;cnRes()}
+ else if(t.id=='cnF'||t.id=='cnT2'){const s=cnSel(cnCat());if(t.id=='cnF')s[0]=t.value;else s[1]=t.value;cnSave();cnRes()}
+ else if(t.id=='cnQ')cnFilter(t.value)}
+function cnTheme(){const P=$('#cnP');if(!P)return;P.classList.toggle('dk',CN.dk);const b=P.querySelector('[data-nk="theme"]');if(b){b.innerHTML=CN.dk?ICO_SUN:ICO_MOON;b.setAttribute('aria-label',CN.dk?'Cambiar a tema claro':'Cambiar a tema oscuro')}}
+function convClose(){const p=$('#cnw');if(p&&!p.hidden){p.hidden=true;document.body.style.overflow='';document.documentElement.classList.remove('sci-lock')}}
+async function convOpen(){let p=$('#cnw');
+ if(!p){p=document.createElement('div');p.id='cnw';p.className='cnw';
+  p.innerHTML=`<div class="cn-bk" data-nk="close"></div><div class="cn-p" id="cnP" role="dialog" aria-label="Conversiones"><div class="cn-hd"><b>Conversiones</b><button data-nk="theme" aria-label="Cambiar a tema oscuro">${ICO_MOON}</button><button class="x" data-nk="close" aria-label="Cerrar">${ICO_X}</button></div><div class="cn-tabs"><button data-nk="tab:c" class="on">Convertir</button><button data-nk="tab:t">Tablas</button><button data-nk="tab:k">Constantes</button></div><div class="cn-b" id="cnB"></div></div>`;
+  p.addEventListener('click',cnClick);p.addEventListener('input',cnInput);p.addEventListener('change',cnInput);
+  p.addEventListener('focusin',e=>{if(e.target.id=='cnV')e.target.select()});
+  document.body.appendChild(p)}
+ p.hidden=false;document.body.style.overflow='hidden';document.documentElement.classList.add('sci-lock');CN.tab='c';cnTheme();
+ $('#cnB').innerHTML='<p class="cn-hint">Cargando…</p>';
+ const[dec,dk,cd,st]=await Promise.all(['dec','cndk','dk','conv'].map(cnKv));
+ CN.dec=dec||'.';
+ if(!CN.ld){CN.ld=true;CN.dk=typeof dk=='boolean'?dk:(typeof cd=='boolean'?cd:false);if(st){if(st.cat)CN.cat=st.cat;if(st.sel&&typeof st.sel=='object')CN.sel=st.sel}}
+ cnTheme();
+ try{await cnLoad();if(!CND.cats.some(c=>c.id==CN.cat))CN.cat='long';cnDraw(true)}
+ catch(e){$('#cnB').innerHTML='<p class="cn-err">No se pudo cargar conversiones.json. Revisa que esté subido al repositorio, junto a index.html.</p>'}}
+addEventListener('hashchange',convClose);
+addEventListener('keydown',e=>{if(e.key=='Escape')convClose()});
