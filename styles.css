@@ -828,7 +828,7 @@ math mfrac>mfrac{color:var(--rojo)}
 .fm2 math,.fm math,.af-pv math{color:#000;font-weight:700;font-family:var(--formula)}
 
 /* v61: funciones (sen, cos, tan, log…) en azul y más chicas */
-math .mo-f{color:#1f5fd1;font-size:.6em}
+math .mo-f{color:#1f5fd1;font-size:.7em}
 
 /* v78: respaldo del avance en una fila (mismo estilo que las pestañas activas de Biblioteca) */
 .bk{margin:6px 0 14px}
@@ -1042,3 +1042,8 @@ h1.up{margin:2px 0 8px}
 .cn-r sup,.cn-r sub,.cn-op sup,.cn-all sup,.cn-n sup{font-size:.7em;line-height:0}
 button.cn-lk{cursor:pointer;box-shadow:inset 3px 0 0 var(--ac)}button.cn-lk:active{background:rgba(176,96,27,.14)}
 #toast{z-index:200}
+
+/* v62: fila superior de la fórmula (Formulario + Editar fórmula) */
+.bkrow{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+button.back.ed{border:0;font-family:inherit;font-size:inherit;cursor:pointer;color:#ff3b3b;padding-left:20px;padding-right:20px}
+.af textarea{width:100%;box-sizing:border-box;font:inherit;padding:10px;border:2px solid #cfd6dc;border-radius:12px;resize:vertical}

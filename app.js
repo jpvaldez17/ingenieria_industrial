@@ -48,7 +48,7 @@ const dotMath=h=>{const T=/<(\/?)([a-z]+)([^>]*)>|([^<]+)/g,root={n:'#',a:'',k:[
   const o=[];g.forEach((x,i)=>{if(i&&x.ok&&g[i-1].ok&&!(x.k[0].n=='mn'))o.push(dot);o.push(...x.k)});e.k=o};
  walk(root);const out=e=>e.t!==undefined?e.t:e.n=='#'?e.k.map(out).join(''):`<${e.n}${e.a}>${e.k.map(out).join('')}</${e.n}>`;return out(root)};
 const normMath=h=>h.replace(/<mtext mathvariant="normal">([^<]*)<\/mtext>/g,'<mi mathvariant="normal">$1</mi>').replace(/<mo>([A-Za-zÁ-ÿ]{2,})<\/mo>(?=<\/msub>)/g,'<mi mathvariant="normal">$1</mi>').replace(/(<mo[^>]*form="prefix"[^>]*>[^<]*<\/mo>)?<mspace width="0\.167em"><\/mspace>(?!<mi>%<\/mi>|<mo[^>]*>\]<\/mo>)/g,(m,p)=>p?m:'<mo class="mo-r">·</mo>').replace(/<(mi|mtext)( mathvariant="normal")?>(sen|sin|cos|tan|tg|cot|sec|csc|log|ln|arcsen|arccos|arctan|asin|acos|atan)<\/\1>/g,'<mi class="mo-f">$3</mi>');
-const tintMath=h=>h.replace(/<mo(\s[^>]*)?>([^<]*)<\/mo>/g,(m,at,t)=>{if(at&&/class=/.test(at))return m;const s=t.trim(),c=/^[=+−\-×÷·⋅*±\/≤≥≈≠]$/.test(s)?'mo-r':/^[()\[\]]$/.test(s)?'mo-b':FNRE.test(s)?'mo-f':'';return c?`<mo${at||''} class="${c}">${/^[×⋅*]$/.test(s)?'·':t}</mo>`:m});
+const tintMath=h=>h.replace(/<mo(\s[^>]*)?>([^<]*)<\/mo>/g,(m,at,t)=>{if(at&&/class=/.test(at))return m;const s=t.trim(),c=/^[=+−\-×÷·⋅*±\/≤≥≈≠]$/.test(s)?'mo-r':/^[()\[\]|∣]$/.test(s)?'mo-b':FNRE.test(s)?'mo-f':'';return c?`<mo${at||''} class="${c}">${/^[×⋅*]$/.test(s)?'·':t}</mo>`:m});
 const fixM=h=>h.replace(/<math[\s\S]*?<\/math>/g,m=>tintMath(dotMath(normMath(m)))).replace(/([xy])\u0304/g,'<span class="xb">$1\u0304</span>');
 /* Materia actual (se elige en Mi carrera) */
 const curId=()=>S.cur&&SUBJ()[S.cur]?S.cur:D.career.current;
@@ -207,9 +207,9 @@ function calc(id){
  const f=D.formulas.find(x=>x.id==id);if(!f)return nf();const s=SUBJ()[f.subject];
  const fx=f.mathml?`<div class="fx">${mx({mathml:tintMath(f.mathml)})}</div>`:`<div class="fx"><code>${f.tex}</code></div>`;
  const dd=f.donde?(f.donde.length?`<ul class="dd">${f.donde.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ul>`:''):`<h3>Variables</h3><ul class="vars">${f.vars.map(v=>`<li><b>${v.id}</b>${v.meaning||v.label||''}</li>`).join('')}</ul>`;
- return `<a class="back" href="#/formulario/${f.subject}">${ic('chevL')}<span class="bk">Formulario</span></a><div class="card" style="--c:${catC(f)}"><p class="eyebrow">${s.short} · ${f.cat}</p><h1>${f.name}</h1>${f.short?`<p class="muted" style="margin:0 0 4px">${f.short}</p>`:''}
+ return `<div class="bkrow"><a class="back" href="#/formulario/${f.subject}">${ic('chevL')}<span class="bk">Formulario</span></a><button class="back ed" data-act="editf" data-f="${f.id}">Editar fórmula</button></div><div class="card" style="--c:${catC(f)}"><p class="eyebrow">${s.short} · ${f.cat}</p><h1>${f.name}</h1>${f.short?`<p class="muted" style="margin:0 0 4px">${f.short}</p>`:''}
  ${fx}${dd}
- <button class="cbk cbk-w" data-act="sci" data-f="${f.id}" aria-label="Abrir la calculadora con esta fórmula">${ic('calc',26)}<span>Calculadora</span></button>${f.custom?`<div class="rowb"><button class="btn2" data-act="editf" data-f="${f.id}">Editar</button><button class="btn2 del" data-act="delf" data-f="${f.id}">Eliminar</button></div>`:''}</div>`}
+ <button class="cbk cbk-w" data-act="sci" data-f="${f.id}" aria-label="Abrir la calculadora con esta fórmula">${ic('calc',26)}<span>Calculadora</span></button>${S.misf.some(x=>x.id==f.id)?`<div class="rowb"><button class="btn2 del" data-act="delf" data-f="${f.id}">${f.over?'Restaurar original':'Eliminar'}</button></div>`:''}</div>`}
 
 /* ===== Biblioteca: archivos guardados en este dispositivo (IndexedDB, sin servidores externos) ===== */
 const LMAX=150*1024*1024; // límite por archivo (150 MB)
@@ -390,7 +390,7 @@ document.addEventListener('click',async e=>{
  else if(a=='sci'){d.fr?sciOpen(null,frGuide(d.fr)):sciOpen(d.f)}
  else if(a=='addf')afOpen();
  else if(a=='editf')afOpen(d.f);
- else if(a=='delf'){const f=S.misf.find(x=>x.id==d.f);if(f&&confirm('¿Eliminar esta fórmula?')){S.misf=S.misf.filter(x=>x.id!=d.f);kvSet('misf',S.misf);mergeF();location.hash='#/formulario/'+f.subject}}
+ else if(a=='delf'){const f=S.misf.find(x=>x.id==d.f);if(f&&confirm(f.over?'¿Volver a la fórmula original?':'¿Eliminar esta fórmula?')){S.misf=S.misf.filter(x=>x.id!=d.f);kvSet('misf',S.misf);mergeF();location.hash=f.over?'#/calc/'+f.id:'#/formulario/'+f.subject;if(f.over)render()}}
  else if(a=='inst'){if(ip){ip.prompt();await ip.userChoice;ip=null}else alert('Para instalar: menú ⋮ de Chrome → "Instalar app" o "Agregar a la pantalla de inicio".')}
  else if(a=='ans'){[...b.parentNode.children].forEach((x,i)=>{x.disabled=true;if(i==+d.a)x.classList.add('ok')});const ok=+d.i==+d.a,hoy=new Date().toDateString();
   if(!ok)b.classList.add('bad');if(S.sc.day!==hoy){S.sc.day=hoy;ok?S.sc.ok++:S.sc.bad++;save();$('.sc').innerHTML=`<i class="g">✓ ${S.sc.ok}</i><i class="r">✕ ${S.sc.bad}</i>`}}
@@ -499,7 +499,8 @@ document.addEventListener('keydown',e=>{const t=e.target;if(e.key!='Enter'||!t.c
 const FNS=['asin','acos','atan','sin','cos','tan','log','ln','abs'];
 const GREEK={alpha:'α',beta:'β',gamma:'γ',delta:'δ',epsilon:'ε',eta:'η',theta:'θ',lambda:'λ',mu:'μ',nu:'ν',rho:'ρ',sigma:'σ',tau:'τ',phi:'φ',chi:'χ',omega:'ω',Delta:'Δ',Sigma:'Σ',Omega:'Ω'};
 const IDRE=/[A-Za-zα-ωΑ-Ω][A-Za-z0-9_]*/g;
-const mergeF=()=>{D.formulas=[...D.fbase,...S.misf]};
+const mergeF=()=>{const ov=new Map(S.misf.filter(o=>o.over).map(o=>[o.id,o]));D.formulas=[...D.fbase.map(f=>ov.get(f.id)||f),...S.misf.filter(o=>!o.over)]};
+const plainOf=f=>(f.plain||'').replace(/([A-Za-zα-ωΑ-Ω])([₀-₉]+)/g,(m,a,d)=>a+'_'+[...d].map(c=>c.charCodeAt(0)-8320).join('')).replace(/²/g,'^2').replace(/³/g,'^3').replace(/−/g,'-').replace(/[·×]/g,'*').trim();
 const normE=t=>t.replace(/\s+/g,'').replace(/\^\{([^}]*)\}/g,'^($1)').replace(/[{}]/g,'').replace(/\*|·/g,'×').replace(/²/g,'^2').replace(/³/g,'^3').replace(/sqrt\(/g,'√(').replace(/(^|[^A-Za-z0-9_])pi(?![A-Za-z0-9_])/g,'$1π');
 const varsOf=t=>[...new Set((t.match(IDRE)||[]).filter(n=>n!='π'&&!FNS.includes(n)))];
 const symHTML=v=>{v=GREEK[v]||v;const m=v.match(/^(.+?)_(.+)$/);return m?`${GREEK[m[1]]||m[1]}<sub>${GREEK[m[2]]||m[2]}</sub>`:v};
@@ -543,9 +544,9 @@ function buildF(text,deg=true){
  const test={};vars.forEach(v=>test[v]=0.5);
  try{sciEval(expr,deg,0,test)}catch(e){if(/^(Expresión|Símbolo)/.test(e.message))throw Error('La fórmula no es válida: '+e.message.charAt(0).toLowerCase()+e.message.slice(1))}
  return{mathml,expr,vars,lhs:lhs.trim()}}
-let AF=null,AFV='';
+let AF=null,AFV='',AFB=false,AFO='';
 function afCats(sub){return[...new Set(D.formulas.filter(f=>f.subject==sub).map(f=>f.cat))]}
-function afOpen(id){AF=id?S.misf.find(x=>x.id==id):null;AFV='';let p=$('#af');
+function afOpen(id){AF=id?D.formulas.find(x=>x.id==id)||null:null;AFB=!!AF&&!AF.custom;AFO=AFB?plainOf(AF):'';AFV='';let p=$('#af');
  if(!p){p=document.createElement('div');p.id='af';p.className='af';document.body.appendChild(p);
   p.addEventListener('click',e=>{const b=e.target.closest('[data-af]');if(!b)return;b.dataset.af=='close'?afClose():afSave()});
   p.addEventListener('input',e=>afSync(e.target.id=='afS'));p.addEventListener('change',e=>afSync(e.target.id=='afS'))}
@@ -555,10 +556,11 @@ function afOpen(id){AF=id?S.misf.find(x=>x.id==id):null;AFV='';let p=$('#af');
  <label>Sección (tema)<select id="afC"></select></label>
  <label id="afCnW" hidden>Nombre de la nueva sección<input id="afCn" placeholder="Ej.: Tema 6 · Mis fórmulas" autocomplete="off"></label>
  <label>Nombre de la fórmula<input id="afN" placeholder="Ej.: Segunda ley de Newton" autocomplete="off" value="${AF?esc(AF.name):''}"></label>
- <label>Fórmula<input id="afF" placeholder="F = m * a" autocomplete="off" autocapitalize="off" spellcheck="false" value="${AF?esc(AF.plain):''}"></label>
+ <label>Fórmula<input id="afF" placeholder="F = m * a" autocomplete="off" autocapitalize="off" spellcheck="false" value="${AF?esc(AFB?AFO:AF.plain):''}"></label>
  <div class="af-pv" id="afPv"></div>
  <p class="af-hint">Usa <b>*</b> para multiplicar, <b>/</b> para dividir (se dibuja como fracción), <b>^</b> para potencias, <b>_</b> para subíndices (<b>x_i</b>), <b>sqrt( )</b>, <b>sin( )</b>, <b>cos( )</b>, <b>tan( )</b>, <b>log( )</b>, <b>ln( )</b> y <b>pi</b>. Cada letra o nombre distinto se pedirá como dato.</p>
  <div id="afV"></div>
+ <label id="afDnW" hidden>Qué significa cada letra (una por línea, así: símbolo: significado)<textarea id="afDn" rows="6" autocomplete="off">${AFB?esc((AF.donde||[]).map(([a,b])=>a.replace(/<[^>]+>/g,'')+': '+b.replace(/<[^>]+>/g,'')).join('\n')):''}</textarea></label>
  <label>Unidad del resultado (opcional)<input id="afU" placeholder="Ej.: N, m/s, %" autocomplete="off" value="${AF?esc(AF.unit||''):''}"></label>
  <label>Ángulos (si usas sin, cos o tan)<select id="afD"><option value="1" ${AF&&AF.deg===false?'':'selected'}>Grados</option><option value="0" ${AF&&AF.deg===false?'selected':''}>Radianes</option></select></label>
  <div class="af-err" id="afE"></div><button class="btn" data-af="save">Guardar fórmula</button></div>`;
@@ -573,6 +575,8 @@ function afSync(subChanged){
   C.value=cs.includes(prev)?prev:(cs[0]||'__new')}
  $('#afCnW').hidden=C.value!='__new';
  const pv=$('#afPv'),V=$('#afV');
+ const same=AFB&&$('#afF').value.trim()==AFO;$('#afDnW').hidden=!same;
+ if(same){pv.innerHTML=fixM(`<span class="fm2 fit"><span class="mw">${AF.mathml}</span></span>`);V.innerHTML='';AFV='';$('#afE').textContent='';fitMath();return}
  try{const b=buildF($('#afF').value,$('#afD').value=='1');pv.innerHTML=fixM(`<span class="fm2 fit"><span class="mw">${b.mathml}</span></span>`);
   const names=[...(b.lhs&&/^[A-Za-zα-ωΑ-Ω][A-Za-z0-9_]*$/.test(b.lhs)?[b.lhs]:[]),...b.vars],sig=names.join('|');
   if(sig!=AFV){const old={};V.querySelectorAll('[data-var]').forEach(x=>old[x.dataset.var]=x.value);const ex={};if(AF)(AF.donde||[]).forEach(([a,m])=>ex[a]=m);
@@ -582,11 +586,15 @@ function afSync(subChanged){
 function afSave(){
  const E=$('#afE'),name=$('#afN').value.trim(),sub=$('#afS').value,deg=$('#afD').value=='1';let cat=$('#afC').value;
  try{if(cat=='__new')cat=$('#afCn').value.trim();if(!cat)throw Error('Escribe el nombre de la nueva sección.');if(!name)throw Error('Escribe el nombre de la fórmula.');
-  const text=$('#afF').value.trim(),b=buildF(text,deg),desc={};document.querySelectorAll('#afV [data-var]').forEach(x=>desc[x.dataset.var]=x.value.trim());
+  const text=$('#afF').value.trim();
+  if(AFB&&text==AFO){const old=AF.donde||[],donde=$('#afDn').value.split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{const k=l.indexOf(':');const a=(k<0?'':l.slice(0,k)).trim(),m=(k<0?l:l.slice(k+1)).trim(),h=old.find(([x])=>x.replace(/<[^>]+>/g,'')==a);return[h?h[0]:a,m]});
+   const o={...AF,over:true,subject:sub,cat,name,unit:$('#afU').value.trim(),donde};
+   S.misf=S.misf.some(x=>x.id==o.id)?S.misf.map(x=>x.id==o.id?o:x):[...S.misf,o];kvSet('misf',S.misf);mergeF();afClose();render();return}
+  const b=buildF(text,deg),desc={};document.querySelectorAll('#afV [data-var]').forEach(x=>desc[x.dataset.var]=x.value.trim());
   const donde=[];if(b.lhs&&desc[b.lhs])donde.push([symHTML(b.lhs),desc[b.lhs]]);b.vars.forEach(v=>{if(desc[v])donde.push([symHTML(v),desc[v]])});
-  const o={id:AF?AF.id:'u'+Date.now(),custom:true,subject:sub,cat,name,short:'',icon:'sigma',plain:text,mathml:b.mathml,expr:b.expr,deg,unit:$('#afU').value.trim(),donde,
+  const o={id:AF?AF.id:'u'+Date.now(),custom:true,over:AFB||!!(AF&&AF.over),subject:sub,cat,name,short:'',icon:'sigma',plain:text,mathml:b.mathml,expr:b.expr,deg,unit:$('#afU').value.trim(),donde,
    vars:b.vars.map(v=>({id:v,label:desc[v]?`${symHTML(v)} · ${esc(desc[v])}`:`Valor de ${symHTML(v)}`}))};
-  S.misf=AF?S.misf.map(x=>x.id==AF.id?o:x):[...S.misf,o];kvSet('misf',S.misf);mergeF();afClose();
+  S.misf=AF&&S.misf.some(x=>x.id==AF.id)?S.misf.map(x=>x.id==AF.id?o:x):[...S.misf,o];kvSet('misf',S.misf);mergeF();afClose();
   const h='#/formulario/'+sub;if(location.hash==h)render();else location.hash=h}
  catch(e){E.textContent=e.message}}
 
