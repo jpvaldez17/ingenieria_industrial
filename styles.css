@@ -1213,3 +1213,14 @@ button.cn-lk:active{background:color-mix(in srgb,var(--ac) 22%,transparent)}
 nav a[data-r=inicio]{color:#336B75}
 nav a[data-r=inicio] svg.ic{fill:#000;stroke:#336B75}
 nav a[data-r=formulario]{--nc:#8f1d2c}
+
+/* ===== v105: casita invertida; Dato técnico con fondo blanco e ícono rojo vino; selector de semestre compacto; pastillas en varias filas; Formulario en rojo más claro ===== */
+nav a[data-r=inicio] svg.ic{fill:#336B75;stroke:#000}
+.dato.dtec .db{background:#fff}
+.dtec .dh .bd .ic{color:#7b1626!important}
+.semrow{display:flex;align-items:center;gap:12px;margin:12px 2px 6px}.semrow .fl{margin:0}
+.sbtn.semtg{width:auto;min-width:64px;height:40px;padding:0 12px;gap:6px;border-radius:99px;display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;font-family:inherit;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--sc)}
+.sems[hidden]{display:none}
+.pills{flex-wrap:wrap;overflow:visible;scroll-snap-type:none;padding:6px 2px 10px}
+.pl{flex:none}
+nav a[data-r=formulario]{--nc:#dc2626}
