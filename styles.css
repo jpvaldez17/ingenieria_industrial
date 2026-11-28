@@ -1228,3 +1228,27 @@ nav a[data-r=formulario]{--nc:#dc2626}
 /* ===== v106: casita con puerta negra cerrada; Instalar con borde más café ===== */
 nav a[data-r=inicio] svg.ic path:last-child{fill:#000;stroke:#000}
 .search button{border-color:#8b5e3c}
+
+/* ===== v108: botón y ventana «Despejar» (prefijo dz-, no afecta otras vistas) ===== */
+.cbk-w.dzb{margin-top:10px}.cbk-w.dzb:after{display:none}
+.dz-o{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.55);display:flex;align-items:flex-end;justify-content:center}
+.dz-p{width:100%;max-width:520px;max-height:92dvh;background:var(--bg);border-radius:22px 22px 0 0;border-top:4px solid #000;display:flex;flex-direction:column;box-shadow:0 -10px 30px rgba(0,0,0,.4);font-family:var(--fuente,inherit)}
+.dz-h{display:flex;align-items:center;justify-content:space-between;padding:12px 16px 6px}.dz-h b{font-size:1.15rem;text-transform:uppercase;letter-spacing:.04em;color:#111}
+.dz-x{width:36px;height:36px;border-radius:50%;border:0;background:#000;color:#ff3b3b;display:grid;place-items:center;padding:0;cursor:pointer}.dz-x .ic{color:#ff3b3b}
+.dz-sc{overflow-y:auto;padding:4px 16px calc(18px + env(safe-area-inset-bottom))}
+.dz-n{margin:6px 0 2px;font-weight:800;font-size:1rem;color:#111}
+.dz-f{margin:0 0 4px;font-weight:700;font-size:.95rem;color:#8f1d2c;word-break:break-word}
+.dz-t{margin:0 0 4px;font-size:.8rem;color:var(--mu)}
+.dz-l{margin:14px 2px 6px;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+.dz-cs{display:flex;flex-wrap:wrap;gap:8px}
+.dz-c{border:2px solid #000;background:#fff;color:#000;border-radius:99px;padding:7px 12px;font:700 .85rem var(--fuente,inherit);cursor:pointer}
+.dz-c.on{background:#000;color:#fff}
+.dz-is{display:grid;gap:8px}
+.dz-i{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:2px solid #c9cdd0;border-radius:14px;padding:6px 8px 6px 12px}
+.dz-i span{font-weight:700;font-size:.85rem;color:#111;flex:1;min-width:0}
+.dz-i input{width:42%;min-width:96px;border:0;background:#eef0f2;border-radius:10px;padding:9px 10px;font:700 1rem var(--fuente,inherit);text-align:right;color:#000;outline:0}
+.dz-i:focus-within{border-color:var(--tq)}.dz-i input.bad{background:#fde2e4;outline:2px solid #c8102e}
+.dz-go{width:100%;margin-top:14px;border:0;border-radius:16px;padding:13px;background:#15965a;color:#000;font:800 1.05rem var(--fuente,inherit);cursor:pointer}
+.dz-r{margin-top:14px;background:#fff;border-left:7px solid var(--tq);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.dz-r small{color:var(--mu);font-size:.8rem;font-weight:700}.dz-r b{font-size:1.5rem;color:#000;word-break:break-all}.dz-r b i{font-style:normal;color:var(--mu);font-size:.9rem}
+.dz-r.err{border-left-color:#c8102e;color:#8f1d2c;font-weight:700}
