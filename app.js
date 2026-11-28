@@ -753,11 +753,12 @@ const SV=(p,s=20,w=1.8)=>`<svg viewBox="0 0 24 24" width="${s}" height="${s}" fi
 const ICO_LIST=SV('<circle cx="4.5" cy="6" r="1.2" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1.2" fill="currentColor" stroke="none"/><path d="M9.5 6H21M9.5 12H21M9.5 18H21"/>'),
  ICO_MOON=SV('<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>'),
  ICO_SUN=SV('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>'),
- ICO_X=SV('<path d="M6 6l12 12M18 6 6 18"/>',16,2.2);
+ ICO_X=SV('<path d="M6 6l12 12M18 6 6 18"/>',16,2.2),
+ ICO_GEAR=SV(I.gear,20,1.9);
 function thIcon(){const b=document.querySelector('#sci [data-sk="theme"]');if(!b)return;const t=SCI.dk?'sun':'moon';if(b.dataset.t!==t){b.dataset.t=t;b.innerHTML=SCI.dk?ICO_SUN:ICO_MOON;b.setAttribute('aria-label',SCI.dk?'Cambiar a tema claro':'Cambiar a tema oscuro')}}
 function sciOpen(fid,gh){let p=$('#sci');
  if(!p){p=document.createElement('div');p.id='sci';p.className='sci';
-  p.innerHTML=`<div class="sci-bk" data-sk="close"></div><div class="sci-p" id="sciP"><div class="sci-h"><b>Calculadora científica</b><button data-sk="hist" aria-label="Historial">${ICO_LIST}</button><button data-sk="theme" data-t="moon" aria-label="Cambiar a tema oscuro">${ICO_MOON}</button><button data-sk="close" aria-label="Cerrar">${ICO_X}</button></div>
+  p.innerHTML=`<div class="sci-bk" data-sk="close"></div><div class="sci-p" id="sciP"><div class="sci-h"><b>Calculadora científica</b><button data-sk="hist" aria-label="Historial">${ICO_LIST}</button><button data-sk="mode" aria-label="Ajustes y modos">${ICO_GEAR}</button><button data-sk="theme" data-t="moon" aria-label="Cambiar a tema oscuro">${ICO_MOON}</button><button data-sk="close" aria-label="Cerrar">${ICO_X}</button></div>
   <div class="sci-g" id="sciG" hidden></div>
   <div class="sci-d"><div class="sci-s" id="sciM"></div><div id="sciE" class="mx"></div><div id="sciR"></div></div>
   <div class="sci-k c6">${KR[0].map(k=>k=='DPAD'?DPAD:kc(k)).join('')}${KR[1].map(kc).join('')}</div><div class="sci-k c5">${KR[2].map(kc).join('')}</div><div class="sci-o" id="sciO" hidden></div></div>`;

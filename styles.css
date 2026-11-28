@@ -987,3 +987,6 @@ h1.up{margin:2px 0 8px}
 .pl{display:inline-flex;align-items:center;gap:6px}
 .pdot{flex:none;width:8px;height:8px;border-radius:50%;background:#000;box-shadow:0 0 0 1.5px #fff}
 .pl:not(.on) .pdot{box-shadow:none}
+
+/* v93: calculadora: botón de ajustes y modos (engranaje) junto al historial: estadística, distribuciones, matrices, vectores, ecuaciones, tabla de valores */
+.sci-h button[data-sk=mode]{width:40px;border-radius:999px;color:#b0713f;border-color:rgba(176,113,63,.75)}
