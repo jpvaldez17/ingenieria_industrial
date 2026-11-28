@@ -120,8 +120,9 @@ function home(){
  const favs=S.favs.map(f=>{const[sid,tid]=f.split('/'),t=topics(sid).find(x=>x.id==tid);return t?`<a class="row" href="#/tema/${f}">${ic('bookmark',16)}<span>${esc(t.t)}</span>${ic('chevR',16)}</a>`:''}).join('');
  const tl=(h,c,hz,i,t,sb)=>`<a class="acc" href="${h}" style="--c:${c};--haz:${hz}"><span class="bd">${ic(i,22)}</span><span class="at"><b>${t}</b><small>${sb}</small></span></a>`;
  return `<div class="search"><a href="#/buscar">${ic('search')}<span>Buscar materia, tema, fórmula…</span></a>${stand?'':`<button data-act="inst">${ic('download',16)} Instalar</button>`}</div>
- <a class="card cur" href="#/materia/${cur}" style="--c:var(--tq)"><div class="r"><span><b>${s.name}</b> <small>· ${semTxt(cur)}</small></span>${ic('chevR',18)}</div><div class="bar"><i style="width:${p}%"></i></div><small>${T.length?`${d} de ${T.length} temas estudiados · ${p}%`:'Contenido próximamente'}</small></a>
- <div class="dato"><div class="dh"><span class="bd w">${ic('bulb',22)}</span><b>DATO DE ASIGNATURA</b><a class="pillb" href="${dt.href}">Más información ${ic('arrow',14)}</a></div><div class="db"><strong>${dt.t}</strong><p>${dt.p}</p></div></div>
+ <div class="card cur curm" style="--c:var(--tq)"><a class="curh" href="#/materia/${cur}"><div class="r"><span><b>${s.name}</b> <small>· ${semTxt(cur)}</small></span>${ic('chevR',18)}</div><div class="bar"><i style="width:${p}%"></i></div><small>${T.length?`${d} de ${T.length} temas estudiados · ${p}%`:'Contenido próximamente'}</small></a>
+ <p class="curl">Datos de asignatura</p>
+ <div class="curd"><strong>${dt.t}</strong><p>${dt.p}</p><a class="pillb" href="${dt.href}">Más información ${ic('arrow',14)}</a></div></div>
  ${dtHTML()}
  <h2 class="acch">${ic('grid',20)} ACCESOS DIRECTOS</h2>
  <div class="accs">${tl('#/materia/'+cur,'#1686c9','42,160,240',s.icon,s.short,D.sub[cur]?'Unidades y temas':'Próximamente')}${tl('#/formulario/'+cur,'#15965a','34,192,111','calc','Calculadoras','Fórmulas y cálculo')}${tl('#/biblioteca','#e67e00','255,122,0','lib','Biblioteca','PDF y apuntes')}${tl('#/carrera','#8b5e3c','185,28,40','cap','Mi carrera','Materias por semestre')}</div>
@@ -407,9 +408,9 @@ document.addEventListener('click',async e=>{
 const BKK=['nord','last','favs','done','cur','notas','est','misf'];
 const bkFmt=t=>t?new Date(t).toLocaleString('es',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):null;
 const bkDates=()=>`<span><b>Última carga</b>${bkFmt(S.bk.carga)||'Sin cargas todavía'}</span><span><b>Último respaldo</b>${bkFmt(S.bk.resp)||'Sin respaldos todavía'}</span>`;
-function bkHTML(){const bt=(act,c,h,i,t,s)=>`<button class="bkbtn" data-act="${act}" style="--c:${c};--haz:${h}"><span class="bd">${ic(i,22)}</span><span class="bkt"><b>${t}</b><small>${s}</small></span></button>`;
+function bkHTML(){const bt=(act,c,i,t)=>`<button class="bkbtn" data-act="${act}" style="--c:${c}">${ic(i,18)}<span>${t}</span></button>`;
  return `<section class="bk"><h2 class="acch">${ic('cloud',20)} Respaldo del avance</h2>
- <div class="bkb">${bt('bkload','#22c55e','34,197,94','upload','Cargar datos','Desde un JSON')}${bt('bkdown','#dc2626','220,38,38','download','Descargar datos','Guardar JSON')}</div>
+ <div class="bkb">${bt('bkload','#15965a','upload','Cargar datos')}${bt('bkdown','#b3202c','download','Descargar datos')}</div>
  <p class="bkd" id="bkd">${bkDates()}</p><input type="file" id="bki" accept=".json,.txt,application/json,text/plain" hidden></section>`}
 const bkRefresh=()=>{const e=$('#bkd');if(e)e.innerHTML=bkDates()};
 const bkPersist=()=>{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})};

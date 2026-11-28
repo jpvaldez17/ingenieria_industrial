@@ -830,16 +830,20 @@ math mfrac>mfrac{color:var(--rojo)}
 /* v61: funciones (sen, cos, tan, log…) en azul y más chicas */
 math .mo-f{color:#1f5fd1;font-size:.6em}
 
-/* v77: respaldo del avance (Inicio): botones alargados de color, icono negro con trazo del color del botón */
+/* v78: respaldo del avance en una fila (mismo estilo que las pestañas activas de Biblioteca) */
 .bk{margin:6px 0 14px}
-.bkb{display:grid;gap:10px}
-.bkbtn{display:flex;align-items:center;gap:14px;width:100%;min-height:62px;padding:8px 18px;font-family:inherit;text-align:left;cursor:pointer;color:#000;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 78%,#fff) 0%,var(--c) 60%);border:2px solid #14171a;border-radius:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 0 0 3px rgba(var(--haz),.25),0 4px 10px rgba(0,0,0,.28);transition:transform .15s,box-shadow .15s}
-.bkbtn:active{transform:translateY(1px) scale(.99);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 0 0 3px rgba(var(--haz),.5),0 2px 6px rgba(0,0,0,.3)}
-.bkbtn:focus-visible{outline:2px solid #14171a;outline-offset:3px}
-.bkbtn .bd{width:38px;height:38px;background:#000;box-shadow:none}
-.bkbtn .bd .ic{color:var(--c)!important;stroke-width:2.6}
-.bkbtn .bkt{display:flex;flex-direction:column;gap:1px;line-height:1.15;min-width:0}
-.bkbtn b{font-size:.98rem;font-weight:800;color:#000}
-.bkbtn small{font-size:.7rem;color:rgba(0,0,0,.55)}
+.bkb{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bkbtn{display:flex;align-items:center;justify-content:center;gap:7px;min-height:52px;padding:10px 8px;font-family:inherit;font-weight:700;font-size:.85rem;line-height:1.1;text-align:center;cursor:pointer;color:#fff;background:var(--c);border:2px solid var(--c);border-radius:14px;box-shadow:0 3px 8px color-mix(in srgb,var(--c) 45%,transparent);transition:transform .15s,box-shadow .15s}
+.bkbtn .ic{flex:none;color:#111;stroke-width:2.4}
+.bkbtn:active{transform:translateY(1px);box-shadow:0 1px 4px color-mix(in srgb,var(--c) 45%,transparent)}
+.bkbtn:focus-visible{outline:2px solid #111;outline-offset:2px}
 .bkd{display:flex;flex-direction:column;gap:3px;margin:10px 2px 0;font-size:.78rem;color:var(--mu)}
 .bkd span{display:flex;justify-content:space-between;gap:10px}.bkd b{color:#111;font-weight:700}
+/* v78: tarjeta de la materia con el dato de asignatura dentro */
+.curm{padding:12px 14px;margin-bottom:10px}
+.curh{display:block;color:inherit}
+.curl{margin:12px 0 6px;font-weight:800;font-size:.85rem;color:#111}
+.curd{background:#4a5560;color:#fff;border-radius:14px;padding:12px}
+.curd strong{display:block;color:#fff;font-size:1.05rem}
+.curd p{margin:3px 0 0;font-size:.88rem;line-height:1.35;color:rgba(255,255,255,.92)}
+.curd .pillb{margin:10px 0 0 auto;background:#111;color:#fff}
