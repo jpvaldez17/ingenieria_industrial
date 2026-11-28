@@ -1106,7 +1106,7 @@ function cnDraw(top){const B=$('#cnB');if(!B||!CND)return;
  document.querySelectorAll('#cnw .cn-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.nk=='tab:'+CN.tab));
  if(CN.tab=='c'){const c=cnCat(),s=cnSel(c);
   B.innerHTML=`<div class="cn-chips">${CND.cats.map((x,i)=>`<button data-nk="cat:${x.id}" style="--c:${CNC[i%CNC.length]}" class="${x.id==c.id?'on':''}">${esc(x.n)}</button>`).join('')}</div>
-<div class="cn-vr cn-vh"><span></span><label class="cn-l" for="cnV">Valor</label><span class="cn-l cn-kl">Calculadora</span></div><div class="cn-vr"><button class="cn-sg" data-nk="sign" aria-label="Cambiar signo">±</button><input id="cnV" inputmode="decimal" autocomplete="off" value="${esc(CN.val)}"><button class="cn-kc" data-nk="tocalc" aria-label="Abrir la calculadora">${ic('calc',24)}</button></div>
+<div class="cn-vr cn-vh"><label class="cn-l" for="cnV">Valor</label><span class="cn-l cn-kl">Calculadora</span></div><div class="cn-vr"><div class="cn-iw"><input id="cnV" inputmode="decimal" autocomplete="off" value="${esc(CN.val)}"><button class="cn-sg" data-nk="sign" aria-label="Cambiar signo">±</button></div><button class="cn-kc" data-nk="tocalc" aria-label="Abrir la calculadora">${ic('calc',24)}</button></div>
 <div class="cn-pair"><label class="cn-l">De<select id="cnF">${cnOpts(c,s[0])}</select></label><button class="cn-sw" data-nk="swap" aria-label="Invertir unidades">⇄</button><label class="cn-l">A<select id="cnT2">${cnOpts(c,s[1])}</select></label></div>
 <div class="cn-res" id="cnR"></div><p class="cn-h">Equivale en las demás unidades</p><div class="cn-all" id="cnA"></div>`;cnRes()}
  else B.innerHTML=cnSecs(CN.tab=='t'?CND.tablas:CND.const,CN.tab=='k');

@@ -1164,3 +1164,16 @@ button.cn-lk:active{background:color-mix(in srgb,var(--ac) 22%,transparent)}
 .cn-p.dk .cn-kc{background:#f4f4f4;color:#111}
 .cn-p.dk .cn-kc:active{background:#d92b3a;color:#fff}
 .cn-bt{justify-content:flex-start}
+
+/* ===== v100: ± dentro del cuadro (extremo derecho), resultado más alto, copiar compacto ===== */
+.cn-vr{grid-template-columns:minmax(0,1fr) 64px;gap:12px}
+.cn-iw{position:relative;min-width:0}
+.cn-iw #cnV{padding-left:14px;padding-right:56px}
+.cn-iw .cn-sg{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:34px;height:34px;font-size:1rem;background:#fff;border:1.5px solid #9a9a9a;box-shadow:none;color:#d92b3a}
+.cn-p.dk .cn-iw .cn-sg{background:#2a2a2a;border-color:#6a6a6a}
+.cn-res{min-height:150px;padding:18px 16px;display:flex;flex-direction:column;justify-content:center}
+.cn-rt{flex:1}
+.cn-bt{width:50px}
+.cn-rt{grid-template-columns:minmax(0,1fr) 50px}
+.cn-cp{width:50px;height:54px;border-radius:12px}
+.cn-cp svg{width:30px;height:30px}
