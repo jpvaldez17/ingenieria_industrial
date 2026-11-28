@@ -1180,3 +1180,19 @@ button.cn-lk:active{background:color-mix(in srgb,var(--ac) 22%,transparent)}
 /* v101: casillas de polinomio con su potencia encima */
 .pc{display:grid;gap:2px;justify-items:center;font:800 .75rem var(--formula);color:var(--lm)}
 .pc input{width:100%;min-width:0}
+/* ===== v102: colores de la calculadora al estilo de Conversiones: panel gris, pantalla negra (día) o blanca (noche), signos y paréntesis en rojo ===== */
+.sci-p{--pn:#e8e8e8;--kb:#ffffff;--kt:#161616;--kd:#cdcdcd;--lm:#666;--ks:#c9701a;--ka:#16a34a}
+.sci-p.dk{--pn:#111111;--kb:#1d1d1d;--kt:#f4f4f4;--kd:#363636;--lm:#a8a8a8;--ks:#ffb066;--ka:#5fd08f}
+/* día: pantalla negra con texto y resultados en blanco */
+.sci-p:not(.dk) .sci-d{--lcd:#202020;--lt:#ffffff;--lm:#b5b5b5;--kd:#3a3a3a;--ks:#ffb066}
+.sci-p:not(.dk) #sciR,.sci-p:not(.dk) #sciR small,.sci-p:not(.dk) #sciR.big{color:#ffffff}
+.sci-p:not(.dk) #sciR.bad{color:#ff7b88}
+/* noche: pantalla blanca (como la tarjeta de Conversiones) y el resto negro */
+.sci-p.dk .sci-d{--kd:#bdbdbd}
+/* signos, paréntesis, corchetes y barras de valor absoluto en rojo */
+#sciE .ch.o,#sciE .pr,#sciE .ab{color:#ff4d5e}
+.sci-p.dk #sciE .ch.o,.sci-p.dk #sciE .pr,.sci-p.dk #sciE .ab{color:#c81e33}
+/* teclas: gris/blanco con detalles rojos; AC, borrar e igual no cambian */
+.k.ko{border-color:#d92b3a}
+.sci-p.dk .k.ko{border-color:#d92b3a}
+.k.on{background:#2b2b2b;border-color:var(--ks);color:#ffb066}

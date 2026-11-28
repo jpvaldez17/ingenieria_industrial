@@ -723,17 +723,17 @@ const serI=x=>{if(x.c!==undefined)return x.c;const[a,b,c]=x.s.map(ser);switch(x.
  case'nroot':return`rt(${a};${b})`;case'logb':return`logb(${a};${b})`;
  case'sum':return`Σ(${a};${b};${c})`;case'prod':return`Π(${a};${b};${c})`;case'int':return`∫(${a};${b};${c})`;default:return`ddx(${a};${b})`}};
 const ser=r=>r.it.map(serI).join('');
-const CURH='<span class="sc-cur"></span>',FNL={'asin(':'sin⁻¹(','acos(':'cos⁻¹(','atan(':'tan⁻¹(','asinh(':'sinh⁻¹(','acosh(':'cosh⁻¹(','atanh(':'tanh⁻¹('};
+const PAR=s=>s.replace(/[()\[\]]/g,'<span class="pr">$&</span>'),CURH='<span class="sc-cur"></span>',FNL={'asin(':'sin⁻¹(','acos(':'cos⁻¹(','atan(':'tan⁻¹(','asinh(':'sinh⁻¹(','acosh(':'cosh⁻¹(','atanh(':'tanh⁻¹('};
 function rowH(r){let h='';const here=CC.r==r;r.it.forEach((x,i)=>{if(here&&CC.i==i)h+=CURH;h+=itemH(x)});if(here&&CC.i==r.it.length)h+=CURH;return r.node&&!r.it.length?`<span class="ph">${h}</span>`:h}
-function itemH(x){if(x.c!==undefined){const c=x.c;return`<span class="ch${'+−×÷='.includes(c)||/^(nPr|nCr|mod)$/.test(c)?' o':''}">${c==','?SCI.dec:FNL[c]||c}</span>`}
+function itemH(x){if(x.c!==undefined){const c=x.c;return`<span class="ch${'+−×÷='.includes(c)||/^(nPr|nCr|mod)$/.test(c)?' o':''}">${PAR(c==','?SCI.dec:FNL[c]||c)}</span>`}
  const[a,b,c]=x.s;switch(x.t){
   case'frac':return`<span class="fr"><span class="nu">${rowH(a)}</span><span class="de">${rowH(b)}</span></span>`;
   case'sqrt':return`<span class="sq">${RAD}<span class="ra">${rowH(a)}</span></span>`;
   case'sup':return`<sup class="sp">${rowH(a)}</sup>`;
   case'abs':return`<span class="ab">|</span>${rowH(a)}<span class="ab">|</span>`;
-  case'logb':return`<span class="ch">log</span><sub class="sp">${rowH(a)}</sub><span class="ch">(</span>${rowH(b)}<span class="ch">)</span>`;
+  case'logb':return`<span class="ch">log</span><sub class="sp">${rowH(a)}</sub><span class="ch pr">(</span>${rowH(b)}<span class="ch pr">)</span>`;
   case'sum':case'prod':case'int':{const g=x.t=='sum'?'Σ':x.t=='prod'?'Π':'∫';return`<span class="sm"><span class="up2">${rowH(b)}</span><span class="sg">${g}</span><span class="lo">${x.t=='int'?'':'X='}${rowH(a)}</span></span>${rowH(c)}${x.t=='int'?'<span class="ch"> d<i>x</i></span>':''}`}
-  case'ddx':return`<span class="fr"><span class="nu">d</span><span class="de">d<i>x</i></span></span><span class="ch">(</span>${rowH(a)}<span class="ch">)</span><sub class="sp">x=${rowH(b)}</sub>`;
+  case'ddx':return`<span class="fr"><span class="nu">d</span><span class="de">d<i>x</i></span></span><span class="ch pr">(</span>${rowH(a)}<span class="ch pr">)</span><sub class="sp">x=${rowH(b)}</sub>`;
   default:return`<span class="sq"><sup class="ix">${rowH(a)}</sup>${RAD}<span class="ra">${rowH(b)}</span></span>`}}
 /* ---- Teclado: [id, etiqueta, id con SHIFT, id con ALPHA, clase] ---- */
 const LB={eq:'=',solve:'SOLVE',ddx:'d/dx','!':'x!',cbrt:'∛',cube:'x³',nroot:'ˣ√','10x':'10ˣ',ex:'eˣ',abs:'|x|',asin:'sin⁻¹',acos:'cos⁻¹',atan:'tan⁻¹',sto:'STO',mminus:'M−',const:'CONST',clrall:'CLR ALL',func:'FUNC',stat:'STAT',distr:'DISTR',hist:'History',sum:'Σ',prod:'Π','Ran#':'Ran#',PreAns:'PreAns'};
