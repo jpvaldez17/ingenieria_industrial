@@ -859,3 +859,16 @@ math .mo-f{color:#1f5fd1;font-size:.6em}
 .dtec .dnav button{width:46px;height:36px}
 .bkn{margin:8px 2px 0;font-size:.72rem;color:var(--mu);text-align:center}
 .bkd{margin-top:8px}
+
+/* v80: tarjeta de materia (línea negra, etiqueta delante del título) y Dato técnico en color fijo vino */
+.curs{border:0;border-top:2px solid #111;margin:10px 0 10px}
+.curl{display:inline;margin:0;font-size:.8rem;font-weight:800;color:#111}
+.curd strong{display:block;color:#111;font-size:1.05rem;line-height:1.25}
+.curd strong em{font-style:normal;color:var(--tq)}
+.curd .pillb .ic{color:var(--tq);stroke-width:3}
+.dato.dtec{background:#9b1c28;box-shadow:none}
+.dtec .dh>b.dgt{color:#fff}
+.dato.dtec .db{background:#e2e5e9}
+.dato.dtec .db strong{color:#9b1c28}
+.dato.dtec .db p{color:#000}
+.dtec .dnav .ic{color:#ff2d3f!important}
