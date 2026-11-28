@@ -1095,3 +1095,37 @@ button.back.ed{border:0;font-family:inherit;font-size:inherit;cursor:pointer;col
 .cn-r{border-top:1px solid var(--kd);color:var(--kt)}
 .cn-r b{color:var(--ac)}
 button.cn-lk:active{background:color-mix(in srgb,var(--ac) 22%,transparent)}
+
+/* ===== v97: Conversiones, ajustes de botones, resultado y secciones ===== */
+.cn-p{--rb:#232323;--rn:#fff;--ru:#4da3ff;--ro:#fff}
+.cn-p.dk{--rb:#e4e4e4;--rn:#111;--ru:#1f5fd1;--ro:#1a1a1a}
+.cn-b{padding-right:6px;overflow-anchor:none}
+.cn-tabs button:nth-child(3).on{background:#b0601b}
+/* ± y ⇄: más separados, contorno blanco con aro gris y signo vino */
+.cn-vr{gap:14px}
+.cn-pair{grid-template-columns:minmax(0,1fr) 46px minmax(0,1fr);gap:14px}
+.cn-sg,.cn-sw{background:#000;border:2px solid #fff;box-shadow:0 0 0 1px #8a8a8a;color:#d92b3a}
+.cn-sg{width:46px}
+/* tarjeta de resultado: gris oscuro (y gris claro en modo oscuro) */
+.cn-res{background:var(--rb);box-shadow:0 6px 18px rgba(0,0,0,.25);border:0}
+.cn-rt{display:grid;grid-template-columns:minmax(0,1fr) 52px;gap:12px;align-items:stretch}
+.cn-lf{min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.cn-n{color:var(--rn);text-shadow:none}
+.cn-u{color:var(--ru)}
+.cn-op{color:var(--ro);margin-top:0}
+.cn-rd{color:#ff4d5e;font-weight:800}
+.cn-p.dk .cn-rd{color:#c81e33}
+.cn-bt{display:flex;flex-direction:column;gap:8px;width:52px}
+.cn-cp{width:52px;height:46px;border-radius:14px;padding:0;display:grid;place-items:center;background:#fff;color:#111;border:2px solid #d92b3a}
+.cn-cp:active{background:#d92b3a;color:#fff}
+.cn-cp.calc{flex:1;height:auto;min-height:46px;background:#000;color:#fff;border-color:#d92b3a}
+.cn-cp.calc:active{background:#d92b3a}
+.cn-cp svg{display:block}
+/* signos = en tablas y constantes */
+.cn-eq{color:#3b82f6;font-weight:800}
+/* secciones: barra de color por dentro (sin bordes curvos raros) */
+.cn-d{position:relative;border:1px solid var(--kd);box-shadow:none}
+.cn-d::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:var(--ac);z-index:2}
+.cn-d summary{padding-left:20px}
+.cn-r{padding-left:20px}
+.cn-d[open] summary{background:color-mix(in srgb,var(--ac) 14%,transparent)}

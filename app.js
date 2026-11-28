@@ -1067,6 +1067,7 @@ const cnSave=()=>{try{kvSet('conv',{cat:CN.cat,sel:CN.sel}).catch(()=>{})}catch(
 function cnRich(t){t=esc(t);let o='',i=0;
  while(i<t.length){const c=t[i];
   if(c=='^'){i++;let s='';if(t[i]=='('){let d=0,j=i;for(;j<t.length;j++){if(t[j]=='(')d++;else if(t[j]==')'){d--;if(!d)break}}s=t.slice(i+1,j);i=j+1}else{const m=/^[−-]?\d+/.exec(t.slice(i));if(m){s=m[0];i+=s.length}else{o+='^';continue}}o+='<sup>'+s+'</sup>'}
+  else if(c=='='){o+='<span class="cn-eq">=</span>';i++}
   else if(c=='_'){i++;const m=/^[A-Za-z0-9]+/.exec(t.slice(i));if(m){o+='<sub>'+m[0]+'</sub>';i+=m[0].length}else o+='_'}
   else{o+=c;i++}}
  return o}
@@ -1084,15 +1085,17 @@ const cnConv=(c,fu,tu,x)=>c.tmp?cnFromK(tu[0],cnK(fu[0],x)):x*fu[2]/tu[2];
 function cnOp(c,fu,tu,x,y){if(fu[0]==tu[0])return 'Es la misma unidad.';
  if(c.tmp)return esc(CNT[fu[0]+'>'+tu[0]]||'');
  return `${cnFmt(x)[0]} ${esc(fu[0])} × ${cnFmt(fu[2]/tu[2])[0]} = ${cnFmt(y)[0]} ${esc(tu[0])}`}
+const cnRd=h=>h.replace(/ ([=×·+−]) /g,' <span class="cn-rd">$1</span> ');
+const ICO_COPY=SV('<rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/>',24,2.2);
 function cnRes(){const R=$('#cnR');if(!R||!CND)return;const c=cnCat(),s=cnSel(c),fu=cnU(c,s[0]),tu=cnU(c,s[1]),x=cnParse(CN.val);
  if(isNaN(x)){R.innerHTML=`<p class="cn-err">${CN.val.trim()?'Escribe solo números (ej. 12 o 1,5).':'Escribe un valor para convertir.'}</p>`;CN.cp='';cnAll(c,fu,NaN);return}
  if(c.tmp&&cnK(fu[0],x)<0){R.innerHTML='<p class="cn-err">Ese valor está por debajo del cero absoluto.</p>';CN.cp='';cnAll(c,fu,NaN);return}
  const y=cnConv(c,fu,tu,x),f=cnFmt(y);CN.cp=f[1];
- R.innerHTML=`<div class="cn-rt"><div class="cn-big"><span class="cn-n">${f[0]}</span><span class="cn-u">${esc(tu[0])}</span></div><div class="cn-bt"><button class="cn-cp" data-nk="copy" aria-label="Copiar resultado">Copiar</button><button class="cn-cp" data-nk="tocalc" aria-label="Enviar a la calculadora">A la calculadora</button></div></div><div class="cn-op">${cnOp(c,fu,tu,x,y)}</div>`;cnAll(c,fu,x)}
+ R.innerHTML=`<div class="cn-rt"><div class="cn-lf"><div class="cn-big"><span class="cn-n">${f[0]}</span><span class="cn-u">${esc(tu[0])}</span></div><div class="cn-op">${cnRd(cnOp(c,fu,tu,x,y))}</div></div><div class="cn-bt"><button class="cn-cp" data-nk="copy" aria-label="Copiar resultado">${ICO_COPY}</button><button class="cn-cp calc" data-nk="tocalc" aria-label="Enviar a la calculadora">${ic('calc',26)}</button></div></div>`;cnAll(c,fu,x)}
 function cnAll(c,fu,x){const A=$('#cnA');if(!A)return;const t=cnSel(c)[1];
  A.innerHTML=c.u.filter(u=>u[0]!=fu[0]).map(u=>{const bad=isNaN(x)||(c.tmp&&cnK(fu[0],x)<0);return`<button data-nk="to:${esc(u[0])}" class="${u[0]==t?'on':''}"><span>${esc(u[1])}</span><b>${bad?'—':cnFmt(cnConv(c,fu,u,x))[0]} ${esc(u[0])}</b></button>`}).join('')}
 const cnOpts=(c,v)=>c.u.map(u=>`<option value="${esc(u[0])}"${u[0]==v?' selected':''}>${esc(u[0])} · ${esc(u[1])}</option>`).join('');
-function cnSecs(L,cp){return `<label class="cn-s"><input id="cnQ" type="search" placeholder="${cp?'Buscar: Avogadro, pH, Nernst…':'Buscar: pie, galón, psi…'}" autocomplete="off" aria-label="Buscar"></label><p class="cn-hint">${cp?'Toca una fila para copiar su valor.':'Toca una fila con borde marrón para abrirla en Convertir.'}</p><div id="cnT">${L.map((s,i)=>`<details class="cn-d"${i==0?' open':''}><summary>${esc(s.t)}<i>${s.rows.length}</i></summary>${s.rows.map(r=>{const q=esc(norm(r[0]+' '+r[1])),in_=`<b>${cnRich(r[0])}</b><span>${cnRich(r[1])}</span>`;
+function cnSecs(L,cp){return `<label class="cn-s"><input id="cnQ" type="search" placeholder="${cp?'Buscar: Avogadro, pH, Nernst…':'Buscar: pie, galón, psi…'}" autocomplete="off" aria-label="Buscar"></label><p class="cn-hint">${cp?'Toca una fila para copiar su valor.':'Toca una fila con borde marrón para abrirla en Convertir.'}</p><div id="cnT">${L.map((s,i)=>`<details class="cn-d"><summary>${esc(s.t)}<i>${s.rows.length}</i></summary>${s.rows.map(r=>{const q=esc(norm(r[0]+' '+r[1])),in_=`<b>${cnRich(r[0])}</b><span>${cnRich(r[1])}</span>`;
   return cp?`<button class="cn-r cn-lk" data-q="${q}" data-nk="cp:" data-c="${esc(r[1])}">${in_}</button>`:r[2]?`<button class="cn-r cn-lk" data-q="${q}" data-nk="go:${esc(r[2])}" data-v="${esc(r[1])}">${in_}</button>`:`<div class="cn-r" data-q="${q}">${in_}</div>`}).join('')}</details>`).join('')}</div><p class="cn-hint" id="cnNo" hidden>Sin resultados. Prueba con otra palabra.</p>`}
 function cnFilter(v){const q=norm(String(v).trim()),T=$('#cnT');if(!T)return;let any=false;
  T.querySelectorAll('details').forEach(d=>{let n=0;d.querySelectorAll('.cn-r').forEach(r=>{const ok=!q||r.dataset.q.includes(q);r.hidden=!ok;if(ok)n++});d.hidden=!n;if(q)d.open=!!n;if(n)any=true});
@@ -1106,7 +1109,7 @@ function cnDraw(top){const B=$('#cnB');if(!B||!CND)return;
 <div class="cn-pair"><label class="cn-l">De<select id="cnF">${cnOpts(c,s[0])}</select></label><button class="cn-sw" data-nk="swap" aria-label="Invertir unidades">⇄</button><label class="cn-l">A<select id="cnT2">${cnOpts(c,s[1])}</select></label></div>
 <div class="cn-res" id="cnR"></div><p class="cn-h">Equivale en las demás unidades</p><div class="cn-all" id="cnA"></div>`;cnRes()}
  else B.innerHTML=cnSecs(CN.tab=='t'?CND.tablas:CND.const,CN.tab=='k');
- if(top)B.scrollTop=0}
+ if(top){B.scrollTop=0;requestAnimationFrame(()=>{B.scrollTop=0})}}
 function cnCopy(t){if(!t)return;CLIPLAST=t;const ok=()=>toast('Copiado'),no=()=>toast('No se pudo copiar');try{navigator.clipboard.writeText(t).then(ok,no)}catch(e){no()}}
 function cnGuess(c,from,txt){for(const p of String(txt||'').split('=')){const m=p.trim().match(/^[\d\s.,×^\-−]+\s*(.+)$/);if(m){const u=c.u.find(u=>u[0]==m[1].trim()&&u[0]!=from);if(u)return u[0]}}return null}
 function cnClick(e){const b=e.target.closest('[data-nk]');if(!b)return;const k=b.dataset.nk,i=k.indexOf(':'),a=i<0?k:k.slice(0,i),v=i<0?'':k.slice(i+1);
