@@ -813,3 +813,16 @@ body{overflow-x:hidden}
 .sci-h button[data-sk=theme][data-t=moon]{color:#5db6f2;border-color:rgba(93,182,242,.7)}
 .sci-h button[data-sk=theme][data-t=sun]{color:#e0620d;border-color:rgba(224,98,13,.75)}
 .sci-h button[data-sk=close]{background:#000;color:#c42a40;border:1px solid #e0384c}
+
+/* ===== Fórmulas v60: mismo estilo en toda la app (subíndices chicos, signos en rojo) ===== */
+:root{--rojo:#8f1d2c}
+/* subíndices, superíndices y límites: siempre más chicos que la fórmula */
+math msub>:nth-child(2),math msup>:nth-child(2),math msubsup>:nth-child(n+2),math munder>:nth-child(2),math munderover>:nth-child(n+2){font-size:.7em}
+/* signos: rojo (el mismo de la raya de fracción y del igual); paréntesis: azul */
+math .mo-r{color:var(--rojo)}
+math .mo-b{color:#1f5fd1}
+math mfrac{color:var(--rojo)}
+math mfrac>*{color:#000}
+math mfrac>mfrac{color:var(--rojo)}
+/* lista del Formulario, pestaña Fórmulas de cada tema y vista previa de «+»: igual que la pantalla de la fórmula */
+.fm2 math,.fm math,.af-pv math{color:#000;font-weight:700;font-family:var(--formula)}

@@ -27,7 +27,12 @@ const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const fmt=n=>typeof n==='number'?(+n.toFixed(4)).toLocaleString('es-BO',{maximumFractionDigits:4}):n;
 const toggle=(a,k)=>{const i=a.indexOf(k);i<0?a.push(k):a.splice(i,1)};
 /* x̄ (x con raya): Winky Sans no trae la raya, así que se dibuja con la letra del sistema para que quede bien pegada */
-const fixM=h=>h.replace(/([xy])\u0304/g,'<span class="xb">$1\u0304</span>');
+/* Fórmulas (MathML), uniformes en toda la app:
+   - «entrada», «max», «rms», «eq»… pasan a letras normales (el CSS las hace subíndice chico)
+   - el signo × se dibuja como punto · y todos los signos (+ − · ÷ = ± ≤ ≥ ≈ ≠) llevan la clase mo-r (rojo) */
+const normMath=h=>h.replace(/<mtext mathvariant="normal">([^<]*)<\/mtext>/g,'<mi mathvariant="normal">$1</mi>').replace(/<mo>([A-Za-zÁ-ÿ]{2,})<\/mo>(?=<\/msub>)/g,'<mi mathvariant="normal">$1</mi>');
+const tintMath=h=>h.replace(/<mo(\s[^>]*)?>([^<]*)<\/mo>/g,(m,at,t)=>{if(at&&/class=/.test(at))return m;const s=t.trim(),c=/^[=+−\-×÷·⋅*±\/≤≥≈≠]$/.test(s)?'mo-r':/^[()\[\]]$/.test(s)?'mo-b':'';return c?`<mo${at||''} class="${c}">${/^[×⋅*]$/.test(s)?'·':t}</mo>`:m});
+const fixM=h=>h.replace(/<math[\s\S]*?<\/math>/g,m=>tintMath(normMath(m))).replace(/([xy])\u0304/g,'<span class="xb">$1\u0304</span>');
 /* Materia actual (se elige en Mi carrera) */
 const curId=()=>S.cur&&SUBJ()[S.cur]?S.cur:D.career.current;
 const hexRGB=h=>{h=h.replace('#','');return[0,2,4].map(i=>parseInt(h.substr(i,2),16)).join(',')};
@@ -65,8 +70,7 @@ const SUBJ=()=>D.career.subjects;
 /* ===== Componentes ===== */
 const row=(h,i,t,s,c)=>`<a class="row card" href="${h}" style="--c:${c}"><span class="bd">${ic(i,18)}</span><span>${esc(t)}<br><small>${s}</small></span>${ic('chevR',16)}</a>`;
 const mx=f=>`<span class="fm2 fit"><span class="mw">${f.mathml}</span></span>`;
-// Colorea signos (vino) y paréntesis (azul) del MathML nativo marcando cada <mo> con una clase.
-const tintMath=h=>h.replace(/<mo(\s[^>]*)?>([^<]*)<\/mo>/g,(m,at,t)=>{const s=t.trim(),c=/^[=+−\-×÷·⋅*]$/.test(s)?'mo-r':/^[()\[\]]$/.test(s)?'mo-b':'';return c?`<mo${at||''} class="${c}">${t}</mo>`:m});
+// (tintMath y normMath ahora viven arriba, junto a fixM)
 const fcard=f=>`<a class="fc" href="#/calc/${f.id}" style="--c:${catC(f)}"><span class="bd">${ic(f.icon||'sigma',18)}</span><span class="ft"><b>${f.name}${f.custom?' <i class="mine">propia</i>':''}</b>${f.mathml?mx(f):`<code>${f.tex}</code>`}</span>${ic('chevR',16)}</a>`;
 
 /* ===== Dato del día (glosario de la materia actual; cambia al actualizar la app) y Dato técnico (glosario general) ===== */
@@ -515,7 +519,7 @@ function afSync(subChanged){
   C.value=cs.includes(prev)?prev:(cs[0]||'__new')}
  $('#afCnW').hidden=C.value!='__new';
  const pv=$('#afPv'),V=$('#afV');
- try{const b=buildF($('#afF').value,$('#afD').value=='1');pv.innerHTML=`<span class="fm2 fit"><span class="mw">${b.mathml}</span></span>`;
+ try{const b=buildF($('#afF').value,$('#afD').value=='1');pv.innerHTML=fixM(`<span class="fm2 fit"><span class="mw">${b.mathml}</span></span>`);
   const names=[...(b.lhs&&/^[A-Za-zα-ωΑ-Ω][A-Za-z0-9_]*$/.test(b.lhs)?[b.lhs]:[]),...b.vars],sig=names.join('|');
   if(sig!=AFV){const old={};V.querySelectorAll('[data-var]').forEach(x=>old[x.dataset.var]=x.value);const ex={};if(AF)(AF.donde||[]).forEach(([a,m])=>ex[a]=m);
    V.innerHTML=names.length?`<div class="fl">Qué significa cada letra (opcional)</div>`+names.map((n,k)=>`<label>${symHTML(n)}${k==0&&b.lhs==n?' (resultado)':''}<input data-var="${esc(n)}" placeholder="Ej.: fuerza, masa…" autocomplete="off" value="${esc(old[n]??ex[n]??'')}"></label>`).join(''):'';AFV=sig}
