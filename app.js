@@ -72,8 +72,8 @@ const tx=async(s,m,f)=>{const d=await db;return new Promise((ok,ko)=>{const t=d.
 const kvGet=k=>tx('kv','readonly',s=>s.get(k)),kvSet=(k,v)=>tx('kv','readwrite',s=>s.put(v,k));
 
 /* ===== Estado y datos (los contenidos viven en /data/*.json) ===== */
-const UOPEN=()=>{try{return JSON.parse(sessionStorage.getItem('uopen')||'[]')}catch(e){return[]}};
-document.addEventListener('toggle',e=>{const d=e.target;if(!d||!d.matches||!d.matches('details.unit[data-k]'))return;const k=d.dataset.k,a=UOPEN().filter(x=>x!==k);if(d.open)a.push(k);try{sessionStorage.setItem('uopen',JSON.stringify(a))}catch(e){}},true);
+const UO=new Set();const UOPEN=()=>[...UO];/* solo en memoria: se conserva al navegar, se reinicia al cerrar o actualizar */
+document.addEventListener('toggle',e=>{const d=e.target;if(!d||!d.matches||!d.matches('details.unit[data-k]'))return;const k=d.dataset.k;d.open?UO.add(k):UO.delete(k)},true);
 let D={},S={nord:[],last:{},favs:[],done:[],misf:[],cur:null,notas:{},est:{},sc:{ok:0,bad:0},bk:{}},tab='c',cat='pdf',fsub='estadistica';
 const save=()=>{kvSet('favs',S.favs);kvSet('done',S.done);kvSet('sc',S.sc)};
 /* Carga bajo demanda: el contenido de cada materia se descarga solo cuando se necesita (al abrirla o al buscar) */
@@ -165,7 +165,7 @@ function chartNotas(){
  const y90=Y(90).toFixed(1);
  return `<div class="ntcard">${head}<svg class="ntsvg" viewBox="0 -8 320 160" role="img" aria-label="Gráfico de tus notas por materia con la meta de 90"><rect x="30" y="14" width="280" height="${(Y(90)-14).toFixed(1)}" fill="#336B75" fill-opacity=".08"/><line x1="30" y1="118" x2="310" y2="118" stroke="#d1d5db"/><line x1="30" y1="14" x2="310" y2="14" stroke="#e5e7eb"/>${seps}<line x1="30" y1="${y90}" x2="310" y2="${y90}" stroke="#8b5e3c" stroke-width="1.5" stroke-dasharray="5 4"/>${ticks}<polyline points="${line}" fill="none" stroke="#111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>${dots}${labs}</svg>${foot}</div>`}
 function carrera(){
- if(!openInit){openInit=true;const m=D.career.semesters.find(x=>x.items.includes(curId()));if(m)OPEN.add(m.n)}
+ openInit=true;
  const all=Object.keys(SUBJ());
  return `<div class="chead"><h1>Ingeniería Industrial</h1><div class="gpm" title="${gpText(all)}"><i>general</i><b class="gpn">${fp(prom(all))}</b></div></div>`+D.career.semesters.map(sm=>`<details class="card sem" data-n="${sm.n}" ${OPEN.has(sm.n)?'open':''}><summary><span class="num" style="color:${SEMC[(sm.n-1)%SEMC.length]}">${sm.n}</span>${ORD[sm.n]||sm.n+'.º'} Semestre<span class="avg"><i>PROM.</i><b>${fp(prom(sm.items))}</b></span><span class="cv">${ic('chevR',20)}</span></summary>${
   sm.items.map(k=>{const s=SUBJ()[k],on=k==curId(),sel=k==(SEL??curId()),e=estOf(k),n=notaOf(k);return `<div class="srow ${sel?'act':''}" data-act="setsel" data-k="${k}" data-e="${e}" style="--c:${s.color}"><div class="srt"><span class="row"><span class="sn" data-act="setsel" data-k="${k}"><i class="ok" aria-label="Aprobada">✓</i><i class="sd" aria-hidden="true"></i><span class="nm">${s.name}</span></span><a class="go ${on?'r':'g'}" href="#/materia/${k}" aria-label="Abrir temario de ${s.name}">${ic('chevR',16)}</a></span><button class="cbtn ${on?'on':''}" data-act="setcur" data-k="${k}">${on?'✓ Actual':'Usar'}</button></div><div class="srm"><span class="nw"><span class="nac" data-k="${k}" hidden><button class="ns" data-act="nsave" data-k="${k}" aria-label="Guardar nota">✓</button><button class="nc" data-act="ncancel" data-k="${k}" aria-label="Cancelar">✕</button></span><input class="nota" type="number" inputmode="decimal" min="0" max="100" step="any" placeholder="---" value="${n??''}" data-k="${k}" data-orig="${n??''}" aria-label="Nota de ${s.name}"></span></div></div>`}).join('')}</details>`).join('')}

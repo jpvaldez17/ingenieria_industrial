@@ -970,3 +970,9 @@ math .mo-f{color:#1f5fd1;font-size:.6em}
 .sec h3.hs-bulb{--hi:#1ad6bf}
 .sec h3 .shi{background:#0b0d0f;border:2px solid var(--hi,var(--tq));box-sizing:border-box}
 .sec h3 .shi .ic{color:var(--hi,var(--tq));stroke-width:2.4}
+
+/* v90: «Física II» solo texto turquesa (sin borde); títulos de Mi carrera, Biblioteca y Formulario con el mismo tamaño, grosor y mayúsculas */
+.thead.sh h1{color:#44b5c4;text-shadow:none}
+.chead h1,.fhead h1,h1.up{font-size:1.45rem;line-height:1.15;font-weight:700;text-transform:uppercase}
+.fhead h1{margin:0}
+h1.up{margin:2px 0 8px}
