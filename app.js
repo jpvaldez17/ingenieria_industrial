@@ -763,10 +763,11 @@ const ICO_LIST=SV('<circle cx="4.5" cy="6" r="1.2" fill="currentColor" stroke="n
  ICO_SUN=SV('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>'),
  ICO_X=SV('<path d="M6 6l12 12M18 6 6 18"/>',16,2.2),
  ICO_GEAR=SV(I.gear,20,1.9);
+const ICO_PASTE=SV('<rect x="8" y="3" width="8" height="4" rx="1"/><path d="M16 5h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2"/>',20,1.9);
 function thIcon(){const b=document.querySelector('#sci [data-sk="theme"]');if(!b)return;const t=SCI.dk?'sun':'moon';if(b.dataset.t!==t){b.dataset.t=t;b.innerHTML=SCI.dk?ICO_SUN:ICO_MOON;b.setAttribute('aria-label',SCI.dk?'Cambiar a tema claro':'Cambiar a tema oscuro')}}
 function sciOpen(fid,gh){let p=$('#sci');
  if(!p){p=document.createElement('div');p.id='sci';p.className='sci';
-  p.innerHTML=`<div class="sci-bk" data-sk="close"></div><div class="sci-p" id="sciP"><div class="sci-h"><b>Calculadora científica</b><button data-sk="hist" aria-label="Historial">${ICO_LIST}</button><button data-sk="mode" aria-label="Ajustes y modos">${ICO_GEAR}</button><button data-sk="theme" data-t="moon" aria-label="Cambiar a tema oscuro">${ICO_MOON}</button><button data-sk="close" aria-label="Cerrar">${ICO_X}</button></div>
+  p.innerHTML=`<div class="sci-bk" data-sk="close"></div><div class="sci-p" id="sciP"><div class="sci-h"><b>Calculadora científica</b><button data-sk="paste" aria-label="Pegar">${ICO_PASTE}</button><button data-sk="hist" aria-label="Historial">${ICO_LIST}</button><button data-sk="mode" aria-label="Ajustes y modos">${ICO_GEAR}</button><button data-sk="theme" data-t="moon" aria-label="Cambiar a tema oscuro">${ICO_MOON}</button><button data-sk="close" aria-label="Cerrar">${ICO_X}</button></div>
   <div class="sci-g" id="sciG" hidden></div>
   <div class="sci-d"><div class="sci-s" id="sciM"></div><div id="sciE" class="mx"></div><div id="sciR"></div></div>
   <div class="sci-k c6">${KR[0].map(k=>k=='DPAD'?DPAD:kc(k)).join('')}${KR[1].map(kc).join('')}</div><div class="sci-k c5">${KR[2].map(kc).join('')}</div><div class="sci-o" id="sciO" hidden></div></div>`;
@@ -922,7 +923,22 @@ function vecGo(){vxSave();const out=$o().querySelector('#vR'),S_=SCI,n=VX.n;
   out.innerHTML=ores(R)+L.map(([l,v])=>`<p class="oc"><span>${l}</span><b>${vt(v)}</b></p>`).join('')+(a>0&&b>0?'':'<p class="oh">Con un vector nulo, el ángulo y la proyección no están definidos.</p>')}
  catch(e){out.innerHTML=`<div class="oe">${esc(e.message)}</div>`}}
 function modeUI(){const S_=SCI;menu('Ajustes y modos',[['Calculadora (cálculo normal)','ox'],['Estadística · 1 y 2 variables','stat'],['Distribuciones · Normal, Binomial, Poisson','distr'],['Matrices · suma, producto, det, inversa','mat'],['Vectores · punto, cruz, ángulo','vec'],['Ecuaciones · polinomios y sistemas','eqn'],['Tabla de valores f(X)','table'],[`Ángulo: ${S_.deg?'DEG (grados) → cambiar a RAD':'RAD (radianes) → cambiar a DEG'}`,'deg'],[`Separador decimal: «${S_.dec}» → cambiar`,'dec'],['Tema claro / oscuro','theme']])}
-function sciSk(id,el){const S_=SCI;
+/* Pegar un número copiado (acepta 5E-10, 5×10^-10, 5×10⁻¹⁰, 1 234,5…) */
+function sciPasteText(t){const S_=SCI;t=String(t||'').trim();if(!t){toast('No hay nada para pegar');return}
+ t=t.replace(/[⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+/g,m=>'^'+[...m].map(c=>c=='⁻'?'-':'⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)).join('')).replace(/[\u2009\u202f\u00a0]/g,'');
+ t=t.replace(/(\d) (?=\d{3}(?!\d))/g,'$1');
+ const RX=/^\s*([-+−]?\d[\d.,]*|[-+−]?[.,]\d+)\s*(?:(?:[eE]|[×x·*]\s*10\s*\^?)\s*\(?([-+−]?\d+)\)?)?/,RF=/^([-+−]?\d[\d.,]*|[-+−]?[.,]\d+)(?:(?:[eE]|[×x·*]10\^?)\(?([-+−]?\d+)\)?)?$/,x0=t.replace(/\s+/g,''),EXPR=/^[0-9.,+\-−×÷*\/()^π!]+$/;
+ let mant,ex,M=x0.match(RF)||(EXPR.test(x0)?null:t.match(RX));
+ if(M){mant=M[1];ex=M[2]}
+ else if(/^[0-9.,+\-−×÷*\/()^π!]+$/.test(x0)){if(S_.eq){S_.eq=false;sciReset()}addText(x0.replace(/\*/g,'×'));sciDraw();return}
+ else{toast('Lo copiado no es un número');return}
+ mant=mant.replace(/^\+/,'').replace(/-/g,'−');if(/,/.test(mant)&&/\./.test(mant))mant=mant.replace(/,/g,'');else mant=mant.replace(/,/g,'.');
+ if(S_.eq){S_.eq=false;sciReset()}
+ addText(mant);
+ if(ex!==undefined){addC('×');addC('1');addC('0');addSup(ex.replace(/^\+/,'').replace(/-/g,'−'))}
+ sciDraw()}
+async function sciPaste(){let t='';try{t=await navigator.clipboard.readText()}catch(e){}if(!t||!t.trim())t=CLIPLAST;sciPasteText(t)}
+function sciSk(id,el){const S_=SCI;if(id=='paste')return sciPaste();
  if(id=='close')return sciClose();if(id=='ox'){OVX();return}if(id=='gtog'){$('#sciG').classList.toggle('col');fitMath();return}
  if(id=='theme'){S_.dk=!S_.dk;kvSet('dk',S_.dk);return sciDraw()}
  if(id=='deg'){S_.deg=!S_.deg;kvSet('deg',S_.deg);OVX();return sciDraw()}
@@ -1038,7 +1054,8 @@ document.addEventListener('change',e=>{const t=e.target;if(!t)return;
  else if(t.id=='fs'){ensureSub(t.value).then(()=>{const l=document.getElementById('fus');if(l)l.innerHTML=unitOpts(t.value)})}});
 
 /* ===== Conversiones (v94): ventana grande con convertidor rápido y tablas. Los datos viven en conversiones.json (se carga solo al abrir) ===== */
-let CND=null,CNP=null;
+let CND=null,CNP=null,CLIPLAST='';
+const CNC=['#d92b3a','#14b8a6','#22c55e','#d9822b','#3b82f6','#eab308','#a855f7','#ec4899'];
 const CN={tab:'c',cat:'long',sel:{},val:'1',dk:false,dec:'.',cp:'',ld:false};
 const CNT={'°C>K':'K = °C + 273,15','K>°C':'°C = K − 273,15','°C>°F':'°F = (9/5)·°C + 32','°F>°C':'°C = (5/9)·(°F − 32)','°F>K':'K = (5/9)·(°F − 32) + 273,15','K>°F':'°F = (9/5)·(K − 273,15) + 32','°F>°R':'°R = °F + 459,67','°R>°F':'°F = °R − 459,67','K>°R':'°R = 1,8·K','°R>K':'K = °R / 1,8','°C>°R':'°R = 1,8·(°C + 273,15)','°R>°C':'°C = °R / 1,8 − 273,15'};
 const cnLoad=()=>CND?Promise.resolve(CND):(CNP||(CNP=fetch('conversiones.json').then(r=>{if(!r.ok)throw new Error('http');return r.json()}).then(j=>(CND=j)).catch(e=>{CNP=null;throw e})));
@@ -1071,7 +1088,7 @@ function cnRes(){const R=$('#cnR');if(!R||!CND)return;const c=cnCat(),s=cnSel(c)
  if(isNaN(x)){R.innerHTML=`<p class="cn-err">${CN.val.trim()?'Escribe solo números (ej. 12 o 1,5).':'Escribe un valor para convertir.'}</p>`;CN.cp='';cnAll(c,fu,NaN);return}
  if(c.tmp&&cnK(fu[0],x)<0){R.innerHTML='<p class="cn-err">Ese valor está por debajo del cero absoluto.</p>';CN.cp='';cnAll(c,fu,NaN);return}
  const y=cnConv(c,fu,tu,x),f=cnFmt(y);CN.cp=f[1];
- R.innerHTML=`<div class="cn-rt"><div class="cn-big"><span class="cn-n">${f[0]}</span><span class="cn-u">${esc(tu[0])}</span></div><button class="cn-cp" data-nk="copy" aria-label="Copiar resultado">Copiar</button></div><div class="cn-op">${cnOp(c,fu,tu,x,y)}</div>`;cnAll(c,fu,x)}
+ R.innerHTML=`<div class="cn-rt"><div class="cn-big"><span class="cn-n">${f[0]}</span><span class="cn-u">${esc(tu[0])}</span></div><div class="cn-bt"><button class="cn-cp" data-nk="copy" aria-label="Copiar resultado">Copiar</button><button class="cn-cp" data-nk="tocalc" aria-label="Enviar a la calculadora">A la calculadora</button></div></div><div class="cn-op">${cnOp(c,fu,tu,x,y)}</div>`;cnAll(c,fu,x)}
 function cnAll(c,fu,x){const A=$('#cnA');if(!A)return;const t=cnSel(c)[1];
  A.innerHTML=c.u.filter(u=>u[0]!=fu[0]).map(u=>{const bad=isNaN(x)||(c.tmp&&cnK(fu[0],x)<0);return`<button data-nk="to:${esc(u[0])}" class="${u[0]==t?'on':''}"><span>${esc(u[1])}</span><b>${bad?'—':cnFmt(cnConv(c,fu,u,x))[0]} ${esc(u[0])}</b></button>`}).join('')}
 const cnOpts=(c,v)=>c.u.map(u=>`<option value="${esc(u[0])}"${u[0]==v?' selected':''}>${esc(u[0])} · ${esc(u[1])}</option>`).join('');
@@ -1081,25 +1098,27 @@ function cnFilter(v){const q=norm(String(v).trim()),T=$('#cnT');if(!T)return;let
  T.querySelectorAll('details').forEach(d=>{let n=0;d.querySelectorAll('.cn-r').forEach(r=>{const ok=!q||r.dataset.q.includes(q);r.hidden=!ok;if(ok)n++});d.hidden=!n;if(q)d.open=!!n;if(n)any=true});
  const no=$('#cnNo');if(no)no.hidden=any}
 function cnDraw(top){const B=$('#cnB');if(!B||!CND)return;
+ {const P=$('#cnP');if(P){const i=CND.cats.findIndex(x=>x.id==CN.cat);P.style.setProperty('--cc',CN.tab=='t'?'#14b8a6':CN.tab=='k'?'#22c55e':CNC[Math.max(i,0)%CNC.length])}}
  document.querySelectorAll('#cnw .cn-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.nk=='tab:'+CN.tab));
  if(CN.tab=='c'){const c=cnCat(),s=cnSel(c);
-  B.innerHTML=`<div class="cn-chips">${CND.cats.map(x=>`<button data-nk="cat:${x.id}" class="${x.id==c.id?'on':''}">${esc(x.n)}</button>`).join('')}</div>
+  B.innerHTML=`<div class="cn-chips">${CND.cats.map((x,i)=>`<button data-nk="cat:${x.id}" style="--c:${CNC[i%CNC.length]}" class="${x.id==c.id?'on':''}">${esc(x.n)}</button>`).join('')}</div>
 <label class="cn-l" for="cnV">Valor</label><div class="cn-vr"><input id="cnV" inputmode="decimal" autocomplete="off" value="${esc(CN.val)}"><button class="cn-sg" data-nk="sign" aria-label="Cambiar signo">±</button></div>
 <div class="cn-pair"><label class="cn-l">De<select id="cnF">${cnOpts(c,s[0])}</select></label><button class="cn-sw" data-nk="swap" aria-label="Invertir unidades">⇄</button><label class="cn-l">A<select id="cnT2">${cnOpts(c,s[1])}</select></label></div>
 <div class="cn-res" id="cnR"></div><p class="cn-h">Equivale en las demás unidades</p><div class="cn-all" id="cnA"></div>`;cnRes()}
  else B.innerHTML=cnSecs(CN.tab=='t'?CND.tablas:CND.const,CN.tab=='k');
  if(top)B.scrollTop=0}
-function cnCopy(t){if(!t)return;const ok=()=>toast('Copiado'),no=()=>toast('No se pudo copiar');try{navigator.clipboard.writeText(t).then(ok,no)}catch(e){no()}}
+function cnCopy(t){if(!t)return;CLIPLAST=t;const ok=()=>toast('Copiado'),no=()=>toast('No se pudo copiar');try{navigator.clipboard.writeText(t).then(ok,no)}catch(e){no()}}
 function cnGuess(c,from,txt){for(const p of String(txt||'').split('=')){const m=p.trim().match(/^[\d\s.,×^\-−]+\s*(.+)$/);if(m){const u=c.u.find(u=>u[0]==m[1].trim()&&u[0]!=from);if(u)return u[0]}}return null}
 function cnClick(e){const b=e.target.closest('[data-nk]');if(!b)return;const k=b.dataset.nk,i=k.indexOf(':'),a=i<0?k:k.slice(0,i),v=i<0?'':k.slice(i+1);
  if(a=='close')convClose();
- else if(a=='theme'){CN.dk=!CN.dk;try{kvSet('cndk',CN.dk).catch(()=>{})}catch(e){}cnTheme()}
+ else if(a=='theme'){CN.dk=!CN.dk;try{kvSet('cndk2',CN.dk).catch(()=>{})}catch(e){}cnTheme()}
  else if(a=='tab'){CN.tab=v;cnDraw(true)}
  else if(a=='cat'){CN.cat=v;cnSave();cnDraw(false)}
  else if(a=='swap'){const s=cnSel(cnCat());s.reverse();cnSave();$('#cnF').value=s[0];$('#cnT2').value=s[1];cnRes()}
  else if(a=='to'){const s=cnSel(cnCat());s[1]=v;cnSave();$('#cnT2').value=v;cnRes()}
  else if(a=='sign'){const t=$('#cnV');let x=t.value.trim();x=x.startsWith('-')||x.startsWith('−')?x.slice(1):'-'+x;t.value=x;CN.val=x;cnRes()}
  else if(a=='copy')cnCopy(CN.cp);
+ else if(a=='tocalc'){if(!CN.cp)return;CLIPLAST=CN.cp;convClose();sciOpen();sciPasteText(CN.cp)}
  else if(a=='cp')cnCopy(b.dataset.c);
  else if(a=='go'){const[cid,fs,ts]=v.split('|'),c=CND.cats.find(x=>x.id==cid);if(!c)return;
   const to=ts&&c.u.some(u=>u[0]==ts)?ts:(cnGuess(c,fs,b.dataset.v)||(c.d[1]!=fs?c.d[1]:c.d[0]));
@@ -1118,9 +1137,9 @@ async function convOpen(){let p=$('#cnw');
   document.body.appendChild(p)}
  p.hidden=false;document.body.style.overflow='hidden';document.documentElement.classList.add('sci-lock');CN.tab='c';cnTheme();
  $('#cnB').innerHTML='<p class="cn-hint">Cargando…</p>';
- const[dec,dk,cd,st]=await Promise.all(['dec','cndk','dk','conv'].map(cnKv));
+ const[dec,dk,cd,st]=await Promise.all(['dec','cndk2','dk','conv'].map(cnKv));
  CN.dec=dec||'.';
- if(!CN.ld){CN.ld=true;CN.dk=typeof dk=='boolean'?dk:(typeof cd=='boolean'?cd:false);if(st){if(st.cat)CN.cat=st.cat;if(st.sel&&typeof st.sel=='object')CN.sel=st.sel}}
+ if(!CN.ld){CN.ld=true;CN.dk=typeof dk=='boolean'?dk:true;if(st){if(st.cat)CN.cat=st.cat;if(st.sel&&typeof st.sel=='object')CN.sel=st.sel}}
  cnTheme();
  try{await cnLoad();if(!CND.cats.some(c=>c.id==CN.cat))CN.cat='long';cnDraw(true)}
  catch(e){$('#cnB').innerHTML='<p class="cn-err">No se pudo cargar conversiones.json. Revisa que esté subido al repositorio, junto a index.html.</p>'}}

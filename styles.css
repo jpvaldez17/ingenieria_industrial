@@ -1047,3 +1047,51 @@ button.cn-lk{cursor:pointer;box-shadow:inset 3px 0 0 var(--ac)}button.cn-lk:acti
 .bkrow{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 button.back.ed{border:0;font-family:inherit;font-size:inherit;cursor:pointer;color:#ff3b3b;padding-left:20px;padding-right:20px}
 .af textarea{width:100%;box-sizing:border-box;font:inherit;padding:10px;border:2px solid #cfd6dc;border-radius:12px;resize:vertical}
+
+/* ===== v96: Conversiones con los colores de la app (fondo casi negro, botones de colores) ===== */
+.cn-p{--pn:#e8e8e8;--kb:#ffffff;--kt:#161616;--kd:#cdcdcd;--lm:#666;--ac:#d92b3a;--on:#fff;--cc:#d92b3a}
+.cn-p.dk{--pn:#111111;--kb:#1d1d1d;--kt:#f4f4f4;--kd:#363636;--lm:#a8a8a8;--ac:#ff5a6a;--on:#fff}
+.cn-hd b{font-weight:800}
+.cn-hd button{background:var(--kb)}
+.cn-hd button.x{background:#000;border-color:#d92b3a;color:#ff4d5e}
+/* pestañas: cada una con su color */
+.cn-tabs button{border-color:var(--kd)}
+.cn-tabs button.on{color:#fff;border-color:transparent;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.cn-tabs button:nth-child(1).on{background:#d92b3a}
+.cn-tabs button:nth-child(2).on{background:#0f9f95}
+.cn-tabs button:nth-child(3).on{background:#16a34a}
+/* categorías (Longitud, Masa…): borde de color y, al elegir, relleno */
+.cn-chips button{border-color:var(--c);color:var(--kt);background:var(--kb)}
+.cn-chips button.on{background:var(--c);border-color:var(--c);color:#fff;box-shadow:0 3px 12px color-mix(in srgb,var(--c) 55%,transparent)}
+.cn-l{color:var(--lm);letter-spacing:.02em}
+.cnw input,.cnw select{background:var(--kb);color:var(--kt);border-color:var(--kd)}
+.cnw #cnV{font-weight:800;font-size:1.25rem}
+.cnw input:focus,.cnw select:focus{outline:2px solid var(--cc)}
+/* botones ± y ⇄: negros con símbolo rojo, como el resto de la app */
+.cn-sg,.cn-sw{background:#000;border:2px solid var(--cc);color:#ff4d5e}
+/* resultado: tarjeta de color */
+.cn-res{background:linear-gradient(135deg,color-mix(in srgb,var(--cc) 88%,#000) 0%,color-mix(in srgb,var(--cc) 40%,#000) 100%);color:#fff;border:0;box-shadow:0 8px 22px color-mix(in srgb,var(--cc) 40%,transparent)}
+.cn-n{color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.35)}
+.cn-u{color:#ffe08a}
+.cn-op{color:rgba(255,255,255,.92)}
+.cn-err{color:#ffb3bb}
+.cn-bt{display:flex;flex-direction:column;gap:6px;align-items:stretch;flex:none}
+.cn-cp{background:#000;border:1.5px solid #d92b3a;color:#ff4d5e;white-space:nowrap}
+.cn-cp:active{background:#d92b3a;color:#fff}
+.cn-h{color:var(--kt);font-weight:800}
+/* "Equivale en las demás unidades": cada fila con su color */
+.cn-all button:nth-child(6n+1){--rc:#d92b3a}.cn-all button:nth-child(6n+2){--rc:#0f9f95}.cn-all button:nth-child(6n+3){--rc:#22a85a}
+.cn-all button:nth-child(6n+4){--rc:#d9822b}.cn-all button:nth-child(6n+5){--rc:#3b82f6}.cn-all button:nth-child(6n){--rc:#a855f7}
+.cn-all button{border:1px solid var(--kd);border-left:6px solid var(--rc,#d92b3a);background:var(--kb);color:var(--kt)}
+.cn-all button b{color:var(--rc,#d92b3a)}
+.cn-all button.on{background:color-mix(in srgb,var(--rc,#d92b3a) 16%,var(--kb));border-color:var(--rc,#d92b3a);box-shadow:none}
+/* tablas y constantes: cada sección con su color */
+.cn-d:nth-child(6n+1){--ac:#d92b3a}.cn-d:nth-child(6n+2){--ac:#0f9f95}.cn-d:nth-child(6n+3){--ac:#22a85a}
+.cn-d:nth-child(6n+4){--ac:#d9822b}.cn-d:nth-child(6n+5){--ac:#3b82f6}.cn-d:nth-child(6n){--ac:#a855f7}
+.cn-d{background:var(--kb);border:1px solid var(--kd);border-left:6px solid var(--ac)}
+.cn-d summary{color:var(--kt)}
+.cn-d[open] summary{background:color-mix(in srgb,var(--ac) 16%,transparent)}
+.cn-d summary i{background:var(--ac);color:#fff;border-radius:99px;padding:2px 8px;margin-left:auto}
+.cn-r{border-top:1px solid var(--kd);color:var(--kt)}
+.cn-r b{color:var(--ac)}
+button.cn-lk:active{background:color-mix(in srgb,var(--ac) 22%,transparent)}
