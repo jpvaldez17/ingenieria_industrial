@@ -878,3 +878,15 @@ math .mo-f{color:#1f5fd1;font-size:.6em}
 .curd strong{color:var(--tq)}
 .dtec .dnav .ic{color:#fff!important}
 .dato.dtec{cursor:pointer}
+
+/* v82: botón Instalar turquesa, «Datos de asignatura» sobre la línea divisoria, Dato técnico en negro con flechas blancas */
+.search button,.search button .ic{color:#4cc3cf}
+.curdv{display:flex;align-items:center;gap:10px;margin:10px 0}
+.curdv span{font-size:.8rem;font-weight:800;color:#111;white-space:nowrap}
+.curdv:after{content:"";flex:1;border-top:2px solid #111}
+.curd strong{color:#0e9aa7}
+.curd p{color:#000;font-weight:600}
+.dato.dtec{background:#000;border:2px solid #1f2937}
+.dtec .dh>b.dgt{font-size:.84rem}
+.dtec .dnav button{background:#fff}
+.dtec .dnav .ic{color:#c8102e!important}

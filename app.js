@@ -120,8 +120,8 @@ function home(){
  const favs=S.favs.map(f=>{const[sid,tid]=f.split('/'),t=topics(sid).find(x=>x.id==tid);return t?`<a class="row" href="#/tema/${f}">${ic('bookmark',16)}<span>${esc(t.t)}</span>${ic('chevR',16)}</a>`:''}).join('');
  const tl=(h,c,hz,i,t,sb)=>`<a class="acc" href="${h}" style="--c:${c};--haz:${hz}"><span class="bd">${ic(i,22)}</span><span class="at"><b>${t}</b><small>${sb}</small></span></a>`;
  return `<div class="search"><a href="#/buscar">${ic('search')}<span>Buscar materia, tema, fórmula…</span></a>${stand?'':`<button data-act="inst">${ic('download',16)} Instalar</button>`}</div>
- <div class="card cur curm" style="--c:var(--tq)"><a class="curh" href="#/materia/${cur}"><div class="r"><span class="curt"><span class="curl">Datos de asignatura:</span> <b>${s.name}</b> <small>· ${semTxt(cur)}</small></span>${ic('chevR',18)}</div><div class="bar"><i style="width:${p}%"></i></div></a>
- <hr class="curs">
+ <div class="card cur curm" style="--c:var(--tq)"><a class="curh" href="#/materia/${cur}"><div class="r"><span><b>${s.name}</b> <small>· ${semTxt(cur)}</small></span>${ic('chevR',18)}</div><div class="bar"><i style="width:${p}%"></i></div></a>
+ <div class="curdv"><span>Datos de asignatura</span></div>
  <div class="curd"><strong>${dt.t}</strong><p>${dt.p}</p><a class="pillb" href="${dt.href}">Más información ${ic('arrow',14)}</a></div></div>
  ${dtHTML()}
  <h2 class="acch">${ic('grid',20)} ACCESOS DIRECTOS</h2>
