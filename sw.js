@@ -1,7 +1,7 @@
 // Service Worker v100: red primero (siempre ve la versión nueva si hay internet) y caché de respaldo (offline).
-const V='ii-upds-v101',A=['./','index.html','styles.css','app.js','manifest.webmanifest','icon.svg','logo-gear.png','logo-upds.png','career.json','estadistica.json','formulas.json'];
+const V='ii-upds-v102',A=['./','index.html','styles.css','app.js','manifest.webmanifest','icon.svg','logo-gear.png','logo-upds.png','career.json','estadistica.json','formulas.json'];
 // Opcionales: si el archivo aún no está en el repo, no se rompe la instalación (ej. las fuentes).
-const O=['fisica1.json','fisica2.json','WinkySans-VariableFont_wght.ttf','WinkySans-Italic-VariableFont_wght.ttf','FormulaSans-Regular.woff','FormulaSans-Bold.woff','glosario.json','conversiones.json','icon-192.png','icon-512.png','glosario.json'];
+const O=['fundmat.json','fisica1.json','fisica2.json','WinkySans-VariableFont_wght.ttf','WinkySans-Italic-VariableFont_wght.ttf','FormulaSans-Regular.woff','FormulaSans-Bold.woff','glosario.json','conversiones.json','icon-192.png','icon-512.png','glosario.json'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(A).then(()=>Promise.allSettled(O.map(u=>c.add(u))))));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))));self.clients.claim()});
 self.addEventListener('fetch',e=>{

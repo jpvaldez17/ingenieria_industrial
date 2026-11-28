@@ -24,7 +24,9 @@
    "color": "#0d9488",
    "icon": "sigma",
    "status": "aprobada",
-   "nota": 90
+   "nota": 90,
+   "desc": "Base matemática para ingeniería: aritmética, álgebra, ecuaciones, funciones, exponentes y logaritmos, trigonometría y vectores.",
+   "data": "fundmat"
   },
   "ingles1": {
    "name": "Inglés Técnico I",
