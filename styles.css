@@ -1150,3 +1150,17 @@ button.cn-lk:active{background:color-mix(in srgb,var(--ac) 22%,transparent)}
 .cn-p.dk .cn-cp small{color:#fff}
 .cn-cp{display:flex;align-items:center;justify-content:center}
 .cn-cp.calc{flex:1;height:auto}
+
+/* ===== v99: ± a la izquierda, calculadora a la derecha del valor ===== */
+.cn-vr{grid-template-columns:50px minmax(0,1fr) 64px;gap:12px;align-items:end}
+.cn-vh{margin:0 0 3px;align-items:end}
+.cn-vh .cn-l{margin:0}
+.cn-kl{text-align:center;font-size:.62rem;letter-spacing:0;white-space:nowrap}
+.cnw #cnV{background:var(--kb);border:2px solid #000;height:50px;padding-top:0;padding-bottom:0}
+.cn-p.dk #cnV{background:var(--kb);border-color:#bdbdbd}
+.cn-sg{background:#fff;border:2px solid #000;box-shadow:none;color:#d92b3a}
+.cn-kc{width:64px;height:50px;padding:0;border-radius:14px;background:#000;color:#fff;border:2px solid #d92b3a;display:grid;place-items:center;cursor:pointer}
+.cn-kc:active{background:#d92b3a}
+.cn-p.dk .cn-kc{background:#f4f4f4;color:#111}
+.cn-p.dk .cn-kc:active{background:#d92b3a;color:#fff}
+.cn-bt{justify-content:flex-start}

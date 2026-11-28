@@ -1092,7 +1092,7 @@ function cnRes(){const R=$('#cnR');if(!R||!CND)return;const c=cnCat(),s=cnSel(c)
  if(isNaN(x)){R.innerHTML=`<p class="cn-err">${CN.val.trim()?'Escribe solo números (ej. 12 o 1,5).':'Escribe un valor para convertir.'}</p>`;CN.cp='';cnAll(c,fu,NaN);return}
  if(c.tmp&&cnK(fu[0],x)<0){R.innerHTML='<p class="cn-err">Ese valor está por debajo del cero absoluto.</p>';CN.cp='';cnAll(c,fu,NaN);return}
  const y=cnConv(c,fu,tu,x),f=cnFmt(y);CN.cp=f[1];
- R.innerHTML=`<div class="cn-rt"><div class="cn-lf"><div class="cn-big"><span class="cn-n">${f[0]}</span><span class="cn-u">${esc(tu[0])}</span></div><div class="cn-op">${cnRd(cnOp(c,fu,tu,x,y))}</div></div><div class="cn-bt"><button class="cn-cp" data-nk="copy" aria-label="Copiar resultado">${ICO_COPY}<small>Copiar</small></button><button class="cn-cp calc" data-nk="tocalc" aria-label="Enviar a la calculadora">${ic('calc',26)}</button></div></div>`;cnAll(c,fu,x)}
+ R.innerHTML=`<div class="cn-rt"><div class="cn-lf"><div class="cn-big"><span class="cn-n">${f[0]}</span><span class="cn-u">${esc(tu[0])}</span></div><div class="cn-op">${cnRd(cnOp(c,fu,tu,x,y))}</div></div><div class="cn-bt"><button class="cn-cp" data-nk="copy" aria-label="Copiar resultado">${ICO_COPY}<small>Copiar</small></button></div></div>`;cnAll(c,fu,x)}
 function cnAll(c,fu,x){const A=$('#cnA');if(!A)return;const t=cnSel(c)[1];
  A.innerHTML=c.u.filter(u=>u[0]!=fu[0]).map(u=>{const bad=isNaN(x)||(c.tmp&&cnK(fu[0],x)<0);return`<button data-nk="to:${esc(u[0])}" class="${u[0]==t?'on':''}"><span>${esc(u[1])}</span><b>${bad?'—':cnFmt(cnConv(c,fu,u,x))[0]} ${esc(u[0])}</b></button>`}).join('')}
 const cnOpts=(c,v)=>c.u.map(u=>`<option value="${esc(u[0])}"${u[0]==v?' selected':''}>${esc(u[0])} · ${esc(u[1])}</option>`).join('');
@@ -1106,7 +1106,7 @@ function cnDraw(top){const B=$('#cnB');if(!B||!CND)return;
  document.querySelectorAll('#cnw .cn-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.nk=='tab:'+CN.tab));
  if(CN.tab=='c'){const c=cnCat(),s=cnSel(c);
   B.innerHTML=`<div class="cn-chips">${CND.cats.map((x,i)=>`<button data-nk="cat:${x.id}" style="--c:${CNC[i%CNC.length]}" class="${x.id==c.id?'on':''}">${esc(x.n)}</button>`).join('')}</div>
-<label class="cn-l" for="cnV">Valor</label><div class="cn-vr"><input id="cnV" inputmode="decimal" autocomplete="off" value="${esc(CN.val)}"><button class="cn-sg" data-nk="sign" aria-label="Cambiar signo">±</button></div>
+<div class="cn-vr cn-vh"><span></span><label class="cn-l" for="cnV">Valor</label><span class="cn-l cn-kl">Calculadora</span></div><div class="cn-vr"><button class="cn-sg" data-nk="sign" aria-label="Cambiar signo">±</button><input id="cnV" inputmode="decimal" autocomplete="off" value="${esc(CN.val)}"><button class="cn-kc" data-nk="tocalc" aria-label="Abrir la calculadora">${ic('calc',24)}</button></div>
 <div class="cn-pair"><label class="cn-l">De<select id="cnF">${cnOpts(c,s[0])}</select></label><button class="cn-sw" data-nk="swap" aria-label="Invertir unidades">⇄</button><label class="cn-l">A<select id="cnT2">${cnOpts(c,s[1])}</select></label></div>
 <div class="cn-res" id="cnR"></div><p class="cn-h">Equivale en las demás unidades</p><div class="cn-all" id="cnA"></div>`;cnRes()}
  else B.innerHTML=cnSecs(CN.tab=='t'?CND.tablas:CND.const,CN.tab=='k');
@@ -1122,7 +1122,7 @@ function cnClick(e){const b=e.target.closest('[data-nk]');if(!b)return;const k=b
  else if(a=='to'){const s=cnSel(cnCat());s[1]=v;cnSave();$('#cnT2').value=v;cnRes()}
  else if(a=='sign'){const t=$('#cnV');let x=t.value.trim();x=x.startsWith('-')||x.startsWith('−')?x.slice(1):'-'+x;t.value=x;CN.val=x;cnRes()}
  else if(a=='copy')cnCopy(CN.cp);
- else if(a=='tocalc'){if(!CN.cp)return;CLIPLAST=CN.cp;convClose();sciOpen();sciPasteText(CN.cp)}
+ else if(a=='tocalc'){const v=CN.cp;if(v)CLIPLAST=v;convClose();sciOpen();if(v)sciPasteText(v)}
  else if(a=='cp')cnCopy(b.dataset.c);
  else if(a=='go'){const[cid,fs,ts]=v.split('|'),c=CND.cats.find(x=>x.id==cid);if(!c)return;
   const to=ts&&c.u.some(u=>u[0]==ts)?ts:(cnGuess(c,fs,b.dataset.v)||(c.d[1]!=fs?c.d[1]:c.d[0]));
