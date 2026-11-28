@@ -60,7 +60,9 @@
    "color": "#0d9488",
    "icon": "sigma",
    "status": "aprobada",
-   "nota": 89
+   "nota": 89,
+   "desc": "Vectores, matrices, determinantes, sistemas lineales, espacios vectoriales y valores propios, con aplicaciones en ingeniería.",
+   "data": "algebra"
   },
   "calculo": {
    "name": "Cálculo I",
