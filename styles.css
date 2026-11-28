@@ -962,3 +962,11 @@ math .mo-f{color:#1f5fd1;font-size:.6em}
 .sec h3.hs-bookc{--hc:#8b5e3c}
 .sec h3.hs-gear{--hc:#9b1c28}
 .sec h3.hs-bulb{--hc:#0e9f8e}
+
+/* v89: «Física II» en turquesa (con su borde claro); íconos de sección más brillantes con aro del mismo color */
+.thead.sh h1{color:#3a93a1}
+.sec h3.hs-bookc{--hi:#cc8a4f}
+.sec h3.hs-gear{--hi:#e5313f}
+.sec h3.hs-bulb{--hi:#1ad6bf}
+.sec h3 .shi{background:#0b0d0f;border:2px solid var(--hi,var(--tq));box-sizing:border-box}
+.sec h3 .shi .ic{color:var(--hi,var(--tq));stroke-width:2.4}
