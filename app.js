@@ -266,7 +266,7 @@ function calendario(){
   list=`<h3 class="cth">${dlong(CAL.sel)}</h3>${es.length?es.map(calEv).join(''):'<p class="cem">No hay nada este día. Toca + para agregar.</p>'}<button class="cva" data-act="calall">Ver todo lo que viene</button>`}
  else{const pend=ev.filter(e=>!e.ok).sort(csort),ve=pend.filter(e=>e.d<td),pr=pend.filter(e=>e.d>=td),hc=ev.filter(e=>e.ok).sort(csort).reverse();
   list=(ve.length?`<h3 class="cth cv">Vencidos</h3>${ve.map(calEv).join('')}`:'')+`<h3 class="cth">Lo que viene</h3>`+(pr.length?pr.map(calEv).join(''):'<p class="cem">No tienes pendientes. Toca + para agregar un examen o un trabajo.</p>')+(hc.length?`<details class="chd"><summary>Hechos (${hc.length})</summary>${hc.map(calEv).join('')}</details>`:'')}
- return `<div class="card cal"><div class="cmh"><button class="cnv" data-act="calp" aria-label="Mes anterior">${ic('chevL',20)}</button><div class="cmt"><b>${MESES[CAL.m]} ${CAL.y}</b><button class="cho" data-act="calhoy">Hoy</button></div><button class="cnv" data-act="caln" aria-label="Mes siguiente">${ic('chevR',20)}</button></div><div class="cwk">${wk}</div><div class="cgr">${cells}</div></div>
+ return `<div class="card cal"><div class="cmh"><button class="cnv" data-act="calp" aria-label="Mes anterior">${ic('chevL',20)}</button><div class="cmt"><b>${MESES[CAL.m]} ${CAL.y}</b><button class="cho" data-act="calhoy">Hoy</button></div><button class="cnv" data-act="caln" aria-label="Mes siguiente">${ic('chevR',20)}</button></div><div class="cwk">${wk}</div><div class="cgr">${cells}</div><p class="chint">Pulsa 2 veces un día para agregar una actividad</p></div>
  <div class="cli">${list}</div>`}
 function calOpen(id){
  const e=id?(S.cal||[]).find(x=>x.id==id):null;
@@ -303,7 +303,7 @@ function tpOpen(btn){
  const draw=()=>{
   const g=T.mode=='h'?Array.from({length:24},(_,i)=>`<button class="tp-c ${i==T.h?'on':''}" data-tp="h" data-v="${i}">${p2(i)}</button>`).join('')
    :Array.from({length:12},(_,i)=>i*5).map(v=>`<button class="tp-c ${v==T.m?'on':''}" data-tp="m" data-v="${v}">${p2(v)}</button>`).join('')+`<button class="tp-c tp-st" data-tp="mm">− 1 min</button><button class="tp-c tp-st" data-tp="mp">+ 1 min</button>`;
-  o.innerHTML=`<div class="tp-p" role="dialog" aria-label="Elegir hora"><div class="tp-d"><button class="${T.mode=='h'?'on':''}" data-tp="mode" data-v="h">${p2(T.h)}</button><i>:</i><button class="${T.mode=='m'?'on':''}" data-tp="mode" data-v="m">${p2(T.m)}</button></div><p class="tp-l">${T.mode=='h'?'Elige la hora':'Elige los minutos'}</p><div class="tp-g ${T.mode}">${g}</div><div class="tp-f"><button data-tp="clr">Borrar</button><button data-tp="cancel">Cancelar</button><button class="go" data-tp="ok">Listo</button></div></div>`};
+  o.innerHTML=`<div class="tp-p" role="dialog" aria-label="Elegir hora"><div class="tp-d"><button class="${T.mode=='h'?'on':''}" data-tp="mode" data-v="h">${p2(T.h)}</button><i>:</i><button class="${T.mode=='m'?'on':''}" data-tp="mode" data-v="m">${p2(T.m)}</button></div><p class="tp-l">${T.mode=='h'?'Elige la hora':'Elige los minutos'}</p><div class="tp-g ${T.mode}">${g}</div><div class="tp-f"><button data-tp="clr">Borrar</button><button data-tp="cancel">Cancelar</button><button class="tp-ok" data-tp="ok" aria-label="Listo">${ic('check',26)}</button></div></div>`};
  draw();
  o.addEventListener('click',e=>{if(e.target===o){o.remove();return}const b=e.target.closest('[data-tp]');if(!b)return;const a=b.dataset.tp;
   if(a=='h'){T.h=+b.dataset.v;T.mode='m';draw()}
@@ -319,7 +319,7 @@ function calClose(){const p=document.getElementById('calw');if(p&&!p.hidden){p.h
 function calRefresh(){const p=document.getElementById('calw');if(!p||p.hidden)return;const b=p.querySelector('.cw-b'),y=b.scrollTop;b.innerHTML=calendario();b.scrollTop=y}
 function calWin(){let p=document.getElementById('calw');
  if(!p){p=document.createElement('div');p.id='calw';p.className='cw';
-  p.innerHTML=`<div class="cw-bk" data-cw="close"></div><div class="cw-p noswipe" role="dialog" aria-label="Calendario"><div class="cw-hd"><b>Calendario</b><button class="pl" data-act="caladd" aria-label="Agregar evento">${ic('plus',24)}</button><button class="x" data-cw="close" aria-label="Cerrar">${ic('x',20)}</button></div><div class="cw-b"></div></div>`;
+  p.innerHTML=`<div class="cw-bk" data-cw="close"></div><div class="cw-p noswipe" role="dialog" aria-label="Calendario"><div class="cw-hd"><b>Calendario</b><button class="pl" data-act="caladd" aria-label="Agregar evento">${ic('plus',22)}<span>Agregar</span></button><button class="x" data-cw="close" aria-label="Cerrar">${ic('x',20)}</button></div><div class="cw-b"></div></div>`;
   p.addEventListener('click',e=>{if(e.target.closest('[data-cw="close"]'))calClose()});
   document.body.appendChild(p)}
  p.hidden=false;document.body.style.overflow='hidden';document.documentElement.classList.add('sci-lock');calRefresh()}
@@ -518,7 +518,7 @@ document.addEventListener('click',async e=>{
  else if(a=='calwin'){e.preventDefault();calWin()}
  else if(a=='calp'||a=='caln'){CAL.m+=a=='caln'?1:-1;if(CAL.m<0){CAL.m=11;CAL.y--}if(CAL.m>11){CAL.m=0;CAL.y++}CAL.sel=null;calRefresh()}
  else if(a=='calhoy'){const t=new Date();CAL.y=t.getFullYear();CAL.m=t.getMonth();CAL.sel=null;calRefresh()}
- else if(a=='calday'){CAL.sel=CAL.sel==d.d?null:d.d;calRefresh()}
+ else if(a=='calday'){const t=Date.now();CAL.sel=d.d;if(CAL.td==d.d&&t-(CAL.tt||0)<450){CAL.tt=0;calRefresh();calOpen(null)}else{CAL.td=d.d;CAL.tt=t;calRefresh()}}
  else if(a=='calall'){CAL.sel=null;calRefresh()}
  else if(a=='caladd')calOpen(null);
  else if(a=='caledit')calOpen(d.id);
