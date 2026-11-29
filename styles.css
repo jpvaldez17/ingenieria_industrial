@@ -1252,3 +1252,10 @@ nav a[data-r=inicio] svg.ic path:last-child{fill:#000;stroke:#000}
 .dz-r{margin-top:14px;background:#fff;border-left:7px solid var(--tq);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
 .dz-r small{color:var(--mu);font-size:.8rem;font-weight:700}.dz-r b{font-size:1.5rem;color:#000;word-break:break-all}.dz-r b i{font-style:normal;color:var(--mu);font-size:.9rem}
 .dz-r.err{border-left-color:#c8102e;color:#8f1d2c;font-weight:700}
+
+/* ===== v109: Despejar muestra la fórmula despejada (sin casillas) ===== */
+.dz-p .fx{margin:6px 0 2px}
+.dz-res{position:relative;margin-top:4px;background:#fff;border-left:7px solid var(--tq);border-radius:14px;padding:10px 54px 10px 12px;display:flex;flex-direction:column;gap:6px}
+.dz-res .fx{margin:0;overflow-x:auto}
+.dz-res small{color:var(--mu);font-size:.78rem;font-weight:700}
+.dz-cb{position:absolute;right:8px;top:8px}
