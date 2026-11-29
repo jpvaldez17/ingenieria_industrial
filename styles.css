@@ -1259,3 +1259,13 @@ nav a[data-r=inicio] svg.ic path:last-child{fill:#000;stroke:#000}
 .dz-res .fx{margin:0;overflow-x:auto}
 .dz-res small{color:var(--mu);font-size:.78rem;font-weight:700}
 .dz-cb{position:absolute;right:8px;top:8px}
+
+/* ===== v110: semestre de la materia seleccionada en Mi carrera (colores invertidos) ===== */
+.sem.hascur{border-color:#2c3136}
+.sem.hascur>summary{background:#2c3136;color:#fff;margin:-14px -14px -14px;padding:14px;border-radius:15px}
+.sem.hascur[open]>summary{margin-bottom:0;border-radius:15px 15px 0 0}
+.sem.hascur>summary .num{background:#fff}
+.sem.hascur>summary .avg{background:transparent;border-color:#8b5e3c}
+.sem.hascur>summary .avg i{color:#cfd3d6}
+.sem.hascur>summary .avg b{color:#fff}
+.sem.hascur>summary .cv{color:#fff}
