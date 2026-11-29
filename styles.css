@@ -1355,7 +1355,7 @@ nav a[data-r=inicio] svg.ic path:last-child{fill:#000;stroke:#000}
 .cd{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .chint{margin:8px 0 0;text-align:center;font-size:.72rem;font-weight:700;color:var(--mu)}
 .cd.sel b{-webkit-text-stroke:2px #fff;paint-order:stroke fill;text-shadow:0 0 2px #fff}
-.cd.hoy b{color:#fff;-webkit-text-stroke:2px #8f1d2c;paint-order:stroke fill;text-shadow:0 0 2px #8f1d2c}
+.cd.hoy b{color:#fff}
 
 /* ===== v115: selector de hora: botones de abajo y color de lo marcado ===== */
 .tp-f{align-items:center;gap:8px}
@@ -1369,6 +1369,12 @@ nav a[data-r=inicio] svg.ic path:last-child{fill:#000;stroke:#000}
 
 /* ===== v116: icono de Tecnología, datos y decisiones en café oscuro ===== */
 .dtec .dh .bd .ic{color:#7f4a1f!important}
+
+/* ===== v118: días con bordecito fino; hoy con el borde vino en el cuadro (no en el número); gráfica ===== */
+.cd{border-width:1px;border-style:solid;border-color:#111}
+.cd.sel,.cd.hoy{border-width:2px}
+.cd.hoy{border-color:#8f1d2c}
+.cd.hoy.sel{border-color:var(--tq)}
 
 /* ===== MODO OSCURO (generado) ===== */
 html.oscuro{color-scheme:dark;--nv-t:#5893da;--ok-t:#4be785;--tq-t:#71b5c1;--b-t:#46b1ec;--rojo-t:#dd5567}
@@ -1996,7 +2002,7 @@ html.oscuro #rt{background:#000000;color:#ffffff;border-color:#c8202f;box-shadow
 html.oscuro #rt .ic{color:#c9cdd0}
 html.oscuro .chint{color:var(--mu)}
 html.oscuro .cd.sel b{-webkit-text-stroke:2px #1a1a1a;text-shadow:0 0 2px #1a1a1a}
-html.oscuro .cd.hoy b{color:#ffffff;-webkit-text-stroke:2px #8f1d2c;text-shadow:0 0 2px #8f1d2c}
+html.oscuro .cd.hoy b{color:#ffffff}
 html.oscuro .tp-f [data-tp="clr"]{background:#000000;border:2px solid #8f1d2c;color:#d1303c}
 html.oscuro .tp-f [data-tp="cancel"]{background:#3c3e41;border:2px solid #616161;color:#dd5567}
 html.oscuro .tp-f .tp-ok{background:#15965a;border:3px solid #1a1a1a;box-shadow:0 0 0 2px #616161;color:#000000}
@@ -2004,4 +2010,15 @@ html.oscuro .tp-f .tp-ok .ic{color:#f7f7f7}
 html.oscuro .tp-d button.on{background:#336b75;color:#ffffff;box-shadow:0 0 0 2px #7fd6de}
 html.oscuro .tp-c.on{background:#336b75;color:#ffffff;border-color:#616161}
 html.oscuro .dtec .dh .bd .ic{color:#d7935b!important}
+html.oscuro .cd{border-color:#666666}
+html.oscuro .cd.hoy{border-color:#8f1d2c}
+html.oscuro .cd.hoy.sel{border-color:var(--tq)}
 html.oscuro .tp-f .tp-ok .ic{color:#000}
+html.oscuro .cd{border-width:1px}
+html.oscuro .cd.sel,html.oscuro .cd.hoy{border-width:2px}
+html.oscuro .cd:not(.sel):not(.hoy){border-color:#80868c}
+html.oscuro .ntln{stroke:#d1d5db}
+html.oscuro .ntsvg text[fill="#374151"]{fill:#cbd5e1}
+html.oscuro .ld.pendiente{background:#4ea8ff}
+html.oscuro .dt.pendiente{--k:#4ea8ff}
+html.oscuro .srow[data-e="pendiente"] .sd{background:#4ea8ff}
