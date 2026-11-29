@@ -129,7 +129,7 @@ function home(){
  <div class="curd"><strong><i class="dot"></i>${dt.t}</strong><p>${dt.p}</p></div></div>
  ${dtHTML()}
  <h2 class="acch">${ic('grid',20)} ACCESOS DIRECTOS</h2>
- <div class="accs">${tl('#/carrera','#8b5e3c','185,28,40','cap','Mi carrera','Materias por semestre')}<a class="acc" href="#/inicio" data-act="calwin" style="--c:#1686c9;--haz:42,160,240"><span class="bd">${ic('cal',22)}</span><span class="at"><b>Calendario</b><small>Exámenes y trabajos</small></span></a>${tl('#/biblioteca','#e67e00','255,122,0','lib','Biblioteca','PDF y apuntes')}${tl('#/formulario/'+cur,'#15965a','34,192,111','calc','Calculadoras','Fórmulas y cálculo')}</div>
+ <div class="accs">${tl('#/carrera','#8b5e3c','185,28,40','cap','Mi carrera','Materias por semestre')}<a class="acc" href="#/inicio" data-act="calwin" style="--c:#1686c9;--haz:42,160,240"><span class="bd">${ic('cal',22)}</span><span class="at"><b>Calendario</b><small>Exámenes y trabajos</small></span></a>${tl('#/biblioteca','#e67e00','255,122,0','lib','Biblioteca','PDF y apuntes')}<a class="acc" href="#/inicio" data-act="calcdir" style="--c:#336B75;--haz:51,107,117"><span class="bd">${ic('calc',22)}</span><span class="at"><b>Calculadora</b><small>Científica</small></span></a></div>
  ${favs?`<h2>Favoritos</h2><div class="card">${favs}</div>`:''}
  ${chartNotas()}${bkHTML()}`}
 
@@ -516,6 +516,7 @@ document.addEventListener('click',async e=>{
  else if(a=='conv')convOpen();
  else if(a=='dz')dzOpen(d.f);
  else if(a=='calwin'){e.preventDefault();calWin()}
+ else if(a=='calcdir'){e.preventDefault();sciOpen()}
  else if(a=='calp'||a=='caln'){CAL.m+=a=='caln'?1:-1;if(CAL.m<0){CAL.m=11;CAL.y--}if(CAL.m>11){CAL.m=0;CAL.y++}CAL.sel=null;calRefresh()}
  else if(a=='calhoy'){const t=new Date();CAL.y=t.getFullYear();CAL.m=t.getMonth();CAL.sel=null;calRefresh()}
  else if(a=='calday'){const t=Date.now();CAL.sel=d.d;if(CAL.td==d.d&&t-(CAL.tt||0)<450){CAL.tt=0;calRefresh();calOpen(null)}else{CAL.td=d.d;CAL.tt=t;calRefresh()}}
@@ -1209,6 +1210,11 @@ addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
 /*BACKNAV-END*/
 /* ===== Arranque, estado de conexión y PWA ===== */
 document.querySelectorAll('[data-i]').forEach(n=>n.innerHTML=ic(n.dataset.i,+n.dataset.s||22));
+/* Modo oscuro: se activa tocando la tuerquita del encabezado y se recuerda en este celular */
+{const g=document.querySelector('#top img.lg:not(.u)'),H=document.documentElement,LBL=()=>g&&g.setAttribute('aria-label',H.classList.contains('oscuro')?'Cambiar a modo claro':'Cambiar a modo oscuro');
+ if(g){g.setAttribute('role','button');g.setAttribute('tabindex','0');LBL();
+  const sw=()=>{const on=H.classList.toggle('oscuro');try{localStorage.setItem('ii-oscuro',on?'1':'0')}catch(e){}LBL();toast(on?'Modo oscuro':'Modo claro')};
+  g.addEventListener('click',sw);g.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();sw()}})}}
 {const lu=document.querySelector('#top img.u');if(lu){lu.style.cursor='pointer';lu.setAttribute('role','button');lu.setAttribute('tabindex','0');lu.setAttribute('aria-label','Abrir el calendario');lu.addEventListener('click',()=>calWin())}}
 (async()=>{
  const j=async u=>(await fetch(u)).json();
