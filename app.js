@@ -1,7 +1,7 @@
 'use strict';
 /* ===== Utilidades e iconos (estilo Lucide, SVG en línea: funcionan sin conexión) ===== */
 const $=s=>document.querySelector(s),app=$('#app');
-const I={tbl:'<path d="M12 3v18"/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/>',bookc:'<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/>',gear:'<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>',bulb:'<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>',alert:'<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/>',target:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/>',house:'<path d="M12 2.8 2.8 10.8h2.7V20a1.2 1.2 0 0 0 1.2 1.2h10.6a1.2 1.2 0 0 0 1.2-1.2v-9.2h2.7z"/><path d="M10 21.2v-5a2 2 0 0 1 4 0v5z"/>',home:'<path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/>',
+const I={tbl:'<path d="M12 3v18"/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/>',bookc:'<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/>',gear:'<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>',bulb:'<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>',alert:'<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/>',target:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/>',house:'<path d="M12 2.8 2.8 10.8h2.7V20a1.2 1.2 0 0 0 1.2 1.2h10.6a1.2 1.2 0 0 0 1.2-1.2v-9.2h2.7z"/><path d="M10 21.2v-5a2 2 0 0 1 4 0v5z"/>',home:'<path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/>',
 cap:'<path d="M21.42 10.92a1 1 0 0 0 0-1.84l-8.59-3.9a2 2 0 0 0-1.66 0l-8.57 3.9a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>',
 lib:'<path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/>',
 calc:'<rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8M16 14v4M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/>',
@@ -75,7 +75,7 @@ const kvGet=k=>tx('kv','readonly',s=>s.get(k)),kvSet=(k,v)=>tx('kv','readwrite',
 /* ===== Estado y datos (los contenidos viven en /data/*.json) ===== */
 const UO=new Set();const UOPEN=()=>[...UO];/* solo en memoria: se conserva al navegar, se reinicia al cerrar o actualizar */
 document.addEventListener('toggle',e=>{const d=e.target;if(!d||!d.matches||!d.matches('details.unit[data-k]'))return;const k=d.dataset.k;d.open?UO.add(k):UO.delete(k)},true);
-let D={},S={curh:[],nord:[],last:{},favs:[],done:[],misf:[],cur:null,notas:{},est:{},sc:{ok:0,bad:0},bk:{}},tab='c',cat='pdf',fsub='estadistica';
+let D={},S={curh:[],nord:[],last:{},favs:[],done:[],misf:[],cal:[],cur:null,notas:{},est:{},sc:{ok:0,bad:0},bk:{}},tab='c',cat='pdf',fsub='estadistica';
 const save=()=>{kvSet('favs',S.favs);kvSet('done',S.done);kvSet('sc',S.sc)};
 /* Carga bajo demanda: el contenido de cada materia se descarga solo cuando se necesita (al abrirla o al buscar) */
 const subFetch={};
@@ -129,7 +129,7 @@ function home(){
  <div class="curd"><strong><i class="dot"></i>${dt.t}</strong><p>${dt.p}</p></div></div>
  ${dtHTML()}
  <h2 class="acch">${ic('grid',20)} ACCESOS DIRECTOS</h2>
- <div class="accs">${tl('#/carrera','#8b5e3c','185,28,40','cap','Mi carrera','Materias por semestre')}<a class="acc" href="#/inicio" data-act="cal" style="--c:#1686c9;--haz:42,160,240"><span class="bd">${ic('cal',22)}</span><span class="at"><b>Calendario</b><small>Exámenes y trabajos</small></span></a>${tl('#/biblioteca','#e67e00','255,122,0','lib','Biblioteca','PDF y apuntes')}${tl('#/formulario/'+cur,'#15965a','34,192,111','calc','Calculadoras','Fórmulas y cálculo')}</div>
+ <div class="accs">${tl('#/carrera','#8b5e3c','185,28,40','cap','Mi carrera','Materias por semestre')}<a class="acc" href="#/calendario" style="--c:#1686c9;--haz:42,160,240"><span class="bd">${ic('cal',22)}</span><span class="at"><b>Calendario</b><small>Exámenes y trabajos</small></span></a>${tl('#/biblioteca','#e67e00','255,122,0','lib','Biblioteca','PDF y apuntes')}${tl('#/formulario/'+cur,'#15965a','34,192,111','calc','Calculadoras','Fórmulas y cálculo')}</div>
  ${favs?`<h2>Favoritos</h2><div class="card">${favs}</div>`:''}
  ${chartNotas()}${bkHTML()}`}
 
@@ -238,6 +238,70 @@ function dzDraw(){
  B.innerHTML=`<p class="dz-n">${esc(f.name)}</p>${orig}${z.n?`<p class="dz-t">${esc(z.n)}</p>`:''}<p class="dz-l">¿Qué variable quieres despejar?</p><div class="dz-cs">${chips}</div>${res}`;
  fitMath()
 }
+/* ===== Calendario: exámenes y trabajos (se guarda en este celular y entra en el respaldo) ===== */
+const CALT={ex:'Examen',ta:'Tarea',pr:'Proyecto',eo:'Exposición',ot:'Otro'};
+const MESES=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'],DSEM=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
+const p2=n=>String(n).padStart(2,'0'),dkey=(y,m,d)=>y+'-'+p2(m+1)+'-'+p2(d),tkey=()=>{const t=new Date();return dkey(t.getFullYear(),t.getMonth(),t.getDate())};
+const dparse=k=>{const[a,b,c]=k.split('-').map(Number);return new Date(a,b-1,c)},ddiff=k=>Math.round((dparse(k)-dparse(tkey()))/864e5);
+const dlong=k=>{const t=dparse(k);return DSEM[t.getDay()]+' '+t.getDate()+' de '+MESES[t.getMonth()].toLowerCase()};
+const drel=k=>{const n=ddiff(k);return n==0?'Hoy':n==1?'Mañana':n>1?`En ${n} días`:n==-1?'Ayer':`Hace ${-n} días`};
+const csort=(a,b)=>(a.d+(a.h||'99:99')).localeCompare(b.d+(b.h||'99:99'));
+let CAL={y:new Date().getFullYear(),m:new Date().getMonth(),sel:null};
+const csub=k=>SUBJ()[k]||{};
+function calEv(e){
+ const s=csub(e.k),c=s.color||'#336B75',n=ddiff(e.d),vn=!e.ok&&n<0;
+ return `<div class="ce ${e.ok?'ok':''} ${vn?'ven':''}" style="--c:${c}"><button class="ck" data-act="calok" data-id="${esc(e.id)}" aria-label="${e.ok?'Marcar como pendiente':'Marcar como hecho'}">${e.ok?ic('check',16):''}</button><div class="cb" data-act="caledit" data-id="${esc(e.id)}"><b>${esc(e.t)}</b><small>${esc(s.short||s.name||'Sin materia')} · ${CALT[e.ty]||'Otro'}</small><small>${dlong(e.d)}${e.h?' · '+esc(e.h):''}</small>${e.n?`<small class="cn">${esc(e.n)}</small>`:''}</div><span class="cr">${e.ok?'Hecho':drel(e.d)}</span></div>`}
+function calendario(){
+ const ev=S.cal||[],td=tkey(),off=(new Date(CAL.y,CAL.m,1).getDay()+6)%7,nd=new Date(CAL.y,CAL.m+1,0).getDate(),by={};
+ ev.forEach(e=>{(by[e.d]=by[e.d]||[]).push(e)});
+ let cells='<span class="cd-e"></span>'.repeat(off);
+ for(let d=1;d<=nd;d++){const k=dkey(CAL.y,CAL.m,d),pend=(by[k]||[]).filter(e=>!e.ok);
+  const dots=pend.slice(0,3).map(e=>`<i style="background:${csub(e.k).color||'#336B75'}"></i>`).join('');
+  cells+=`<button class="cd ${k==td?'hoy':''} ${k==CAL.sel?'sel':''} ${k<td&&pend.length?'ven':''}" data-act="calday" data-d="${k}" aria-label="${dlong(k)}"><b>${d}</b><span class="cds">${dots}</span></button>`}
+ const wk=['L','M','M','J','V','S','D'].map(x=>`<span>${x}</span>`).join('');
+ let list;
+ if(CAL.sel){const es=ev.filter(e=>e.d==CAL.sel).sort(csort);
+  list=`<h3 class="cth">${dlong(CAL.sel)}</h3>${es.length?es.map(calEv).join(''):'<p class="cem">No hay nada este día. Toca + para agregar.</p>'}<button class="cva" data-act="calall">Ver todo lo que viene</button>`}
+ else{const pend=ev.filter(e=>!e.ok).sort(csort),ve=pend.filter(e=>e.d<td),pr=pend.filter(e=>e.d>=td),hc=ev.filter(e=>e.ok).sort(csort).reverse();
+  list=(ve.length?`<h3 class="cth cv">Vencidos</h3>${ve.map(calEv).join('')}`:'')+`<h3 class="cth">Lo que viene</h3>`+(pr.length?pr.map(calEv).join(''):'<p class="cem">No tienes pendientes. Toca + para agregar un examen o un trabajo.</p>')+(hc.length?`<details class="chd"><summary>Hechos (${hc.length})</summary>${hc.map(calEv).join('')}</details>`:'')}
+ return `<div class="fhead"><h1>Calendario</h1><div class="fh-r"><div class="fb"><button class="abk" data-act="caladd" aria-label="Agregar evento">${ic('plus',26)}</button><small>Agregar</small></div></div></div>
+ <div class="card cal"><div class="cmh"><button class="cnv" data-act="calp" aria-label="Mes anterior">${ic('chevL',20)}</button><div class="cmt"><b>${MESES[CAL.m]} ${CAL.y}</b><button class="cho" data-act="calhoy">Hoy</button></div><button class="cnv" data-act="caln" aria-label="Mes siguiente">${ic('chevR',20)}</button></div><div class="cwk">${wk}</div><div class="cgr">${cells}</div></div>
+ <div class="cli">${list}</div>`}
+function calOpen(id){
+ const e=id?(S.cal||[]).find(x=>x.id==id):null;
+ const base=e||{t:'',k:curId(),ty:'ex',d:CAL.sel||tkey(),h:'',n:''};
+ let o=document.getElementById('calO');if(o)o.remove();
+ const opts=D.career.semesters.map(sm=>`<optgroup label="${ORD[sm.n]||sm.n+'.º'} Semestre">${sm.items.map(k=>`<option value="${k}" ${k==base.k?'selected':''}>${esc(csub(k).name||k)}</option>`).join('')}</optgroup>`).join('');
+ o=document.createElement('div');o.id='calO';o.className='dz-o';
+ o.innerHTML=`<div class="dz-p" role="dialog" aria-label="${e?'Editar evento':'Nuevo evento'}"><div class="dz-h"><b>${e?'Editar evento':'Nuevo evento'}</b><button class="dz-x" data-cf="close" aria-label="Cerrar">${ic('x',18)}</button></div><div class="dz-sc">
+ <label class="cfl">Título<input id="cfT" autocomplete="off" placeholder="Ej.: Examen parcial de Álgebra" value="${esc(base.t)}"></label>
+ <label class="cfl">Materia<select id="cfK">${opts}</select></label>
+ <p class="dz-l">Tipo</p><div class="dz-cs" id="cfY">${Object.entries(CALT).map(([k,v])=>`<button class="dz-c ${k==base.ty?'on':''}" data-cf="ty" data-v="${k}">${v}</button>`).join('')}</div>
+ <div class="cfr"><label class="cfl">Fecha<input id="cfD" type="date" value="${base.d}"></label><label class="cfl">Hora (opcional)<input id="cfH" type="time" value="${base.h||''}"></label></div>
+ <label class="cfl">Nota (opcional)<input id="cfN" autocomplete="off" placeholder="Ej.: capítulos 1 al 3" value="${esc(base.n||'')}"></label>
+ <button class="dz-go" data-cf="save">Guardar</button>${e?'<button class="cfd" data-cf="del">Eliminar</button>':''}</div></div>`;
+ document.body.appendChild(o);
+ let ty=base.ty;
+ o.addEventListener('click',async ev=>{const b=ev.target.closest('[data-cf]');if(ev.target===o){o.remove();return}if(!b)return;const a=b.dataset.cf;
+  if(a=='close')o.remove();
+  else if(a=='ty'){ty=b.dataset.v;o.querySelectorAll('#cfY .dz-c').forEach(x=>x.classList.toggle('on',x==b))}
+  else if(a=='save'){const t=o.querySelector('#cfT').value.trim(),d=o.querySelector('#cfD').value;
+   if(!t){o.querySelector('#cfT').focus();toast('Escribe un título');return}
+   if(!d){toast('Elige una fecha');return}
+   const n={id:e?e.id:'e'+Date.now(),t,k:o.querySelector('#cfK').value,ty,d,h:o.querySelector('#cfH').value,n:o.querySelector('#cfN').value.trim(),ok:e?!!e.ok:false};
+   S.cal=[...(S.cal||[]).filter(x=>x.id!=n.id),n];await kvSet('cal',S.cal);
+   const dt=dparse(d);CAL.y=dt.getFullYear();CAL.m=dt.getMonth();CAL.sel=d;o.remove();render();toast('Guardado ✓')}
+  else if(a=='del'){if(!confirm('¿Eliminar este evento?'))return;S.cal=(S.cal||[]).filter(x=>x.id!=e.id);await kvSet('cal',S.cal);o.remove();render();toast('Evento eliminado')}})
+}
+/* Aviso del calendario: sale una vez al abrir la app (y una vez por día) si hay algo pendiente para hoy, mañana o pasado mañana */
+function calRemind(){
+ const td=tkey();if(SS.get('rem','')===td)return;
+ const es=(S.cal||[]).filter(e=>!e.ok&&ddiff(e.d)>=0&&ddiff(e.d)<=2).sort(csort);if(!es.length)return;
+ SS.set('rem',td);const e=es[0],m=es.length-1;
+ let t=document.getElementById('rt');if(!t){t=document.createElement('div');t.id='rt';t.setAttribute('role','status');t.addEventListener('click',()=>{t.classList.remove('show');if(location.hash!='#/calendario')location.hash='#/calendario'});document.body.appendChild(t)}
+ t.innerHTML=`${ic('clock',22)}<span><b>${esc(e.t)}</b> · ${CALT[e.ty]||'Otro'} · ${drel(e.d).toLowerCase()}${e.h?' '+esc(e.h):''}${m?` (+${m} más)`:''}</span>`;
+ t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),5200)}
+async function calOk(id){const e=(S.cal||[]).find(x=>x.id==id);if(!e)return;e.ok=!e.ok;await kvSet('cal',S.cal);render()}
 function calc(id){
  const f=D.formulas.find(x=>x.id==id);if(!f)return nf();const s=SUBJ()[f.subject];
  const fx=f.mathml?`<div class="fx">${mx({mathml:tintMath(f.mathml)})}</div>`:`<div class="fx"><code>${f.tex}</code></div>`;
@@ -385,11 +449,11 @@ const buscar=()=>`<div class="searchbox">${ic('search')}<input id="q" placeholde
 /* ===== Router (hash): #/inicio #/carrera #/materia/id #/tema/id/tid #/biblioteca #/formulario/id #/calc/id #/buscar ===== */
 async function render(){
  const[r,a,b]=location.hash.slice(2).split('/'),route=r||'inicio';
- const V={inicio:home,carrera,biblioteca,formulario:()=>formulario(a),materia:()=>materia(a),tema:()=>tema(a,b),calc:()=>calc(a),buscar};
+ const V={inicio:home,carrera,biblioteca,formulario:()=>formulario(a),materia:()=>materia(a),tema:()=>tema(a,b),calc:()=>calc(a),calendario,buscar};
  const need=(!V[route]||route=='inicio')?[curId(),...S.favs.map(f=>f.split('/')[0])]:(route=='materia'||route=='tema')?[a]:route=='biblioteca'?[curId()]:[];
  await Promise.all([...new Set(need)].map(ensureSub));
  app.innerHTML=fixM(await (V[route]||home)());
- const act={materia:'carrera',tema:'carrera',calc:'formulario',buscar:'inicio'}[route]||route;
+ const act={materia:'carrera',tema:'carrera',calc:'formulario',buscar:'inicio',calendario:'inicio'}[route]||route;
  if(route!='buscar'){const m=SS.get('lt',{});m[act]=location.hash||'#/inicio';SS.set('lt',m)}
  document.querySelectorAll('nav a').forEach(n=>n.classList.toggle('on',n.dataset.r==act));
  if(route=='buscar'){const q=$('#q');q.focus();q.oninput=async()=>{const v=q.value;if(norm(v.trim()).length>=2)await ensureAll();if(q.value===v)$('#res').innerHTML=results(v)}}
@@ -418,7 +482,13 @@ document.addEventListener('click',async e=>{
  else if(a=='ncancel')notaCancel(d.k);
  else if(a=='conv')convOpen();
  else if(a=='dz')dzOpen(d.f);
- else if(a=='cal')toast('Calendario: próximamente');
+ else if(a=='calp'||a=='caln'){CAL.m+=a=='caln'?1:-1;if(CAL.m<0){CAL.m=11;CAL.y--}if(CAL.m>11){CAL.m=0;CAL.y++}CAL.sel=null;render()}
+ else if(a=='calhoy'){const t=new Date();CAL.y=t.getFullYear();CAL.m=t.getMonth();CAL.sel=null;render()}
+ else if(a=='calday'){CAL.sel=CAL.sel==d.d?null:d.d;render()}
+ else if(a=='calall'){CAL.sel=null;render()}
+ else if(a=='caladd')calOpen(null);
+ else if(a=='caledit')calOpen(d.id);
+ else if(a=='calok')calOk(d.id);
  else if(a=='semtg'){const e=document.getElementById('semList');if(e){e.hidden=!e.hidden;if(!e.hidden){const o=e.querySelector('.sbtn.on');if(o)o.scrollIntoView({block:'nearest',inline:'center'})}}}
  else if(a=='setsel'){if(e.target.closest('a,input,button'))return;const t=Date.now();if(TAP.k==d.k&&t-TAP.t<500){TAP={k:null,t:0};location.hash='#/materia/'+d.k}else{TAP={k:d.k,t};SEL=d.k;render()}}
  else if(a=='gpt'){toast(`${SUBJ()[d.k].name}: ${fp(+d.v)}`)}
@@ -447,7 +517,7 @@ document.addEventListener('click',async e=>{
  else if(a=='gfclr'){GF.clear();gRefresh()}});
 
 /* ===== Respaldo del avance: descargar y cargar un archivo JSON (notas, temas estudiados, favoritos…) ===== */
-const BKK=['nord','last','favs','done','cur','notas','est','misf'];
+const BKK=['nord','last','favs','done','cur','notas','est','misf','cal'];
 const bkFmt=t=>t?new Date(t).toLocaleString('es',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):null;
 const bkDates=()=>`<span><b>Última carga</b>${bkFmt(S.bk.carga)||'Sin cargas todavía'}</span><span><b>Último respaldo</b>${bkFmt(S.bk.resp)||'Sin respaldos todavía'}</span>`;
 function bkHTML(){const bt=(act,c,i,t)=>`<button class="bkbtn" data-act="${act}" style="--c:${c}">${ic(i,18)}<span>${t}</span></button>`;
@@ -473,8 +543,9 @@ async function bkImport(file){let j;
   S.done=[...new Set([...S.done,...arr(d.done)])];S.favs=[...new Set([...S.favs,...arr(d.favs)])];
   S.nord=[...new Set([...arr(d.nord),...S.nord])].filter(k=>S.notas[k]!=null&&!isNaN(S.notas[k]));
   const mf=new Map(S.misf.map(f=>[f.id,f]));arr(d.misf).forEach(f=>{if(f&&f.id!=null)mf.set(f.id,f)});S.misf=[...mf.values()];
+  const ce=new Map((S.cal||[]).map(x=>[x.id,x]));arr(d.cal).forEach(x=>{if(x&&x.id!=null&&x.d)ce.set(x.id,x)});S.cal=[...ce.values()];
   if(!S.cur&&d.cur)S.cur=d.cur;
-  await Promise.all(['notas','est','last','done','favs','nord','misf','cur'].map(k=>kvSet(k,S[k])));
+  await Promise.all(['notas','est','last','done','favs','nord','misf','cur','cal'].map(k=>kvSet(k,S[k])));
   S.bk.carga=Date.now();await kvSet('bk',S.bk);bkPersist();mergeF();await render();toast('Datos cargados ✓')}
  catch(e){alert('No se pudieron guardar los datos en este dispositivo.')}}
 document.addEventListener('change',e=>{const t=e.target;if(t&&t.id=='bki'){const f=t.files[0];t.value='';if(f)bkImport(f)}});
@@ -1104,12 +1175,13 @@ addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
 /*BACKNAV-END*/
 /* ===== Arranque, estado de conexión y PWA ===== */
 document.querySelectorAll('[data-i]').forEach(n=>n.innerHTML=ic(n.dataset.i,+n.dataset.s||22));
+{const lu=document.querySelector('#top img.u');if(lu){lu.style.cursor='pointer';lu.setAttribute('role','button');lu.setAttribute('tabindex','0');lu.setAttribute('aria-label','Abrir el calendario');lu.addEventListener('click',()=>{if(location.hash!='#/calendario')location.hash='#/calendario'})}}
 (async()=>{
  const j=async u=>(await fetch(u)).json();
  try{D.career=await j('career.json');D.formulas=await j('formulas.json');D.fbase=D.formulas;D.sub={};
-  S.nord=(await kvGet('nord'))||[];S.last=(await kvGet('last'))||{};S.favs=(await kvGet('favs'))||[];S.done=(await kvGet('done'))||[];S.sc=(await kvGet('sc'))||S.sc;S.cur=(await kvGet('cur'))||null;S.curh=(await kvGet('curh'))||[];S.notas=(await kvGet('notas'))||{};S.est=(await kvGet('est'))||{};S.misf=(await kvGet('misf'))||[];S.bk=(await kvGet('bk'))||{};
+  S.nord=(await kvGet('nord'))||[];S.last=(await kvGet('last'))||{};S.favs=(await kvGet('favs'))||[];S.done=(await kvGet('done'))||[];S.sc=(await kvGet('sc'))||S.sc;S.cur=(await kvGet('cur'))||null;S.curh=(await kvGet('curh'))||[];S.notas=(await kvGet('notas'))||{};S.est=(await kvGet('est'))||{};S.misf=(await kvGet('misf'))||[];S.cal=(await kvGet('cal'))||[];S.bk=(await kvGet('bk'))||{};
   if(/[?&]migrar\b/.test(location.search)){let c=0;for(const[k,s]of Object.entries(D.career.subjects))if(s.nota!=null&&S.notas[k]===undefined){S.notas[k]=s.nota;c++}await kvSet('notas',S.notas);history.replaceState(history.state,'',location.pathname+location.hash);setTimeout(()=>toast(c?`Notas copiadas a este celular: ${c}`:'No había notas por copiar'),700)}
- tx('kv','readwrite',s=>s.delete('gdrive')).catch(()=>{});mergeF();render();bkPersist()}
+ tx('kv','readwrite',s=>s.delete('gdrive')).catch(()=>{});mergeF();render();bkPersist();setTimeout(calRemind,1300)}
  catch(e){app.innerHTML='<div class="empty">No se pudieron cargar los datos. Abre la app desde un servidor (no con doble clic) o conéctate una vez a internet.</div>'}})();
 if('serviceWorker'in navigator){const had=navigator.serviceWorker.controller;
  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had)location.reload()});

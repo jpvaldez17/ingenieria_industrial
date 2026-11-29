@@ -1269,3 +1269,40 @@ nav a[data-r=inicio] svg.ic path:last-child{fill:#000;stroke:#000}
 .sem.hascur>summary .avg i{color:#cfd3d6}
 .sem.hascur>summary .avg b{color:#fff}
 .sem.hascur>summary .cv{color:#fff}
+
+/* ===== v111: Calendario (exámenes y trabajos) y botón Despejar con colores invertidos ===== */
+.cbk-w.dzb{background:#d3d6d9;color:#000}.cbk-w.dzb span{color:#000}.cbk-w.dzb .ic{color:#000;stroke:#000}
+.card.cal{padding:12px;margin-top:12px}
+.cmh{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.cnv{width:40px;height:40px;border-radius:12px;border:2px solid #8f1d2c;background:#0d0d0d;color:#f1f1f1;display:grid;place-items:center;cursor:pointer;padding:0;box-shadow:0 3px 8px rgba(143,29,44,.35)}
+.cmt{display:flex;flex-direction:column;align-items:center;gap:3px}.cmt b{font-size:1.1rem;text-transform:uppercase;letter-spacing:.03em;color:#111}
+.cho{border:2px solid #8b5e3c;background:#fff;color:#111;border-radius:99px;padding:1px 12px;font:700 .72rem var(--fuente,inherit);cursor:pointer}
+.cwk,.cgr{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.cwk span{text-align:center;font-size:.7rem;font-weight:800;color:var(--mu);padding:4px 0}
+.cd,.cd-e{min-height:46px}
+.cd{border:2px solid transparent;background:#eef0f2;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:2px 0;cursor:pointer;font-family:var(--fuente,inherit);color:#111}
+.cd b{font-size:.95rem}.cds{display:flex;gap:3px;height:6px}.cds i{width:6px;height:6px;border-radius:50%;display:block}
+.cd.hoy{background:#000;color:#fff}.cd.ven b{color:#8f1d2c}.cd.hoy.ven b{color:#ff6b7a}
+.cd.sel{border-color:var(--tq);box-shadow:0 0 0 2px color-mix(in srgb,var(--tq) 30%,transparent)}
+.cli{margin-top:6px}
+.cth{margin:14px 0 8px;padding-left:10px;border-left:5px solid var(--tq);font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;color:#111}.cth.cv{border-left-color:#8f1d2c;color:#8f1d2c}
+.ce{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--ln);border-left:7px solid var(--c);border-radius:14px;padding:10px;margin-bottom:8px}
+.ck{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--c);background:#fff;color:#fff;display:grid;place-items:center;padding:0;cursor:pointer}
+.ce.ok .ck{background:var(--c)}.ck .ic{stroke-width:3.4}
+.cb{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;cursor:pointer}.cb b{font-size:.95rem;color:#111;word-break:break-word}.cb small{color:var(--mu);font-size:.78rem;font-weight:700}.cb .cn{font-weight:600}
+.cr{flex:none;font-size:.78rem;font-weight:800;color:#111;background:#eef0f2;border-radius:99px;padding:3px 9px}
+.ce.ven .cr{background:#8f1d2c;color:#fff}.ce.ok{opacity:.62}.ce.ok .cb b{text-decoration:line-through}
+.cem{color:var(--mu);font-weight:700;font-size:.9rem;margin:8px 2px}
+.cva{width:100%;margin-top:6px;border:2px solid #8f1d2c;background:#0d0d0d;color:#fff;border-radius:14px;padding:11px;font:800 .95rem var(--fuente,inherit);cursor:pointer}
+.chd{margin-top:10px}.chd summary{cursor:pointer;font-weight:800;color:var(--mu);padding:6px 2px}
+.cfl{display:block;margin:10px 0 0;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+.cfl input,.cfl select{display:block;width:100%;margin-top:5px;border:2px solid #c9cdd0;background:#fff;border-radius:12px;padding:10px;font:700 1rem var(--fuente,inherit);color:#000;outline:0;box-sizing:border-box;text-transform:none;letter-spacing:0}
+.cfl input:focus,.cfl select:focus{border-color:var(--tq)}
+.cfr{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cfd{width:100%;margin-top:10px;border:2px solid #8f1d2c;background:#fff;color:#8f1d2c;border-radius:16px;padding:12px;font:800 1rem var(--fuente,inherit);cursor:pointer}
+
+/* ===== v112: aviso del calendario (nubecita gris con borde rojo y relojito) ===== */
+#rt{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);width:max-content;max-width:92vw;background:#d3d6d9;color:#000;border:2px solid #8f1d2c;border-radius:18px;padding:9px 14px 9px 11px;display:flex;align-items:center;gap:9px;font-size:.88rem;font-weight:600;line-height:1.25;opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 4px 14px rgba(143,29,44,.4)}
+#rt.show{opacity:1;transform:translate(-50%,0);pointer-events:auto;cursor:pointer}
+#rt .ic{flex:none;color:#000}#rt b{font-weight:800}
+#top img.u{-webkit-tap-highlight-color:transparent}
