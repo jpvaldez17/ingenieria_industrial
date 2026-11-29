@@ -129,7 +129,7 @@ function home(){
  <div class="curd"><strong><i class="dot"></i>${dt.t}</strong><p>${dt.p}</p></div></div>
  ${dtHTML()}
  <h2 class="acch">${ic('grid',20)} ACCESOS DIRECTOS</h2>
- <div class="accs">${tl('#/carrera','#8b5e3c','185,28,40','cap','Mi carrera','Materias por semestre')}<a class="acc" href="#/calendario" style="--c:#1686c9;--haz:42,160,240"><span class="bd">${ic('cal',22)}</span><span class="at"><b>Calendario</b><small>Exámenes y trabajos</small></span></a>${tl('#/biblioteca','#e67e00','255,122,0','lib','Biblioteca','PDF y apuntes')}${tl('#/formulario/'+cur,'#15965a','34,192,111','calc','Calculadoras','Fórmulas y cálculo')}</div>
+ <div class="accs">${tl('#/carrera','#8b5e3c','185,28,40','cap','Mi carrera','Materias por semestre')}<a class="acc" href="#/inicio" data-act="calwin" style="--c:#1686c9;--haz:42,160,240"><span class="bd">${ic('cal',22)}</span><span class="at"><b>Calendario</b><small>Exámenes y trabajos</small></span></a>${tl('#/biblioteca','#e67e00','255,122,0','lib','Biblioteca','PDF y apuntes')}${tl('#/formulario/'+cur,'#15965a','34,192,111','calc','Calculadoras','Fórmulas y cálculo')}</div>
  ${favs?`<h2>Favoritos</h2><div class="card">${favs}</div>`:''}
  ${chartNotas()}${bkHTML()}`}
 
@@ -240,6 +240,8 @@ function dzDraw(){
 }
 /* ===== Calendario: exámenes y trabajos (se guarda en este celular y entra en el respaldo) ===== */
 const CALT={ex:'Examen',ta:'Tarea',pr:'Proyecto',eo:'Exposición',ot:'Otro'};
+/* Color de cada tipo (en el mismo orden de las pastillas): rojo oscuro, café, turquesa del tema, celeste, naranja */
+const CALC={ex:'#a3161f',ta:'#7a4a24',pr:'#2f7f8c',eo:'#3aa8e6',ot:'#e8650a'};
 const MESES=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'],DSEM=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
 const p2=n=>String(n).padStart(2,'0'),dkey=(y,m,d)=>y+'-'+p2(m+1)+'-'+p2(d),tkey=()=>{const t=new Date();return dkey(t.getFullYear(),t.getMonth(),t.getDate())};
 const dparse=k=>{const[a,b,c]=k.split('-').map(Number);return new Date(a,b-1,c)},ddiff=k=>Math.round((dparse(k)-dparse(tkey()))/864e5);
@@ -249,14 +251,14 @@ const csort=(a,b)=>(a.d+(a.h||'99:99')).localeCompare(b.d+(b.h||'99:99'));
 let CAL={y:new Date().getFullYear(),m:new Date().getMonth(),sel:null};
 const csub=k=>SUBJ()[k]||{};
 function calEv(e){
- const s=csub(e.k),c=s.color||'#336B75',n=ddiff(e.d),vn=!e.ok&&n<0;
+ const s=csub(e.k),c=CALC[e.ty]||CALC.ot,n=ddiff(e.d),vn=!e.ok&&n<0;
  return `<div class="ce ${e.ok?'ok':''} ${vn?'ven':''}" style="--c:${c}"><button class="ck" data-act="calok" data-id="${esc(e.id)}" aria-label="${e.ok?'Marcar como pendiente':'Marcar como hecho'}">${e.ok?ic('check',16):''}</button><div class="cb" data-act="caledit" data-id="${esc(e.id)}"><b>${esc(e.t)}</b><small>${esc(s.short||s.name||'Sin materia')} · ${CALT[e.ty]||'Otro'}</small><small>${dlong(e.d)}${e.h?' · '+esc(e.h):''}</small>${e.n?`<small class="cn">${esc(e.n)}</small>`:''}</div><span class="cr">${e.ok?'Hecho':drel(e.d)}</span></div>`}
 function calendario(){
  const ev=S.cal||[],td=tkey(),off=(new Date(CAL.y,CAL.m,1).getDay()+6)%7,nd=new Date(CAL.y,CAL.m+1,0).getDate(),by={};
  ev.forEach(e=>{(by[e.d]=by[e.d]||[]).push(e)});
  let cells='<span class="cd-e"></span>'.repeat(off);
  for(let d=1;d<=nd;d++){const k=dkey(CAL.y,CAL.m,d),pend=(by[k]||[]).filter(e=>!e.ok);
-  const dots=pend.slice(0,3).map(e=>`<i style="background:${csub(e.k).color||'#336B75'}"></i>`).join('');
+  const dots=pend.slice(0,3).map(e=>`<i style="background:${CALC[e.ty]||CALC.ot}"></i>`).join('');
   cells+=`<button class="cd ${k==td?'hoy':''} ${k==CAL.sel?'sel':''} ${k<td&&pend.length?'ven':''}" data-act="calday" data-d="${k}" aria-label="${dlong(k)}"><b>${d}</b><span class="cds">${dots}</span></button>`}
  const wk=['L','M','M','J','V','S','D'].map(x=>`<span>${x}</span>`).join('');
  let list;
@@ -264,44 +266,74 @@ function calendario(){
   list=`<h3 class="cth">${dlong(CAL.sel)}</h3>${es.length?es.map(calEv).join(''):'<p class="cem">No hay nada este día. Toca + para agregar.</p>'}<button class="cva" data-act="calall">Ver todo lo que viene</button>`}
  else{const pend=ev.filter(e=>!e.ok).sort(csort),ve=pend.filter(e=>e.d<td),pr=pend.filter(e=>e.d>=td),hc=ev.filter(e=>e.ok).sort(csort).reverse();
   list=(ve.length?`<h3 class="cth cv">Vencidos</h3>${ve.map(calEv).join('')}`:'')+`<h3 class="cth">Lo que viene</h3>`+(pr.length?pr.map(calEv).join(''):'<p class="cem">No tienes pendientes. Toca + para agregar un examen o un trabajo.</p>')+(hc.length?`<details class="chd"><summary>Hechos (${hc.length})</summary>${hc.map(calEv).join('')}</details>`:'')}
- return `<div class="fhead"><h1>Calendario</h1><div class="fh-r"><div class="fb"><button class="abk" data-act="caladd" aria-label="Agregar evento">${ic('plus',26)}</button><small>Agregar</small></div></div></div>
- <div class="card cal"><div class="cmh"><button class="cnv" data-act="calp" aria-label="Mes anterior">${ic('chevL',20)}</button><div class="cmt"><b>${MESES[CAL.m]} ${CAL.y}</b><button class="cho" data-act="calhoy">Hoy</button></div><button class="cnv" data-act="caln" aria-label="Mes siguiente">${ic('chevR',20)}</button></div><div class="cwk">${wk}</div><div class="cgr">${cells}</div></div>
+ return `<div class="card cal"><div class="cmh"><button class="cnv" data-act="calp" aria-label="Mes anterior">${ic('chevL',20)}</button><div class="cmt"><b>${MESES[CAL.m]} ${CAL.y}</b><button class="cho" data-act="calhoy">Hoy</button></div><button class="cnv" data-act="caln" aria-label="Mes siguiente">${ic('chevR',20)}</button></div><div class="cwk">${wk}</div><div class="cgr">${cells}</div></div>
  <div class="cli">${list}</div>`}
 function calOpen(id){
  const e=id?(S.cal||[]).find(x=>x.id==id):null;
  const base=e||{t:'',k:curId(),ty:'ex',d:CAL.sel||tkey(),h:'',n:''};
  let o=document.getElementById('calO');if(o)o.remove();
  const opts=D.career.semesters.map(sm=>`<optgroup label="${ORD[sm.n]||sm.n+'.º'} Semestre">${sm.items.map(k=>`<option value="${k}" ${k==base.k?'selected':''}>${esc(csub(k).name||k)}</option>`).join('')}</optgroup>`).join('');
- o=document.createElement('div');o.id='calO';o.className='dz-o';
+ o=document.createElement('div');o.id='calO';o.className='dz-o noswipe';
  o.innerHTML=`<div class="dz-p" role="dialog" aria-label="${e?'Editar evento':'Nuevo evento'}"><div class="dz-h"><b>${e?'Editar evento':'Nuevo evento'}</b><button class="dz-x" data-cf="close" aria-label="Cerrar">${ic('x',18)}</button></div><div class="dz-sc">
+ <p class="dz-l dz-l0">Tipo</p><div class="dz-cs" id="cfY">${Object.entries(CALT).map(([k,v])=>`<button class="dz-c ty ${k==base.ty?'on':''}" style="--tc:${CALC[k]}" data-cf="ty" data-v="${k}">${v}</button>`).join('')}</div>
  <label class="cfl">Título<input id="cfT" autocomplete="off" placeholder="Ej.: Examen parcial de Álgebra" value="${esc(base.t)}"></label>
  <label class="cfl">Materia<select id="cfK">${opts}</select></label>
- <p class="dz-l">Tipo</p><div class="dz-cs" id="cfY">${Object.entries(CALT).map(([k,v])=>`<button class="dz-c ${k==base.ty?'on':''}" data-cf="ty" data-v="${k}">${v}</button>`).join('')}</div>
- <div class="cfr"><label class="cfl">Fecha<input id="cfD" type="date" value="${base.d}"></label><label class="cfl">Hora (opcional)<input id="cfH" type="time" value="${base.h||''}"></label></div>
+ <div class="cfr"><label class="cfl">Fecha<input id="cfD" type="date" value="${base.d}"></label><div class="cfl">Hora (opcional)<button type="button" class="cft" id="cfH" data-cf="hora" data-v="${esc(base.h||'')}">${ic('clock',18)}<span>${base.h?esc(base.h):'Sin hora'}</span></button></div></div>
  <label class="cfl">Nota (opcional)<input id="cfN" autocomplete="off" placeholder="Ej.: capítulos 1 al 3" value="${esc(base.n||'')}"></label>
  <button class="dz-go" data-cf="save">Guardar</button>${e?'<button class="cfd" data-cf="del">Eliminar</button>':''}</div></div>`;
  document.body.appendChild(o);
  let ty=base.ty;
  o.addEventListener('click',async ev=>{const b=ev.target.closest('[data-cf]');if(ev.target===o){o.remove();return}if(!b)return;const a=b.dataset.cf;
   if(a=='close')o.remove();
+  else if(a=='hora')tpOpen(b);
   else if(a=='ty'){ty=b.dataset.v;o.querySelectorAll('#cfY .dz-c').forEach(x=>x.classList.toggle('on',x==b))}
   else if(a=='save'){const t=o.querySelector('#cfT').value.trim(),d=o.querySelector('#cfD').value;
    if(!t){o.querySelector('#cfT').focus();toast('Escribe un título');return}
    if(!d){toast('Elige una fecha');return}
-   const n={id:e?e.id:'e'+Date.now(),t,k:o.querySelector('#cfK').value,ty,d,h:o.querySelector('#cfH').value,n:o.querySelector('#cfN').value.trim(),ok:e?!!e.ok:false};
+   const n={id:e?e.id:'e'+Date.now(),t,k:o.querySelector('#cfK').value,ty,d,h:o.querySelector('#cfH').dataset.v||'',n:o.querySelector('#cfN').value.trim(),ok:e?!!e.ok:false};
    S.cal=[...(S.cal||[]).filter(x=>x.id!=n.id),n];await kvSet('cal',S.cal);
-   const dt=dparse(d);CAL.y=dt.getFullYear();CAL.m=dt.getMonth();CAL.sel=d;o.remove();render();toast('Guardado ✓')}
-  else if(a=='del'){if(!confirm('¿Eliminar este evento?'))return;S.cal=(S.cal||[]).filter(x=>x.id!=e.id);await kvSet('cal',S.cal);o.remove();render();toast('Evento eliminado')}})
+   const dt=dparse(d);CAL.y=dt.getFullYear();CAL.m=dt.getMonth();CAL.sel=d;o.remove();calRefresh();toast('Guardado ✓')}
+  else if(a=='del'){if(!confirm('¿Eliminar este evento?'))return;S.cal=(S.cal||[]).filter(x=>x.id!=e.id);await kvSet('cal',S.cal);o.remove();calRefresh();toast('Evento eliminado')}})
 }
+/* Selector de hora propio (reemplaza el reloj nativo): primero la hora, luego los minutos */
+function tpOpen(btn){
+ const m=(btn.dataset.v||'').match(/^(\d{2}):(\d{2})$/),T={h:m?+m[1]:new Date().getHours(),m:m?+m[2]:0,mode:'h'};
+ const o=document.createElement('div');o.className='tp-o noswipe';
+ const setV=v=>{btn.dataset.v=v;btn.querySelector('span').textContent=v||'Sin hora'};
+ const draw=()=>{
+  const g=T.mode=='h'?Array.from({length:24},(_,i)=>`<button class="tp-c ${i==T.h?'on':''}" data-tp="h" data-v="${i}">${p2(i)}</button>`).join('')
+   :Array.from({length:12},(_,i)=>i*5).map(v=>`<button class="tp-c ${v==T.m?'on':''}" data-tp="m" data-v="${v}">${p2(v)}</button>`).join('')+`<button class="tp-c tp-st" data-tp="mm">− 1 min</button><button class="tp-c tp-st" data-tp="mp">+ 1 min</button>`;
+  o.innerHTML=`<div class="tp-p" role="dialog" aria-label="Elegir hora"><div class="tp-d"><button class="${T.mode=='h'?'on':''}" data-tp="mode" data-v="h">${p2(T.h)}</button><i>:</i><button class="${T.mode=='m'?'on':''}" data-tp="mode" data-v="m">${p2(T.m)}</button></div><p class="tp-l">${T.mode=='h'?'Elige la hora':'Elige los minutos'}</p><div class="tp-g ${T.mode}">${g}</div><div class="tp-f"><button data-tp="clr">Borrar</button><button data-tp="cancel">Cancelar</button><button class="go" data-tp="ok">Listo</button></div></div>`};
+ draw();
+ o.addEventListener('click',e=>{if(e.target===o){o.remove();return}const b=e.target.closest('[data-tp]');if(!b)return;const a=b.dataset.tp;
+  if(a=='h'){T.h=+b.dataset.v;T.mode='m';draw()}
+  else if(a=='m'){T.m=+b.dataset.v;draw()}
+  else if(a=='mm'||a=='mp'){T.m=(T.m+(a=='mp'?1:59))%60;draw()}
+  else if(a=='mode'){T.mode=b.dataset.v;draw()}
+  else if(a=='clr'){setV('');o.remove()}
+  else if(a=='cancel')o.remove();
+  else if(a=='ok'){setV(p2(T.h)+':'+p2(T.m));o.remove()}});
+ document.body.appendChild(o)}
+/* Ventana flotante del calendario (igual que Conversiones): ocupa casi toda la pantalla y se cierra con la X */
+function calClose(){const p=document.getElementById('calw');if(p&&!p.hidden){p.hidden=true;document.body.style.overflow='';document.documentElement.classList.remove('sci-lock')}}
+function calRefresh(){const p=document.getElementById('calw');if(!p||p.hidden)return;const b=p.querySelector('.cw-b'),y=b.scrollTop;b.innerHTML=calendario();b.scrollTop=y}
+function calWin(){let p=document.getElementById('calw');
+ if(!p){p=document.createElement('div');p.id='calw';p.className='cw';
+  p.innerHTML=`<div class="cw-bk" data-cw="close"></div><div class="cw-p noswipe" role="dialog" aria-label="Calendario"><div class="cw-hd"><b>Calendario</b><button class="pl" data-act="caladd" aria-label="Agregar evento">${ic('plus',24)}</button><button class="x" data-cw="close" aria-label="Cerrar">${ic('x',20)}</button></div><div class="cw-b"></div></div>`;
+  p.addEventListener('click',e=>{if(e.target.closest('[data-cw="close"]'))calClose()});
+  document.body.appendChild(p)}
+ p.hidden=false;document.body.style.overflow='hidden';document.documentElement.classList.add('sci-lock');calRefresh()}
+addEventListener('hashchange',calClose);
+addEventListener('keydown',e=>{if(e.key=='Escape')calClose()});
 /* Aviso del calendario: sale una vez al abrir la app (y una vez por día) si hay algo pendiente para hoy, mañana o pasado mañana */
 function calRemind(){
  const td=tkey();if(SS.get('rem','')===td)return;
  const es=(S.cal||[]).filter(e=>!e.ok&&ddiff(e.d)>=0&&ddiff(e.d)<=2).sort(csort);if(!es.length)return;
  SS.set('rem',td);const e=es[0],m=es.length-1;
- let t=document.getElementById('rt');if(!t){t=document.createElement('div');t.id='rt';t.setAttribute('role','status');t.addEventListener('click',()=>{t.classList.remove('show');if(location.hash!='#/calendario')location.hash='#/calendario'});document.body.appendChild(t)}
+ let t=document.getElementById('rt');if(!t){t=document.createElement('div');t.id='rt';t.setAttribute('role','status');t.addEventListener('click',()=>{t.classList.remove('show');calWin()});document.body.appendChild(t)}
  t.innerHTML=`${ic('clock',22)}<span><b>${esc(e.t)}</b> · ${CALT[e.ty]||'Otro'} · ${drel(e.d).toLowerCase()}${e.h?' '+esc(e.h):''}${m?` (+${m} más)`:''}</span>`;
  t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),5200)}
-async function calOk(id){const e=(S.cal||[]).find(x=>x.id==id);if(!e)return;e.ok=!e.ok;await kvSet('cal',S.cal);render()}
+async function calOk(id){const e=(S.cal||[]).find(x=>x.id==id);if(!e)return;e.ok=!e.ok;await kvSet('cal',S.cal);calRefresh()}
 function calc(id){
  const f=D.formulas.find(x=>x.id==id);if(!f)return nf();const s=SUBJ()[f.subject];
  const fx=f.mathml?`<div class="fx">${mx({mathml:tintMath(f.mathml)})}</div>`:`<div class="fx"><code>${f.tex}</code></div>`;
@@ -448,7 +480,8 @@ const buscar=()=>`<div class="searchbox">${ic('search')}<input id="q" placeholde
 
 /* ===== Router (hash): #/inicio #/carrera #/materia/id #/tema/id/tid #/biblioteca #/formulario/id #/calc/id #/buscar ===== */
 async function render(){
- const[r,a,b]=location.hash.slice(2).split('/'),route=r||'inicio';
+ let[r,a,b]=location.hash.slice(2).split('/');if(r=='calendario'){history.replaceState(null,'',location.pathname+location.search+'#/inicio');r='inicio';setTimeout(calWin,0)}
+ const route=r||'inicio';
  const V={inicio:home,carrera,biblioteca,formulario:()=>formulario(a),materia:()=>materia(a),tema:()=>tema(a,b),calc:()=>calc(a),calendario,buscar};
  const need=(!V[route]||route=='inicio')?[curId(),...S.favs.map(f=>f.split('/')[0])]:(route=='materia'||route=='tema')?[a]:route=='biblioteca'?[curId()]:[];
  await Promise.all([...new Set(need)].map(ensureSub));
@@ -482,10 +515,11 @@ document.addEventListener('click',async e=>{
  else if(a=='ncancel')notaCancel(d.k);
  else if(a=='conv')convOpen();
  else if(a=='dz')dzOpen(d.f);
- else if(a=='calp'||a=='caln'){CAL.m+=a=='caln'?1:-1;if(CAL.m<0){CAL.m=11;CAL.y--}if(CAL.m>11){CAL.m=0;CAL.y++}CAL.sel=null;render()}
- else if(a=='calhoy'){const t=new Date();CAL.y=t.getFullYear();CAL.m=t.getMonth();CAL.sel=null;render()}
- else if(a=='calday'){CAL.sel=CAL.sel==d.d?null:d.d;render()}
- else if(a=='calall'){CAL.sel=null;render()}
+ else if(a=='calwin'){e.preventDefault();calWin()}
+ else if(a=='calp'||a=='caln'){CAL.m+=a=='caln'?1:-1;if(CAL.m<0){CAL.m=11;CAL.y--}if(CAL.m>11){CAL.m=0;CAL.y++}CAL.sel=null;calRefresh()}
+ else if(a=='calhoy'){const t=new Date();CAL.y=t.getFullYear();CAL.m=t.getMonth();CAL.sel=null;calRefresh()}
+ else if(a=='calday'){CAL.sel=CAL.sel==d.d?null:d.d;calRefresh()}
+ else if(a=='calall'){CAL.sel=null;calRefresh()}
  else if(a=='caladd')calOpen(null);
  else if(a=='caledit')calOpen(d.id);
  else if(a=='calok')calOk(d.id);
@@ -1175,7 +1209,7 @@ addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
 /*BACKNAV-END*/
 /* ===== Arranque, estado de conexión y PWA ===== */
 document.querySelectorAll('[data-i]').forEach(n=>n.innerHTML=ic(n.dataset.i,+n.dataset.s||22));
-{const lu=document.querySelector('#top img.u');if(lu){lu.style.cursor='pointer';lu.setAttribute('role','button');lu.setAttribute('tabindex','0');lu.setAttribute('aria-label','Abrir el calendario');lu.addEventListener('click',()=>{if(location.hash!='#/calendario')location.hash='#/calendario'})}}
+{const lu=document.querySelector('#top img.u');if(lu){lu.style.cursor='pointer';lu.setAttribute('role','button');lu.setAttribute('tabindex','0');lu.setAttribute('aria-label','Abrir el calendario');lu.addEventListener('click',()=>calWin())}}
 (async()=>{
  const j=async u=>(await fetch(u)).json();
  try{D.career=await j('career.json');D.formulas=await j('formulas.json');D.fbase=D.formulas;D.sub={};
